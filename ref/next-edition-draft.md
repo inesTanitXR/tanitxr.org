@@ -344,6 +344,7 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 | Little Big Fund | linkedin.com/company/little-big-fund |
 | Manchester Animation Festival | no LinkedIn page found |
 | Opificio Innova (ar·ti·fì·cio) | linkedin.com/company/opificio-innova |
+| Lenslist (YouTube Effect Maker challenge) | linkedin.com/company/lenslist |
 
 ### 🇹🇳 Culture Moves Europe, Individual Mobility 2026-2027
 
@@ -1376,3 +1377,15 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 ✏️ Five residencies with EUR 600 a week, up to EUR 2,000 for production, return travel, accommodation and a final exhibition. Residents also give a masterclass.
 
 👉 https://artificio.opificioinnova.it/air/en.html
+
+### ❄️ YouTube Effect Maker WINTER WONDERS Challenge (Lenslist)
+
+📅 Deadline: January 4, 2027 (no time zone given)
+
+📍 Online
+
+👥 AR creators 18+ in listed countries, the US and Tunisia included. Free
+
+✏️ USD 10,000 pool for new winter-themed AR effects made in YouTube Effect Maker, with separate Newbie Awards for creators with fewer than five published effects. Winners announced January 12, 2027.
+
+👉 https://lenslist.co/effect-maker-challenge/winter-wonders
