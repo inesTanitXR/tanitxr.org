@@ -851,6 +851,30 @@
    "reason": "Your LinkedIn screenshot of Nov 28. Eight months of fundraising training for nonprofit leaders (bootcamps, mentors, a pool of micro-grants, a five-day retreat), which fits getting Tanit XR funder-ready. No fee or country limit stated; past fellows were all from Africa, Asia and Latin America, so apply as a Tunisia-rooted organisation. Form: tally.so/r/yXY6Md. Time of day for the deadline not stated.",
    "added": "2026-11-28",
    "source": "screenshot"
+  },
+  {
+   "slug": "archaive-residencies-2027-ai-and-cultural-heritage-arch",
+   "title": "ARCHAIVE Residencies 2027, AI and Cultural Heritage Archives",
+   "deadline": "December 7, 2026, 23:55 CET",
+   "status": "new",
+   "url": "https://archaive.eu/news/international-open-call-for-artists/",
+   "reason": "EUR 5,000 artist fee to rework heritage archives with AI, hybrid or remote options, free to apply; nationals of a Creative Europe country qualify and Tunisia is one, so your Tunisian citizenship should count even while you live in the US (check the wording on the form). Added by the Nov 30 board check."
+  },
+  {
+   "slug": "siggraph-2027-art-gallery-craftware",
+   "title": "SIGGRAPH 2027 Art Gallery: CraftWare",
+   "deadline": "February 2, 2027, 22:00 GMT",
+   "status": "new",
+   "url": "https://s2027.siggraph.org/program/art-gallery/",
+   "reason": "Free, any country, previously shown work accepted, and the theme is craft plus computer graphics: Tanit XR scans of handmade Tunisian craft (Sejnane pottery, lamps) in XR are a natural fit for an XR-art exhibition. No artist fee and Anaheim travel is on you. Added by the Nov 30 board check."
+  },
+  {
+   "slug": "reality-design-research-fellowship-2027",
+   "title": "Reality Design Research Fellowship 2027",
+   "deadline": "January 30, 2027",
+   "status": "new",
+   "url": "https://reality.design/fellowships",
+   "reason": "Up to USD 5,000 over a year (USD 1,500 on acceptance plus conference trips) with mentoring to publish XR work at CHI, SIGGRAPH or IEEE VR; free, any country. Eligibility doubt: it says early-career, so check whether a lead XR developer counts. Added by the Nov 30 board check."
   }
  ]
 }

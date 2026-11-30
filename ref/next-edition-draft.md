@@ -1049,7 +1049,7 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 
 ✏️ Monthly prizes for Spectacles Lenses in three categories. USD 66,000 across 11 prizes, up to USD 14,000 for first place New Lens.
 
-👉 https://developers.snap.com/spectacles/spectacles-community/community-challenge
+👉 https://docs.lensstudio.com/resources/community/community-challenge?target=specs
 
 ### 🎨 Hopper Prize Fall 2026
 
@@ -1453,3 +1453,15 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 ✏️ Live on-stage demos of real-time interactive graphics, immersive experiences and creative tools. Two contributors per accepted work get a free Full Conference pass; travel is at your own cost.
 
 👉 https://s2027.siggraph.org/program/real-time-live/
+
+### 🏆 The Polys 2027 (7th Polys), immersive awards
+
+📅 Deadline: January 31, 2027
+
+📍 Online nominations; ceremony April 18, 2027
+
+👥 Makers of immersive work designed headset-first and released in 2026. No fee shown on the nomination form
+
+✏️ Awards for Entertainment, Education, Game and AR/MR Experience of the Year, plus Developer and Innovator of the Year.
+
+👉 https://thepolys.com/the-polys/nominate/

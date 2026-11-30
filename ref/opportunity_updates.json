@@ -1,5 +1,5 @@
 {
- "_source": "Ines's LinkedIn newsletter 'Art, XR & Impact Opportunities'. Harvested through Edition 20 (posted 2026-10-16, read 2026-10-26 in the built-in browser; every item in it was on the board except the EMAP 2027 reminder line, added 2026-10-26 with published = 2026-10-16): editions 12 (2026-03-03), 13 (2026-03-30), 14 (2026-04-20), 15 (2026-06-02), 17 (2026-06-29), 18 (2026-09-18), 19 (2026-09-25). Edition 19 matched ref/newsletter-edition-19.md and every item in it was already on the board. The 'AWE Special Edition' (2026-06-12) was read and deliberately not harvested: it is a round-up of AWE USA 2026 meetups and parties, not grants or open calls. Newsletter had 2,035 subscribers on 2026-09-30. Checked again 2026-10-05: no edition after 19 posted yet (edition 20 is due Oct 9). Checked again 2026-10-12: the public newsletter page still lists Edition 19 (Sept 25) as the latest; edition 20 (due Oct 9) is not posted yet. Checked 2026-10-26: Edition 20 (Oct 16) is the latest; 2,153 subscribers. Checked 2026-11-02 in Chrome: the public newsletter page still lists Edition 20 (Oct 16) as the latest; Edition 21 (assembled Oct 29) is not on LinkedIn yet. 14 new subscribers in the past 7 days. Checked 2026-11-09 in the built-in browser (Chrome was not connected): Edition 21 (posted 2026-11-05) is the latest, 2,189 subscribers; every item linked in Edition 21 was already on the board, so it is harvested. Harvested through Edition 21. Checked 2026-11-16 in the built-in browser: Edition 21 (Nov 5) is still the latest, 2,199 subscribers, 8 new in the past 7 days. Harvested through Edition 21. Checked 2026-11-23 in Chrome: Edition 21 (Nov 5) is still the latest posted edition; edition 22 (assembled Nov 20) is not on LinkedIn yet. Harvested through Edition 21.",
+ "_source": "Ines's LinkedIn newsletter 'Art, XR & Impact Opportunities'. Harvested through Edition 20 (posted 2026-10-16, read 2026-10-26 in the built-in browser; every item in it was on the board except the EMAP 2027 reminder line, added 2026-10-26 with published = 2026-10-16): editions 12 (2026-03-03), 13 (2026-03-30), 14 (2026-04-20), 15 (2026-06-02), 17 (2026-06-29), 18 (2026-09-18), 19 (2026-09-25). Edition 19 matched ref/newsletter-edition-19.md and every item in it was already on the board. The 'AWE Special Edition' (2026-06-12) was read and deliberately not harvested: it is a round-up of AWE USA 2026 meetups and parties, not grants or open calls. Newsletter had 2,035 subscribers on 2026-09-30. Checked again 2026-10-05: no edition after 19 posted yet (edition 20 is due Oct 9). Checked again 2026-10-12: the public newsletter page still lists Edition 19 (Sept 25) as the latest; edition 20 (due Oct 9) is not posted yet. Checked 2026-10-26: Edition 20 (Oct 16) is the latest; 2,153 subscribers. Checked 2026-11-02 in Chrome: the public newsletter page still lists Edition 20 (Oct 16) as the latest; Edition 21 (assembled Oct 29) is not on LinkedIn yet. 14 new subscribers in the past 7 days. Checked 2026-11-09 in the built-in browser (Chrome was not connected): Edition 21 (posted 2026-11-05) is the latest, 2,189 subscribers; every item linked in Edition 21 was already on the board, so it is harvested. Harvested through Edition 21. Checked 2026-11-16 in the built-in browser: Edition 21 (Nov 5) is still the latest, 2,199 subscribers, 8 new in the past 7 days. Harvested through Edition 21. Checked 2026-11-23 in Chrome: Edition 21 (Nov 5) is still the latest posted edition; edition 22 (assembled Nov 20) is not on LinkedIn yet. Harvested through Edition 21. Checked 2026-11-30 in Chrome: Edition 21 (Nov 5) is still the latest posted edition, 2,211 subscribers, 6 new in the past 7 days; edition 22 (assembled Nov 20) is not on LinkedIn yet. Harvested through Edition 21.",
  "matches": {
   "the-kyoto-retreat-2026": {
    "deadline_date": "July 15, 2026",
@@ -1732,7 +1732,7 @@
    ],
    "deadline_date": "2027-01-18",
    "deadline_type": null,
-   "url": "https://raindance.org/festival/submit/films",
+   "url": "https://filmfreeway.com/Raindance",
    "published": "2026-10-26",
    "desc": "The 35th Raindance Film Festival in London takes immersive work, including VR, XR and social VR worlds, through FilmFreeway. Early deadline December 7, 2026 (GBP 38), regular January 18, 2027 (GBP 49), late March 8, 2027 (GBP 66); results May 16, 2027."
   },
@@ -2206,9 +2206,9 @@
    ],
    "deadline_date": null,
    "deadline_type": "Rolling",
-   "url": "https://developers.snap.com/spectacles/spectacles-community/community-challenge",
+   "url": "https://docs.lensstudio.com/resources/community/community-challenge?target=specs",
    "published": "2026-11-06",
-   "desc": "Snap's monthly competition for Spectacles Lenses built in Lens Studio, in three categories (New Lens, Lens Update, Open Source). Lenslist lists a USD 66,000 pool across 11 prizes, up to USD 14,000 for first place New Lens. Free, no headset needed; check lenslist.co for the current round's dates."
+   "desc": "Snap's monthly competition for Spectacles Lenses built in Lens Studio, in three categories (New Lens, Lens Update, Open Source). Lenslist lists a USD 66,000 pool across 11 prizes, up to USD 14,000 for first place New Lens. Free, no headset needed; the Lens Studio challenge page has the current round's dates."
   },
   {
    "title": "Hopper Prize Fall 2026, unrestricted grants for artists",
@@ -2729,6 +2729,22 @@
    "url": "https://s2027.siggraph.org/program/real-time-live/",
    "published": "2026-11-30",
    "desc": "Live on-stage demos of real-time interactive graphics, immersive experiences and creative tools at SIGGRAPH 2027 in Anaheim, California, on August 10, 2027. Free to submit and open to anyone from any country; up to two contributors per accepted work get a free Full Conference registration, with Audience Choice and Best in Show awards. Travel is at your own cost. Deadline February 23, 2027, 22:00 UTC."
+  },
+  {
+   "title": "The Polys 2027 (7th Polys), WebXR and Immersive Awards",
+   "type": "Award",
+   "mode": "Remote",
+   "region": "Global",
+   "eligibility": [
+    "XR Creators",
+    "Artists",
+    "Open to all"
+   ],
+   "deadline_date": "2027-01-31",
+   "deadline_type": null,
+   "url": "https://thepolys.com/the-polys/nominate/",
+   "published": "2026-11-30",
+   "desc": "Nominations for the 7th Polys, awards for immersive work designed headset-first and released in 2026, in categories including Entertainment, Education, Game and AR/MR Experience of the Year plus Developer and Innovator of the Year. No fee is shown on the nomination form. Nominations close January 31, 2027; the ceremony is April 18, 2027."
   }
  ],
  "featured": {

@@ -2626,7 +2626,7 @@
    "mode": "In-person",
    "deadline_type": null,
    "deadline_date": "January 18, 2027",
-   "url": "https://raindance.org/festival/submit/films"
+   "url": "https://filmfreeway.com/Raindance"
   },
   {
    "slug": "fulldome-festival-montevideo-2027",
@@ -3122,7 +3122,7 @@
   {
    "slug": "spectacles-community-challenge-snap-x-lenslist-monthly-ar-le",
    "title": "Spectacles Community Challenge (Snap x Lenslist), monthly AR Lens prizes",
-   "desc": "Snap's monthly competition for Spectacles Lenses built in Lens Studio, in three categories (New Lens, Lens Update, Open Source). Lenslist lists a USD 66,000 pool across 11 prizes, up to USD 14,000 for first place New Lens. Free, no headset needed; check lenslist.co for the current round's dates.",
+   "desc": "Snap's monthly competition for Spectacles Lenses built in Lens Studio, in three categories (New Lens, Lens Update, Open Source). Lenslist lists a USD 66,000 pool across 11 prizes, up to USD 14,000 for first place New Lens. Free, no headset needed; the Lens Studio challenge page has the current round's dates.",
    "type": "Challenge",
    "eligibility": [
     "XR Creators"
@@ -3132,7 +3132,7 @@
    "mode": "Remote",
    "deadline_type": "Rolling",
    "deadline_date": null,
-   "url": "https://developers.snap.com/spectacles/spectacles-community/community-challenge"
+   "url": "https://docs.lensstudio.com/resources/community/community-challenge?target=specs"
   },
   {
    "slug": "hopper-prize-fall-2026-unrestricted-grants-for-artists",
@@ -3687,6 +3687,23 @@
    "deadline_type": null,
    "deadline_date": "February 23, 2027",
    "url": "https://s2027.siggraph.org/program/real-time-live/"
+  },
+  {
+   "slug": "the-polys-2027-7th-polys-webxr-and-immersive-awards",
+   "title": "The Polys 2027 (7th Polys), WebXR and Immersive Awards",
+   "desc": "Nominations for the 7th Polys, awards for immersive work designed headset-first and released in 2026, in categories including Entertainment, Education, Game and AR/MR Experience of the Year plus Developer and Innovator of the Year. No fee is shown on the nomination form. Nominations close January 31, 2027; the ceremony is April 18, 2027.",
+   "type": "Award",
+   "eligibility": [
+    "XR Creators",
+    "Artists",
+    "Open to all"
+   ],
+   "region": "Global",
+   "country": "",
+   "mode": "Remote",
+   "deadline_type": null,
+   "deadline_date": "January 31, 2027",
+   "url": "https://thepolys.com/the-polys/nominate/"
   }
  ]
 }
