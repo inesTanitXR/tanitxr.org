@@ -1441,3 +1441,15 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 ✏️ ACM's conference on interactive media experiences; topics include XR, volumetric and 360 formats, media art and cultural studies.
 
 👉 https://imx.acm.org/2027/authors/call-for-papers/
+
+### ⚡ SIGGRAPH 2027 Real-Time Live!
+
+📅 Deadline: February 23, 2027, 22:00 UTC
+
+📍 Anaheim, California, in person, August 10, 2027
+
+👥 Anyone with a live real-time demo, any country. Free to submit
+
+✏️ Live on-stage demos of real-time interactive graphics, immersive experiences and creative tools. Two contributors per accepted work get a free Full Conference pass; travel is at your own cost.
+
+👉 https://s2027.siggraph.org/program/real-time-live/

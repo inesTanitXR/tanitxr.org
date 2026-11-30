@@ -1697,6 +1697,34 @@
    "source": "share",
    "raw": "https://www.instagram.com/p/DgQ8zJ-uSvv/ (@washingtonbucketlist)",
    "status": "personal: DC event, file left in place for the Sunday digest"
+  },
+  {
+   "key": "siggraph 2027 real time live",
+   "date": "2026-11-30",
+   "source": "auto",
+   "raw": "Similar-finds research",
+   "status": "published (auto)"
+  },
+  {
+   "key": "wsis prizes 2027 itu",
+   "date": "2026-11-30",
+   "source": "suggestion",
+   "raw": "Similar-finds research",
+   "status": "raised on the report page"
+  },
+  {
+   "key": "unesco bringing cultural heritage back to life short video call 3rd edition",
+   "date": "2026-11-30",
+   "source": "suggestion",
+   "raw": "Similar-finds research",
+   "status": "raised on the report page (wildcard)"
+  },
+  {
+   "key": "mbzuai open call major public artwork abu dhabi",
+   "date": "2026-11-30",
+   "source": "suggestion",
+   "raw": "Similar-finds research",
+   "status": "skipped: needs a large public installation record, not XR"
   }
  ],
  "slack_last_ts": "1795516367.000000",

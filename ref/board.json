@@ -3670,6 +3670,23 @@
    "deadline_type": null,
    "deadline_date": "January 21, 2027",
    "url": "https://imx.acm.org/2027/authors/call-for-papers/"
+  },
+  {
+   "slug": "siggraph-2027-real-time-live",
+   "title": "SIGGRAPH 2027 Real-Time Live!",
+   "desc": "Live on-stage demos of real-time interactive graphics, immersive experiences and creative tools at SIGGRAPH 2027 in Anaheim, California, on August 10, 2027. Free to submit and open to anyone from any country; up to two contributors per accepted work get a free Full Conference registration, with Audience Choice and Best in Show awards. Travel is at your own cost. Deadline February 23, 2027, 22:00 UTC.",
+   "type": "Conference",
+   "eligibility": [
+    "XR Creators",
+    "Researchers",
+    "Open to all"
+   ],
+   "region": "North America",
+   "country": "",
+   "mode": "In-person",
+   "deadline_type": null,
+   "deadline_date": "February 23, 2027",
+   "url": "https://s2027.siggraph.org/program/real-time-live/"
   }
  ]
 }

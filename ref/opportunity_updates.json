@@ -2713,6 +2713,22 @@
    "url": "https://imx.acm.org/2027/authors/call-for-papers/",
    "published": "2026-11-30",
    "desc": "ACM's conference on interactive media experiences meets in Madrid, June 15 to 18, 2027. Topics include XR, volumetric and 360 formats, media art and cultural studies. Free to submit, open worldwide; one author of an accepted paper presents in person, and an open-access charge applies to accepted papers not covered by an ACM Open institution. Papers due January 21, 2027, 23:59 AoE."
+  },
+  {
+   "title": "SIGGRAPH 2027 Real-Time Live!",
+   "type": "Conference",
+   "mode": "In-person",
+   "region": "North America",
+   "eligibility": [
+    "XR Creators",
+    "Researchers",
+    "Open to all"
+   ],
+   "deadline_date": "2027-02-23",
+   "deadline_type": null,
+   "url": "https://s2027.siggraph.org/program/real-time-live/",
+   "published": "2026-11-30",
+   "desc": "Live on-stage demos of real-time interactive graphics, immersive experiences and creative tools at SIGGRAPH 2027 in Anaheim, California, on August 10, 2027. Free to submit and open to anyone from any country; up to two contributors per accepted work get a free Full Conference registration, with Audience Choice and Best in Show awards. Travel is at your own cost. Deadline February 23, 2027, 22:00 UTC."
   }
  ],
  "featured": {
