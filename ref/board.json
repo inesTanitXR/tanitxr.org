@@ -1,6 +1,6 @@
 {
  "_what": "Every opportunity on the board, written on each build.",
- "built": "2026-11-28",
+ "built": "2026-11-30",
  "items": [
   {
    "slug": "the-kyoto-retreat-2026",
@@ -3588,6 +3588,88 @@
    "deadline_type": null,
    "deadline_date": "January 30, 2027",
    "url": "https://artificio.opificioinnova.it/air/en.html"
+  },
+  {
+   "slug": "youtube-effect-maker-winter-wonders-challenge-lenslist",
+   "title": "YouTube Effect Maker WINTER WONDERS Challenge (Lenslist)",
+   "desc": "A challenge for new winter-themed AR effects built in YouTube Effect Maker, run by Lenslist. USD 10,000 pool: 3,000, 2,000 and 1,000 for the top three, fifteen mentions of USD 200, and Newbie Awards for creators with fewer than five published effects. Free; open to adults in listed countries, including the United States and Tunisia. Winners are announced January 12, 2027.",
+   "type": "Challenge",
+   "eligibility": [
+    "XR Creators",
+    "Open to all"
+   ],
+   "region": "Global",
+   "country": "",
+   "mode": "Remote",
+   "deadline_type": null,
+   "deadline_date": "January 4, 2027",
+   "url": "https://lenslist.co/effect-maker-challenge/winter-wonders"
+  },
+  {
+   "slug": "viverse-spark-2026-global-university-hackathon-htc",
+   "title": "VIVERSE Spark 2026, Global University Hackathon (HTC)",
+   "desc": "University student teams of 1 to 5 build web-based immersive stories, games or social experiences on HTC's VIVERSE platform. Each of the three categories pays USD 5,000, 2,500 and 1,500 to its top three teams; free to enter. Open to students of legal age in the US, UK, China, Taiwan, Spain, Romania, Moldova, Germany, France, Malaysia, Singapore and Ireland. Hackathon period ends December 4, 2026.",
+   "type": "Challenge",
+   "eligibility": [
+    "Students",
+    "XR Creators"
+   ],
+   "region": "Global",
+   "country": "",
+   "mode": "Remote",
+   "deadline_type": null,
+   "deadline_date": "December 4, 2026",
+   "url": "https://www.viverse.com/events/hackathon"
+  },
+  {
+   "slug": "siggraph-2027-art-gallery-craftware",
+   "title": "SIGGRAPH 2027 Art Gallery: CraftWare",
+   "desc": "Juried exhibition at SIGGRAPH 2027 in Anaheim, California, on craft practices combined with computer graphics and interactive technology; works can be for the body, wall, table or virtual space. Free to submit, open to makers of any country; previously shown work is accepted. SIGGRAPH does not pay artist fees. Deadline February 2, 2027, 22:00 GMT.",
+   "type": "Open Call",
+   "eligibility": [
+    "Artists",
+    "XR Creators",
+    "Open to all"
+   ],
+   "region": "North America",
+   "country": "",
+   "mode": "In-person",
+   "deadline_type": null,
+   "deadline_date": "February 2, 2027",
+   "url": "https://s2027.siggraph.org/program/art-gallery/"
+  },
+  {
+   "slug": "sharjah-art-foundation-collection-research-fellowship",
+   "title": "Sharjah Art Foundation Collection Research Fellowship",
+   "desc": "A two-year fellowship (March 2027 to March 2029) researching the Sharjah Art Foundation collection, with AED 20,000 for research and production. For researchers, curators, artists, writers, archivists and conservators who read Arabic and know Gulf and regional art history; applicants abroad must be able to spend set periods in the UAE. Closes November 30, 2026, 11:59 pm GMT+4 (2:59 pm US Eastern).",
+   "type": "Fellowship",
+   "eligibility": [
+    "Researchers",
+    "Artists"
+   ],
+   "region": "Middle East",
+   "country": "",
+   "mode": "Hybrid",
+   "deadline_type": null,
+   "deadline_date": "November 30, 2026",
+   "url": "https://www.sharjahart.org/en/open-calls/details/sharjah-art-foundation-announces-open-call-for-collection-research-fellowship/"
+  },
+  {
+   "slug": "acm-imx-2027-interactive-media-experiences-call-for-papers",
+   "title": "ACM IMX 2027, Interactive Media Experiences: Call for Papers",
+   "desc": "ACM's conference on interactive media experiences meets in Madrid, June 15 to 18, 2027. Topics include XR, volumetric and 360 formats, media art and cultural studies. Free to submit, open worldwide; one author of an accepted paper presents in person, and an open-access charge applies to accepted papers not covered by an ACM Open institution. Papers due January 21, 2027, 23:59 AoE.",
+   "type": "Conference",
+   "eligibility": [
+    "Researchers",
+    "XR Creators",
+    "Open to all"
+   ],
+   "region": "Europe",
+   "country": "",
+   "mode": "In-person",
+   "deadline_type": null,
+   "deadline_date": "January 21, 2027",
+   "url": "https://imx.acm.org/2027/authors/call-for-papers/"
   }
  ]
 }

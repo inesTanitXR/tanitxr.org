@@ -1648,6 +1648,55 @@
    "source": "suggestion",
    "raw": "Similar-finds research",
    "status": "raised on the report page (wildcard)"
+  },
+  {
+   "key": "viverse spark 2026 global university hackathon htc",
+   "date": "2026-11-30",
+   "source": "suggestion",
+   "raw": "report page Accept",
+   "status": "published (Ines accepted Nov 29)"
+  },
+  {
+   "key": "sharjah art foundation collection research fellowship",
+   "date": "2026-11-30",
+   "source": "suggestion",
+   "raw": "report page Accept",
+   "status": "published on its last day (Ines accepted Nov 29)"
+  },
+  {
+   "key": "acm imx 2027 interactive media experiences call for papers",
+   "date": "2026-11-30",
+   "source": "suggestion",
+   "raw": "report page Accept",
+   "status": "published (Ines accepted Nov 29)"
+  },
+  {
+   "key": "immersive impact review spring 2027 call for article ideas",
+   "date": "2026-11-30",
+   "source": "suggestion",
+   "raw": "report page Accept",
+   "status": "accepted Nov 29; already on the board as Issue 3"
+  },
+  {
+   "key": "roddenberry foundation catalyst fund",
+   "date": "2026-11-30",
+   "source": "suggestion",
+   "raw": "report page Accept",
+   "status": "accepted Nov 29; not published: fund looks paused, no open form"
+  },
+  {
+   "key": "binario open call 2027 2028 gnration",
+   "date": "2026-11-30",
+   "source": "suggestion",
+   "raw": "report page Accept",
+   "status": "accepted Nov 29; waiting: gnration.pt down Nov 30"
+  },
+  {
+   "key": "winternational embassy showcase ronald reagan building dec 8 instagram washingtonbucketlist",
+   "date": "2026-11-30",
+   "source": "share",
+   "raw": "https://www.instagram.com/p/DgQ8zJ-uSvv/ (@washingtonbucketlist)",
+   "status": "personal: DC event, file left in place for the Sunday digest"
   }
  ],
  "slack_last_ts": "1795516367.000000",
@@ -1897,6 +1946,12 @@
    "file": "shot-2.png",
    "raw": "screenshot, Sultan Qaboos Cultural Center page",
    "what": "World Arabic Language Day, The Arabic Language Through Music, SQCC, 1100 16th St NW, Dec 10, 6 to 8 pm"
+  },
+  {
+   "date": "2026-11-30",
+   "file": "shot.html",
+   "raw": "https://www.instagram.com/p/DgQ8zJ-uSvv/ (@washingtonbucketlist)",
+   "what": "Winternational, 70+ embassies cultural showcase, Ronald Reagan Building, Tue Dec 8, 11 am to 4 pm, free registration (already on her plan as a Tanit XR item)"
   }
  ]
 }

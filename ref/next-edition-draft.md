@@ -587,6 +587,10 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 | Ibrida Festival (Vertov Project) | no LinkedIn page found |
 | Animaphix (Associazione Culturale QB) | no LinkedIn page found |
 | ShorTS International Film Festival (Associazione Maremetraggio) | no LinkedIn page found |
+| VIVERSE (HTC) | linkedin.com/company/viverse |
+| ACM SIGGRAPH | linkedin.com/company/acm-siggraph |
+| Sharjah Art Foundation | linkedin.com/company/sharjah-art-foundation |
+| ACM IMX | linkedin.com/company/acm-imx |
 
 ### 🎨 EMAP European Media Art Platform Residencies 2027
 
@@ -1389,3 +1393,51 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 ✏️ USD 10,000 pool for new winter-themed AR effects made in YouTube Effect Maker, with separate Newbie Awards for creators with fewer than five published effects. Winners announced January 12, 2027.
 
 👉 https://lenslist.co/effect-maker-challenge/winter-wonders
+
+### 🎮 VIVERSE Spark 2026, Global University Hackathon (HTC)
+
+📅 Deadline: December 4, 2026, 11:59 pm Pacific Time
+
+📍 Online
+
+👥 University student teams of 1 to 5, of legal age, in the US and 11 other listed countries (Tunisia is not on the list). Free
+
+✏️ Build web-based immersive stories, games or social experiences on VIVERSE. Each of three categories pays USD 5,000, 2,500 and 1,500.
+
+👉 https://www.viverse.com/events/hackathon
+
+### 🧵 SIGGRAPH 2027 Art Gallery: CraftWare
+
+📅 Deadline: February 2, 2027, 22:00 GMT
+
+📍 Anaheim, California, August 2027, in person
+
+👥 Craftspeople, artists, designers and makers of any country. Free to submit
+
+✏️ Juried exhibition on craft practices combined with computer graphics and interactive technology. Work shown before can be submitted. No artist fee is paid.
+
+👉 https://s2027.siggraph.org/program/art-gallery/
+
+### 🇹🇳 Sharjah Art Foundation Collection Research Fellowship
+
+📅 Deadline: November 30, 2026, 11:59 pm GMT+4 (2:59 pm US Eastern)
+
+📍 Sharjah, UAE, with set research periods there; March 2027 to March 2029
+
+👥 Researchers, curators, artists, writers, archivists and conservators who read Arabic and know Gulf and regional art history. No fee stated
+
+✏️ A two-year fellowship researching the foundation's collection, with AED 20,000 for research and production.
+
+👉 https://www.sharjahart.org/en/open-calls/details/sharjah-art-foundation-announces-open-call-for-collection-research-fellowship/
+
+### 📺 ACM IMX 2027, Interactive Media Experiences: Call for Papers
+
+📅 Deadline: January 21, 2027, 23:59 AoE
+
+📍 Madrid, June 15 to 18, 2027
+
+👥 Anyone worldwide. Free to submit; one author presents in person (open-access charge only on accepted papers not covered by an institution)
+
+✏️ ACM's conference on interactive media experiences; topics include XR, volumetric and 360 formats, media art and cultural studies.
+
+👉 https://imx.acm.org/2027/authors/call-for-papers/
