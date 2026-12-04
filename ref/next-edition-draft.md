@@ -591,6 +591,8 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 | ACM SIGGRAPH | linkedin.com/company/acm-siggraph |
 | Sharjah Art Foundation | linkedin.com/company/sharjah-art-foundation |
 | ACM IMX | linkedin.com/company/acm-imx |
+| Taiwan Contemporary Culture Lab (C-LAB) | no LinkedIn page found |
+| CINEMARE Ocean Film Festival Kiel | no LinkedIn page found |
 
 ### 🎨 EMAP European Media Art Platform Residencies 2027
 
@@ -1465,3 +1467,27 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 ✏️ Awards for Entertainment, Education, Game and AR/MR Experience of the Year, plus Developer and Innovator of the Year.
 
 👉 https://thepolys.com/the-polys/nominate/
+
+### 🔮 FUTURE VISION LAB 2027, C-LAB Dome Open Call (Taipei)
+
+📅 Deadline: January 4, 2027, 17:00 Taiwan time (4 am Eastern)
+
+📍 Submit online; shown in the C-LAB FVL DOME, Taipei, September to October 2027
+
+👥 Individuals and teams of any age and nationality. No application fee stated
+
+✏️ Screen-based works of at least 10 minutes for a 15 m dome with 8K projection and 25.4-channel sound. Up to 4 new works get NT$90,000 each, up to 6 existing dome works NT$40,000 each.
+
+👉 https://clab.org.tw/en/news/future-vision-lab-2027-open-call-starts-now
+
+### 🌊 CINEMARE 2027, 360° FullDome Ocean Films (Kiel)
+
+📅 Deadline: December 21, 2026 (late deadline)
+
+📍 Kiel, Germany, May 18 to 22, 2027; submit online
+
+👥 Makers anywhere with an ocean or coast themed fulldome film. EUR 10
+
+✏️ A 360° fulldome category screened in Kiel's Mediendom planetarium, with awards for ocean conservation and science communication. German or English subtitles needed.
+
+👉 https://filmfreeway.com/CINEMARE
