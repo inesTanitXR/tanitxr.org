@@ -1,6 +1,6 @@
 {
  "_what": "Every opportunity on the board, written on each build.",
- "built": "2026-12-03",
+ "built": "2026-12-04",
  "items": [
   {
    "slug": "the-kyoto-retreat-2026",
@@ -3704,6 +3704,40 @@
    "deadline_type": null,
    "deadline_date": "January 31, 2027",
    "url": "https://thepolys.com/the-polys/nominate/"
+  },
+  {
+   "slug": "future-vision-lab-2027-c-lab-dome-open-call-taipei",
+   "title": "FUTURE VISION LAB 2027, C-LAB Dome Open Call (Taipei)",
+   "desc": "C-LAB in Taipei takes screen-based works of at least 10 minutes for its 15 m FVL DOME (8K projection, 25.4-channel sound), shown September to October 2027. Up to 4 new works get NT$90,000 each and up to 6 existing dome works NT$40,000 each. Any age and nationality, no application fee stated; closes January 4, 2027, 17:00 Taiwan time.",
+   "type": "Open Call",
+   "eligibility": [
+    "Artists",
+    "XR Creators",
+    "Open to all"
+   ],
+   "region": "Global",
+   "country": "",
+   "mode": "Remote",
+   "deadline_type": null,
+   "deadline_date": "January 4, 2027",
+   "url": "https://clab.org.tw/en/news/future-vision-lab-2027-open-call-starts-now"
+  },
+  {
+   "slug": "cinemare-2027-360-fulldome-ocean-films-kiel",
+   "title": "CINEMARE 2027, 360° FullDome Ocean Films (Kiel)",
+   "desc": "The ocean film festival in Kiel, Germany (May 18 to 22, 2027) has a 360° fulldome category screened in the city's Mediendom planetarium, with awards for ocean conservation and science communication. Ocean or coast themed works from any country, German or English subtitles; EUR 10 at the late deadline, December 21, 2026.",
+   "type": "Open Call",
+   "eligibility": [
+    "XR Creators",
+    "Artists",
+    "Open to all"
+   ],
+   "region": "Global",
+   "country": "",
+   "mode": "Remote",
+   "deadline_type": null,
+   "deadline_date": "December 21, 2026",
+   "url": "https://filmfreeway.com/CINEMARE"
   }
  ]
 }
