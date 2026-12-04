@@ -2,11 +2,11 @@
  "_what": "State for the tanitxr-site-freshness scheduled task. last_ts = newest top-level message timestamp read per channel (next run starts after it). filed = Drive file ids / Slack file ids already handled, so nothing is copied or published twice.",
  "last_run": "2026-11-27",
  "last_ts": {
-  "C0983LHM7K8": "1795716852.107929",
-  "C0983L047V4": "1789781310.000000",
+  "C0983LHM7K8": "1796323970.683479",
+  "C0983L047V4": "1796243152.000000",
   "C09CZV4B0SW": "1794831636.000000",
   "C0AD71FAT7Y": "1794831658.000000",
-  "C09F84HV8J1": "1789737745.000000",
+  "C09F84HV8J1": "1796137136.000000",
   "C09JATYDLF7": "1789266670.767275",
   "C0B89BWR5S9": "1790360530.999999",
   "C09FKJWCVKJ": "1789266670.767275"
@@ -106,6 +106,31 @@
    "id": "F0CM82E7QE6",
    "what": "image.png, work-in-progress render (#volunteer-updates 2026-11-26)",
    "action": "Slack-hosted attachment - listed for manual filing in the 2026-11-23 digest"
+  },
+  {
+   "id": "1hm3DVtCwaRbUi2b2VX5I9kvs_i_aWvvw",
+   "what": "Was Queen Dido Real.mp4 (recording of the Dec 2 Elissa talk, #volunteer-updates 2026-12-02)",
+   "action": "already in Tanit tree (Stand Up Recordings) - left in place; putting it on the site held for Ines (hold elissa-talk-recording)"
+  },
+  {
+   "id": "F0CM9RRSJDD",
+   "what": "Task_25-Headless_draped_statue.zip (optimised model, 351 MB, #volunteer-updates 2026-11-28)",
+   "action": "Slack-hosted attachment - listed for manual filing in the 2026-11-30 digest"
+  },
+  {
+   "id": "F0CPPV50340",
+   "what": "image.png, asset tooling prototype screenshot (#volunteer-updates 2026-12-02)",
+   "action": "Slack-hosted attachment - listed for manual filing in the 2026-11-30 digest"
+  },
+  {
+   "id": "F0CNZAH25GU",
+   "what": "image.png, asset tooling prototype screenshot 2 (#volunteer-updates 2026-12-02)",
+   "action": "Slack-hosted attachment - listed for manual filing in the 2026-11-30 digest"
+  },
+  {
+   "id": "icloud-keynote-0985aWMkhCkLuzs4mAEvm7nLA",
+   "what": "Virtual museum design deck (iCloud Keynote, #vr-app 2026-11-30)",
+   "action": "iCloud link, cannot be copied to Drive - recorded in the 2026-11-30 digest"
   }
  ],
  "digests": [
