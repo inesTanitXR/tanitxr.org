@@ -1844,6 +1844,48 @@
    "source": "suggestion",
    "raw": "Similar-finds research",
    "status": "raised on the report page"
+  },
+  {
+   "key": "k art song storytelling workshop korean cultural center dc dec 8",
+   "date": "2026-12-05",
+   "source": "screenshot",
+   "raw": "shot-2.png, KCC DC newsletter",
+   "status": "personal: DC event, file left in place for the Sunday digest"
+  },
+  {
+   "key": "snap winter games challenge snap lenslist",
+   "date": "2026-12-05",
+   "source": "suggestion",
+   "raw": "Similar-finds research",
+   "status": "suggestion raised on the report page (9 days left, too close for auto)"
+  },
+  {
+   "key": "tripothon s1 5 game jam chapter zero tripo ai",
+   "date": "2026-12-05",
+   "source": "suggestion",
+   "raw": "Similar-finds research",
+   "status": "suggestion raised on the report page"
+  },
+  {
+   "key": "wikimedia rapid fund cycle 4 2027",
+   "date": "2026-12-05",
+   "source": "suggestion",
+   "raw": "Similar-finds research",
+   "status": "suggestion raised on the report page (wildcard)"
+  },
+  {
+   "key": "laval virtual awards 2027 recheck",
+   "date": "2026-12-05",
+   "source": "suggestion",
+   "raw": "Similar-finds research",
+   "status": "not raised again: already pending; fee still not on the official page"
+  },
+  {
+   "key": "eva london 2027 call for proposals recheck",
+   "date": "2026-12-05",
+   "source": "suggestion",
+   "raw": "Similar-finds research",
+   "status": "not raised again: already accepted as a suggestion Sept 27"
   }
  ],
  "slack_last_ts": "1795516367.000000",
@@ -2105,6 +2147,12 @@
    "file": "shot.png",
    "raw": "screenshot, Instagram post @westpost_va",
    "what": "Fire & Ice skating show at Westpost, National Landing, Sat Dec 19, 6, 7 and 8 pm"
+  },
+  {
+   "date": "2026-12-05",
+   "file": "shot-2.png",
+   "raw": "screenshot, Korean Cultural Center DC newsletter",
+   "what": "K-Art Song Storytelling Workshop (concert and storytelling), Korean Cultural Center DC, Tue Dec 8, 5:30 to 7:30 pm"
   }
  ]
 }
