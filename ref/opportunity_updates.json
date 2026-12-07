@@ -1,5 +1,5 @@
 {
- "_source": "Ines's LinkedIn newsletter 'Art, XR & Impact Opportunities'. Harvested through Edition 20 (posted 2026-10-16, read 2026-10-26 in the built-in browser; every item in it was on the board except the EMAP 2027 reminder line, added 2026-10-26 with published = 2026-10-16): editions 12 (2026-03-03), 13 (2026-03-30), 14 (2026-04-20), 15 (2026-06-02), 17 (2026-06-29), 18 (2026-09-18), 19 (2026-09-25). Edition 19 matched ref/newsletter-edition-19.md and every item in it was already on the board. The 'AWE Special Edition' (2026-06-12) was read and deliberately not harvested: it is a round-up of AWE USA 2026 meetups and parties, not grants or open calls. Newsletter had 2,035 subscribers on 2026-09-30. Checked again 2026-10-05: no edition after 19 posted yet (edition 20 is due Oct 9). Checked again 2026-10-12: the public newsletter page still lists Edition 19 (Sept 25) as the latest; edition 20 (due Oct 9) is not posted yet. Checked 2026-10-26: Edition 20 (Oct 16) is the latest; 2,153 subscribers. Checked 2026-11-02 in Chrome: the public newsletter page still lists Edition 20 (Oct 16) as the latest; Edition 21 (assembled Oct 29) is not on LinkedIn yet. 14 new subscribers in the past 7 days. Checked 2026-11-09 in the built-in browser (Chrome was not connected): Edition 21 (posted 2026-11-05) is the latest, 2,189 subscribers; every item linked in Edition 21 was already on the board, so it is harvested. Harvested through Edition 21. Checked 2026-11-16 in the built-in browser: Edition 21 (Nov 5) is still the latest, 2,199 subscribers, 8 new in the past 7 days. Harvested through Edition 21. Checked 2026-11-23 in Chrome: Edition 21 (Nov 5) is still the latest posted edition; edition 22 (assembled Nov 20) is not on LinkedIn yet. Harvested through Edition 21. Checked 2026-11-30 in Chrome: Edition 21 (Nov 5) is still the latest posted edition, 2,211 subscribers, 6 new in the past 7 days; edition 22 (assembled Nov 20) is not on LinkedIn yet. Harvested through Edition 21.",
+ "_source": "Ines's LinkedIn newsletter 'Art, XR & Impact Opportunities'. Harvested through Edition 20 (posted 2026-10-16, read 2026-10-26 in the built-in browser; every item in it was on the board except the EMAP 2027 reminder line, added 2026-10-26 with published = 2026-10-16): editions 12 (2026-03-03), 13 (2026-03-30), 14 (2026-04-20), 15 (2026-06-02), 17 (2026-06-29), 18 (2026-09-18), 19 (2026-09-25). Edition 19 matched ref/newsletter-edition-19.md and every item in it was already on the board. The 'AWE Special Edition' (2026-06-12) was read and deliberately not harvested: it is a round-up of AWE USA 2026 meetups and parties, not grants or open calls. Newsletter had 2,035 subscribers on 2026-09-30. Checked again 2026-10-05: no edition after 19 posted yet (edition 20 is due Oct 9). Checked again 2026-10-12: the public newsletter page still lists Edition 19 (Sept 25) as the latest; edition 20 (due Oct 9) is not posted yet. Checked 2026-10-26: Edition 20 (Oct 16) is the latest; 2,153 subscribers. Checked 2026-11-02 in Chrome: the public newsletter page still lists Edition 20 (Oct 16) as the latest; Edition 21 (assembled Oct 29) is not on LinkedIn yet. 14 new subscribers in the past 7 days. Checked 2026-11-09 in the built-in browser (Chrome was not connected): Edition 21 (posted 2026-11-05) is the latest, 2,189 subscribers; every item linked in Edition 21 was already on the board, so it is harvested. Harvested through Edition 21. Checked 2026-11-16 in the built-in browser: Edition 21 (Nov 5) is still the latest, 2,199 subscribers, 8 new in the past 7 days. Harvested through Edition 21. Checked 2026-11-23 in Chrome: Edition 21 (Nov 5) is still the latest posted edition; edition 22 (assembled Nov 20) is not on LinkedIn yet. Harvested through Edition 21. Checked 2026-11-30 in Chrome: Edition 21 (Nov 5) is still the latest posted edition, 2,211 subscribers, 6 new in the past 7 days; edition 22 (assembled Nov 20) is not on LinkedIn yet. Harvested through Edition 21. Checked 2026-12-07 in Chrome: Edition 21 (Nov 5) is still the latest posted edition, 2,219 subscribers, 8 new in the past 7 days; edition 22 (assembled Dec 3) is not on LinkedIn yet. Harvested through Edition 21.",
  "matches": {
   "the-kyoto-retreat-2026": {
    "deadline_date": "July 15, 2026",
@@ -116,7 +116,8 @@
    "desc": "The Holy Art Gallery runs a rolling series of open calls for physical and digital exhibitions in London and other cities, with the current editions and their closing dates listed on the open-calls page. Submitting is free, but selected artists pay an exhibition fee, published as £280 for one physical work and £380 for two, or £95 to £150 for one to three digital works. Budget for that fee before applying."
   },
   "games-for-change-student-challenge-2026-2027": {
-   "desc": "International game design competition inviting young people aged 10 to 25 to build digital games inspired by the UN Sustainable Development Goals, with prize categories for ages 10 to 18 and university age. Educators sign up classrooms and students worldwide can submit; participation is free. Sign-ups for the 2026-2027 cycle are open and the two themes are published: “Everyone Belongs Here”, on fostering belonging, and “Bounce Back”, on building resilience. The submission deadlines for this cycle have not been published yet."
+   "desc": "International game design competition inviting young people aged 10 to 25 to build digital games inspired by the UN Sustainable Development Goals, with prize categories for ages 10 to 18 and university age. Educators sign up classrooms and students worldwide can submit; participation is free. Competition registration for the 2026-2027 cycle runs November 9, 2026 to March 29, 2027, with two themes: \"Everyone Belongs Here\" and \"Bounce Back\".",
+   "deadline_date": "2027-03-29"
   },
   "unitedxr-europe-2026-call-for-activations": {
    "deadline_date": "2026-10-30"
@@ -829,10 +830,10 @@
     "Educators",
     "Youth"
    ],
-   "deadline_date": null,
+   "deadline_date": "2027-03-29",
    "url": "https://learn.gamesforchange.org/student-challenge",
-   "desc": "International game design competition inviting young people aged 10 to 25 to build digital games inspired by the UN Sustainable Development Goals, with prize categories for ages 10 to 18 and university age. Educators sign up classrooms and students worldwide can submit; participation is free. Sign-ups for the 2026-2027 cycle are open, and the themes, educator training dates and submission deadlines for this cycle have not been published yet.",
-   "deadline_type": "Open",
+   "desc": "International game design competition inviting young people aged 10 to 25 to build digital games inspired by the UN Sustainable Development Goals, with prize categories for ages 10 to 18 and university age. Educators sign up classrooms and students worldwide can submit; participation is free. Competition registration for the 2026-2027 cycle runs November 9, 2026 to March 29, 2027, with two themes: \"Everyone Belongs Here\" and \"Bounce Back\".",
+   "deadline_type": null,
    "published": "2026-09-20"
   },
   {
@@ -2376,11 +2377,11 @@
     "Artists",
     "XR Creators"
    ],
-   "deadline_date": "2026-12-07",
+   "deadline_date": "2026-12-14",
    "deadline_type": null,
    "url": "https://archaive.eu/news/international-open-call-for-artists/",
    "published": "2026-11-24",
-   "desc": "18 residencies for artists who reuse heritage archives to question AI, each with a EUR 5,000 artist fee and technical mentoring, hosted by MEET, Sound & Vision, Public Art Lab, NewArt and Museu Zer0 from spring 2027; hybrid and remote options. Artists 18+ who are nationals of or living in a Creative Europe country (Tunisia included). Free; closes December 7, 2026, 23:55 CET."
+   "desc": "18 residencies for artists who reuse heritage archives to question AI, each with a EUR 5,000 artist fee and technical mentoring, hosted by MEET, Sound & Vision, Public Art Lab, NewArt and Museu Zer0 from spring 2027; hybrid and remote options. Artists 18+ who are nationals of or living in a Creative Europe country (Tunisia included). Free; closes December 14, 2026, 23:55 CET (extended from December 7)."
   },
   {
    "title": "Academia Film Olomouc 2027 (AFO 62), Immersive Media Competition",
@@ -2853,6 +2854,81 @@
    "url": "https://filmfreeway.com/africansmartphonefilmfestival",
    "published": "2026-12-07",
    "desc": "Africa's first mobile film festival (Lagos, December 16 to 19, 2027) has a VR & 360 Film category. Free for entries by March 31, 2027, then USD 20 (July 31) and USD 25.50 (September 30). Makers from any country; English subtitles required. No cash amounts stated."
+  },
+  {
+   "title": "Prince Claus Seed Awards 2027",
+   "type": "Award",
+   "mode": "Remote",
+   "region": "Global",
+   "eligibility": [
+    "Artists"
+   ],
+   "deadline_date": "2027-01-11",
+   "deadline_type": null,
+   "url": "https://princeclausfund.nl/prince-claus-seed-awards",
+   "published": "2026-12-07",
+   "desc": "EUR 5,000 awards for artists in roughly their first one to five years of practice with little institutional support, who are from and live and work in an eligible country in Africa, Asia, Latin America, the Caribbean or Eastern Europe (Tunisia is eligible). Free to apply through the Prince Claus Fund awards platform. Closes January 11, 2027, 17:00 Amsterdam time."
+  },
+  {
+   "title": "MIT Technology Review Innovators Under 35, 2027 Nominations",
+   "type": "Award",
+   "mode": "Remote",
+   "region": "Global",
+   "eligibility": [
+    "Open to all",
+    "XR Creators",
+    "Researchers"
+   ],
+   "deadline_date": "2027-01-19",
+   "deadline_type": null,
+   "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
+   "published": "2026-12-07",
+   "desc": "MIT Technology Review's yearly list of 35 innovators under 35. Anyone, anywhere, born on or after October 2, 1992 can be nominated, and self-nomination is allowed. Free; nominations close January 19, 2027, 11:59 pm ET. No cash prize is stated."
+  },
+  {
+   "title": "CyArk Heritage Amplified Grant 2027",
+   "type": "Grant",
+   "mode": "Hybrid",
+   "region": "Global",
+   "eligibility": [
+    "Open to all",
+    "Non-profits"
+   ],
+   "deadline_date": "2027-01-22",
+   "deadline_type": null,
+   "url": "https://www.cyark.org/grants/heritageAmplified/",
+   "published": "2026-12-07",
+   "desc": "CyArk documents one heritage site in photorealistic 3D and builds a hosted web-based virtual experience of it with the winning team, plus a USD 1,000 honorarium for each team member (up to five). Individuals or groups with a strong connection to the site can apply, with a team of 2 to 5 and a letter of support from the site's managers; no country limit is stated. Free; closes January 22, 2027, 11:59 pm."
+  },
+  {
+   "title": "Harvestworks Artist in Residence 2027",
+   "type": "Residency",
+   "mode": "In-person",
+   "region": "North America",
+   "eligibility": [
+    "Artists",
+    "XR Creators"
+   ],
+   "deadline_date": "2027-01-30",
+   "deadline_type": null,
+   "url": "https://www.harvestworks.org/event/open-call-2027-artists-in-residence-program/",
+   "published": "2026-12-07",
+   "desc": "A USD 5,000 commission (USD 2,000 artist fee plus USD 3,000 for lab time and activities) to make a new art and technology work at Harvestworks in New York. The lead artist must live in the US; no students or PhD candidates. Free to apply; closes January 30, 2027, 11:59 pm."
+  },
+  {
+   "title": "Aesthetica Short Film Festival 2027, 360, VR and Immersive",
+   "type": "Open Call",
+   "mode": "Hybrid",
+   "region": "Europe",
+   "eligibility": [
+    "XR Creators",
+    "Artists"
+   ],
+   "deadline_date": "2027-05-31",
+   "deadline_type": null,
+   "url": "https://www.asff.co.uk/submit/",
+   "published": "2026-12-07",
+   "desc": "The York festival has a 360, VR and Immersive category with a Best VR, Immersive and 360 Project award; GBP 5,000 cash is shared across the festival's special awards. Works must run on Quest 2/3, HTC Vive or Pico Neo 3. GBP 40 by May 31, 2027, GBP 52 by the late deadline of June 6, through FilmFreeway."
   }
  ],
  "featured": {

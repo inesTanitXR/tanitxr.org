@@ -1654,7 +1654,7 @@
   {
    "slug": "games-for-change-student-challenge-2026-2027",
    "title": "Games for Change Student Challenge 2026-2027",
-   "desc": "International game design competition inviting young people aged 10 to 25 to build digital games inspired by the UN Sustainable Development Goals, with prize categories for ages 10 to 18 and university age. Educators sign up classrooms and students worldwide can submit; participation is free. Sign-ups for the 2026-2027 cycle are open and the two themes are published: “Everyone Belongs Here”, on fostering belonging, and “Bounce Back”, on building resilience. The submission deadlines for this cycle have not been published yet.",
+   "desc": "International game design competition inviting young people aged 10 to 25 to build digital games inspired by the UN Sustainable Development Goals, with prize categories for ages 10 to 18 and university age. Educators sign up classrooms and students worldwide can submit; participation is free. Competition registration for the 2026-2027 cycle runs November 9, 2026 to March 29, 2027, with two themes: \"Everyone Belongs Here\" and \"Bounce Back\".",
    "type": "Challenge",
    "eligibility": [
     "Students",
@@ -1664,8 +1664,8 @@
    "region": "Global",
    "country": "",
    "mode": "Remote",
-   "deadline_type": "Open",
-   "deadline_date": null,
+   "deadline_type": null,
+   "deadline_date": "March 29, 2027",
    "url": "https://learn.gamesforchange.org/student-challenge"
   },
   {
@@ -3304,7 +3304,7 @@
   {
    "slug": "archaive-residencies-2027-ai-and-cultural-heritage-archives",
    "title": "ARCHAIVE Residencies 2027, AI and Cultural Heritage Archives",
-   "desc": "18 residencies for artists who reuse heritage archives to question AI, each with a EUR 5,000 artist fee and technical mentoring, hosted by MEET, Sound & Vision, Public Art Lab, NewArt and Museu Zer0 from spring 2027; hybrid and remote options. Artists 18+ who are nationals of or living in a Creative Europe country (Tunisia included). Free; closes December 7, 2026, 23:55 CET.",
+   "desc": "18 residencies for artists who reuse heritage archives to question AI, each with a EUR 5,000 artist fee and technical mentoring, hosted by MEET, Sound & Vision, Public Art Lab, NewArt and Museu Zer0 from spring 2027; hybrid and remote options. Artists 18+ who are nationals of or living in a Creative Europe country (Tunisia included). Free; closes December 14, 2026, 23:55 CET (extended from December 7).",
    "type": "Residency",
    "eligibility": [
     "Artists",
@@ -3314,7 +3314,7 @@
    "country": "",
    "mode": "Hybrid",
    "deadline_type": null,
-   "deadline_date": "December 7, 2026",
+   "deadline_date": "December 14, 2026",
    "url": "https://archaive.eu/news/international-open-call-for-artists/"
   },
   {
@@ -3819,6 +3819,86 @@
    "deadline_type": null,
    "deadline_date": "March 31, 2027",
    "url": "https://filmfreeway.com/africansmartphonefilmfestival"
+  },
+  {
+   "slug": "prince-claus-seed-awards-2027",
+   "title": "Prince Claus Seed Awards 2027",
+   "desc": "EUR 5,000 awards for artists in roughly their first one to five years of practice with little institutional support, who are from and live and work in an eligible country in Africa, Asia, Latin America, the Caribbean or Eastern Europe (Tunisia is eligible). Free to apply through the Prince Claus Fund awards platform. Closes January 11, 2027, 17:00 Amsterdam time.",
+   "type": "Award",
+   "eligibility": [
+    "Artists"
+   ],
+   "region": "Global",
+   "country": "",
+   "mode": "Remote",
+   "deadline_type": null,
+   "deadline_date": "January 11, 2027",
+   "url": "https://princeclausfund.nl/prince-claus-seed-awards"
+  },
+  {
+   "slug": "mit-technology-review-innovators-under-35-2027-nominations",
+   "title": "MIT Technology Review Innovators Under 35, 2027 Nominations",
+   "desc": "MIT Technology Review's yearly list of 35 innovators under 35. Anyone, anywhere, born on or after October 2, 1992 can be nominated, and self-nomination is allowed. Free; nominations close January 19, 2027, 11:59 pm ET. No cash prize is stated.",
+   "type": "Award",
+   "eligibility": [
+    "Open to all",
+    "XR Creators",
+    "Researchers"
+   ],
+   "region": "Global",
+   "country": "",
+   "mode": "Remote",
+   "deadline_type": null,
+   "deadline_date": "January 19, 2027",
+   "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/"
+  },
+  {
+   "slug": "cyark-heritage-amplified-grant-2027",
+   "title": "CyArk Heritage Amplified Grant 2027",
+   "desc": "CyArk documents one heritage site in photorealistic 3D and builds a hosted web-based virtual experience of it with the winning team, plus a USD 1,000 honorarium for each team member (up to five). Individuals or groups with a strong connection to the site can apply, with a team of 2 to 5 and a letter of support from the site's managers; no country limit is stated. Free; closes January 22, 2027, 11:59 pm.",
+   "type": "Grant",
+   "eligibility": [
+    "Open to all",
+    "Non-profits"
+   ],
+   "region": "Global",
+   "country": "",
+   "mode": "Hybrid",
+   "deadline_type": null,
+   "deadline_date": "January 22, 2027",
+   "url": "https://www.cyark.org/grants/heritageAmplified/"
+  },
+  {
+   "slug": "harvestworks-artist-in-residence-2027",
+   "title": "Harvestworks Artist in Residence 2027",
+   "desc": "A USD 5,000 commission (USD 2,000 artist fee plus USD 3,000 for lab time and activities) to make a new art and technology work at Harvestworks in New York. The lead artist must live in the US; no students or PhD candidates. Free to apply; closes January 30, 2027, 11:59 pm.",
+   "type": "Residency",
+   "eligibility": [
+    "Artists",
+    "XR Creators"
+   ],
+   "region": "North America",
+   "country": "",
+   "mode": "In-person",
+   "deadline_type": null,
+   "deadline_date": "January 30, 2027",
+   "url": "https://www.harvestworks.org/event/open-call-2027-artists-in-residence-program/"
+  },
+  {
+   "slug": "aesthetica-short-film-festival-2027-360-vr-and-immersive",
+   "title": "Aesthetica Short Film Festival 2027, 360, VR and Immersive",
+   "desc": "The York festival has a 360, VR and Immersive category with a Best VR, Immersive and 360 Project award; GBP 5,000 cash is shared across the festival's special awards. Works must run on Quest 2/3, HTC Vive or Pico Neo 3. GBP 40 by May 31, 2027, GBP 52 by the late deadline of June 6, through FilmFreeway.",
+   "type": "Open Call",
+   "eligibility": [
+    "XR Creators",
+    "Artists"
+   ],
+   "region": "Europe",
+   "country": "",
+   "mode": "Hybrid",
+   "deadline_type": null,
+   "deadline_date": "May 31, 2027",
+   "url": "https://www.asff.co.uk/submit/"
   }
  ]
 }

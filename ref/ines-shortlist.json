@@ -418,13 +418,14 @@
   },
   {
    "slug": "mit-tr-innovators-under-35-2027",
-   "deadline": null,
-   "status": "watch",
-   "reason": "From Ines's other chat, Sept 27: nominations for the 2027 list open December 2026; self-nomination is free. Under 35 on Oct 1 of the list year. MENA regional edition is the realistic entry point (same title; regional winners are encouraged onto the global list). Frame around the technical advance: El Jem reconstruction pipeline, spARc, IEEE best paper, Niantic 'benchmark'. Semifinalists send references, a video and a résumé. When the call opens, set a real deadline and status 'new'.",
+   "deadline": "January 19, 2027, 11:59 pm ET",
+   "status": "new",
+   "reason": "Nominations are open now: free, self-nomination allowed, anyone born on or after October 2, 1992. Frame it around the technical work (the phone scanning pipeline, spARc, the IEEE best paper). Semifinalists later send references, a video and a résumé. The MENA regional edition was not checked this run.",
    "title": "MIT Technology Review Innovators Under 35 (MENA edition + global list)",
-   "url": "https://www.technologyreview.com/innovators-under-35/",
+   "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
    "added": "2026-09-27",
-   "source": "Ines's other Claude chat, pasted Sept 27"
+   "source": "Ines's other Claude chat, pasted Sept 27",
+   "updated": "2026-12-07"
   },
   {
    "slug": "ted-fellows-2027-nomination",
@@ -883,6 +884,36 @@
    "status": "new",
    "url": "https://changemakerxchange.org/ai/",
    "reason": "EUR 1,200 stipend, coaching, CXC network and a paid in-person summit (May to July 2027), ages 18 to 35, supported by SAP. Ines asked to apply on Dec 1, 2026; full draft in ref/applications/changemakerxchange-responsible-tech-ai-2027.md. Deadline 23:59 UTC+1 = 5:59 pm Eastern."
+  },
+  {
+   "slug": "cyark-heritage-amplified-grant-2027",
+   "title": "CyArk Heritage Amplified Grant 2027",
+   "deadline": "January 22, 2027, 11:59 pm",
+   "status": "new",
+   "url": "https://www.cyark.org/grants/heritageAmplified/",
+   "reason": "Made for Tanit XR: CyArk documents one heritage site in 3D and builds a hosted web experience with your team, plus USD 1,000 per team member; needs a team of 2 to 5 and a support letter from the site's managers (El Jem Museum or another site you work with). Free webinar Dec 9, 8 am Pacific.",
+   "added": "2026-12-07",
+   "source": "Dec 7 board check (watch list)"
+  },
+  {
+   "slug": "harvestworks-artist-in-residence-2027",
+   "title": "Harvestworks Artist in Residence 2027 (New York)",
+   "deadline": "January 30, 2027, 11:59 pm",
+   "status": "new",
+   "url": "https://www.harvestworks.org/event/open-call-2027-artists-in-residence-program/",
+   "reason": "USD 5,000 commission for a new art and technology work in New York, free, US-based lead artist, which you are. Needs a new piece, not a past one.",
+   "added": "2026-12-07",
+   "source": "Dec 7 board check (watch list)"
+  },
+  {
+   "slug": "prince-claus-seed-awards-2027",
+   "title": "Prince Claus Seed Awards 2027",
+   "deadline": "January 11, 2027, 17:00 Amsterdam",
+   "status": "new",
+   "url": "https://princeclausfund.nl/prince-claus-seed-awards",
+   "reason": "EUR 5,000, free, Tunisia eligible. Eligibility doubt: applicants must be from AND live and work in an eligible country, and be early career with little institutional support, so living in the US and your awards likely rule you out. Better to pass to Tunisia-based artists in the network.",
+   "added": "2026-12-07",
+   "source": "Dec 7 board check (watch list)"
   }
  ]
 }

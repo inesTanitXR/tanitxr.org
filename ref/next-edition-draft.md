@@ -1556,3 +1556,63 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 ✏️ Africa's first mobile film festival has a VR & 360 Film category for 360 and virtual reality films. English subtitles required.
 
 👉 https://filmfreeway.com/africansmartphonefilmfestival
+
+### 🌱 Prince Claus Seed Awards 2027
+
+📅 Deadline: January 11, 2027, 17:00 Amsterdam time
+
+📍 Remote; apply online
+
+👥 Artists in roughly their first one to five years of practice, from and living in an eligible country in Africa, Asia, Latin America, the Caribbean or Eastern Europe. Tunisia is eligible. Free
+
+✏️ EUR 5,000 awards for early-career artists with little institutional support so far.
+
+👉 https://princeclausfund.nl/prince-claus-seed-awards
+
+### 🏛 CyArk Heritage Amplified Grant 2027
+
+📅 Deadline: January 22, 2027, 11:59 pm (applicant webinar December 9, 8 am Pacific)
+
+📍 At your heritage site, with remote sessions in English
+
+👥 Individuals or groups with a strong connection to a heritage site, in a team of 2 to 5, with a letter of support from the site's managers. No country limit stated. Free
+
+✏️ CyArk documents the site in photorealistic 3D and builds a hosted web experience of it with you, plus USD 1,000 for each team member.
+
+👉 https://www.cyark.org/grants/heritageAmplified/
+
+### 🚀 MIT Technology Review Innovators Under 35, 2027
+
+📅 Deadline: January 19, 2027, 11:59 pm ET
+
+📍 Remote; nominate online
+
+👥 Anyone, anywhere, born on or after October 2, 1992. Self-nomination allowed. Free
+
+✏️ Nominations for the yearly list of 35 innovators under 35. No cash prize stated.
+
+👉 https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/
+
+### 🎛 Harvestworks Artist in Residence 2027 (New York)
+
+📅 Deadline: January 30, 2027, 11:59 pm
+
+📍 In person at Harvestworks, New York
+
+👥 Lead artist must live in the US; no students or PhD candidates. Free
+
+✏️ A USD 5,000 commission (USD 2,000 artist fee plus USD 3,000 for lab time) to make a new art and technology work.
+
+👉 https://www.harvestworks.org/event/open-call-2027-artists-in-residence-program/
+
+### 🥽 Aesthetica Short Film Festival 2027, 360, VR and Immersive (York)
+
+📅 Deadline: May 31, 2027 (late deadline June 6)
+
+📍 York, England; submit online through FilmFreeway
+
+👥 Makers of any country. Works must run on Quest 2/3, HTC Vive or Pico Neo 3. GBP 40, GBP 52 late
+
+✏️ A 360, VR and Immersive category with a Best VR, Immersive and 360 Project award; GBP 5,000 cash is shared across the special awards.
+
+👉 https://www.asff.co.uk/submit/
