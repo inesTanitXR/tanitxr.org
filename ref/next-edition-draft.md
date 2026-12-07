@@ -593,6 +593,7 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 | ACM IMX | linkedin.com/company/acm-imx |
 | Taiwan Contemporary Culture Lab (C-LAB) | no LinkedIn page found |
 | CINEMARE Ocean Film Festival Kiel | no LinkedIn page found |
+| Sunderland Shorts Film Festival | no LinkedIn page found |
 
 ### 🎨 EMAP European Media Art Platform Residencies 2027
 
@@ -1491,3 +1492,15 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 ✏️ A 360° fulldome category screened in Kiel's Mediendom planetarium, with awards for ocean conservation and science communication. German or English subtitles needed.
 
 👉 https://filmfreeway.com/CINEMARE
+
+### 🎞️ Sunderland Shorts Film Festival 2027, VR and Immersive
+
+📅 Deadline: February 28, 2027 (final; USD 25 through January)
+
+📍 Sunderland, England, May 3 to 9, 2027; submit online
+
+👥 VR makers anywhere with a Quest 2 build up to 20 minutes, finished after May 2025. USD 25, USD 30 at the final deadline
+
+✏️ A Best VR and Immersive award at the North East's largest short film festival, interactive or linear. No premiere rule; the award is a laurel, no cash.
+
+👉 https://filmfreeway.com/SunderlandShorts

@@ -1,6 +1,6 @@
 {
  "_what": "Every opportunity on the board, written on each build.",
- "built": "2026-12-05",
+ "built": "2026-12-06",
  "items": [
   {
    "slug": "the-kyoto-retreat-2026",
@@ -3738,6 +3738,22 @@
    "deadline_type": null,
    "deadline_date": "December 21, 2026",
    "url": "https://filmfreeway.com/CINEMARE"
+  },
+  {
+   "slug": "sunderland-shorts-film-festival-2027-vr-and-immersive",
+   "title": "Sunderland Shorts Film Festival 2027, VR and Immersive",
+   "desc": "The North East England short film festival (Sunderland, May 3 to 9, 2027) has a Best VR and Immersive award for interactive or linear works up to 20 minutes, completed after May 2025 and delivered as a Meta Quest 2 APK. Makers anywhere can enter online; USD 25 through January, USD 30 at the final deadline, February 28, 2027. No premiere rule; the award is a laurel, no cash.",
+   "type": "Open Call",
+   "eligibility": [
+    "XR Creators",
+    "Artists"
+   ],
+   "region": "Europe",
+   "country": "",
+   "mode": "Remote",
+   "deadline_type": null,
+   "deadline_date": "February 28, 2027",
+   "url": "https://filmfreeway.com/SunderlandShorts"
   }
  ]
 }

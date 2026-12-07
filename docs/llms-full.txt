@@ -7,7 +7,7 @@
 > Innovation, a US 501(c)(3). Founded and led by Ines Said.
 
 Everything on this site is free to read, quote and link. Please credit Tanit XR and link back
-to https://tanitxr.org/. Last updated 2026-12-05.
+to https://tanitxr.org/. Last updated 2026-12-06.
 
 ## What people usually want
 
@@ -25,7 +25,7 @@ How to cite an object: Tanit XR volunteers, "<title>", 3D scan, <site>, <year>, 
 
 ## Open calls and opportunities, curated by Tanit XR
 
-Updated 2026-12-05. Full board with filters: https://tanitxr.org/opportunities/
+Updated 2026-12-06. Full board with filters: https://tanitxr.org/opportunities/
 
 - The Kyoto Retreat 2026 (Residency, In-person, , deadline July 15, 2026): The Kyoto Retreat is a four-week international artist retreat in Kyoto, Japan, open to artists, curators, and writers at all career stages. Selected participants receive a roundtrip flight, private accommodation, and $800 USD for meals and local transport. https://www.kyotoretreat.com
 - HTW Berlin – IUNO AI + XR Artistic Fellowship 2026 (Fellowship, In-person, , deadline March 31, 2026): HTW Berlin’s IUNO project is an EU-funded research initiative supporting artists at the intersection of AI and XR. The selected artist or team will co-develop a project at HTW Berlin from May 2026 to January 2027, with access to equipment, mentorship, a scientific paper publication, and public networking events. https://www.berlinartlink.com/2026/02/17/open-call-htw-berlin-artistic-fellowship-ai-xr/
@@ -224,6 +224,7 @@ Updated 2026-12-05. Full board with filters: https://tanitxr.org/opportunities/
 - The Polys 2027 (7th Polys), WebXR and Immersive Awards (Award, Remote, Global, deadline January 31, 2027): Nominations for the 7th Polys, awards for immersive work designed headset-first and released in 2026, in categories including Entertainment, Education, Game and AR/MR Experience of the Year plus Developer and Innovator of the Year. No fee is shown on the nomination form. Nominations close January 31, 2027; the ceremony is April 18, 2027. https://thepolys.com/the-polys/nominate/
 - FUTURE VISION LAB 2027, C-LAB Dome Open Call (Taipei) (Open Call, Remote, Global, deadline January 4, 2027): C-LAB in Taipei takes screen-based works of at least 10 minutes for its 15 m FVL DOME (8K projection, 25.4-channel sound), shown September to October 2027. Up to 4 new works get NT$90,000 each and up to 6 existing dome works NT$40,000 each. Any age and nationality, no application fee stated; closes January 4, 2027, 17:00 Taiwan time. https://clab.org.tw/en/news/future-vision-lab-2027-open-call-starts-now
 - CINEMARE 2027, 360° FullDome Ocean Films (Kiel) (Open Call, Remote, Global, deadline December 21, 2026): The ocean film festival in Kiel, Germany (May 18 to 22, 2027) has a 360° fulldome category screened in the city's Mediendom planetarium, with awards for ocean conservation and science communication. Ocean or coast themed works from any country, German or English subtitles; EUR 10 at the late deadline, December 21, 2026. https://filmfreeway.com/CINEMARE
+- Sunderland Shorts Film Festival 2027, VR and Immersive (Open Call, Remote, Europe, deadline February 28, 2027): The North East England short film festival (Sunderland, May 3 to 9, 2027) has a Best VR and Immersive award for interactive or linear works up to 20 minutes, completed after May 2025 and delivered as a Meta Quest 2 APK. Makers anywhere can enter online; USD 25 through January, USD 30 at the final deadline, February 28, 2027. No premiere rule; the award is a laurel, no cash. https://filmfreeway.com/SunderlandShorts
 
 ## The 3D collection
 
