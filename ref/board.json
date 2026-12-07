@@ -1,6 +1,6 @@
 {
  "_what": "Every opportunity on the board, written on each build.",
- "built": "2026-12-06",
+ "built": "2026-12-07",
  "items": [
   {
    "slug": "the-kyoto-retreat-2026",
@@ -3754,6 +3754,71 @@
    "deadline_type": null,
    "deadline_date": "February 28, 2027",
    "url": "https://filmfreeway.com/SunderlandShorts"
+  },
+  {
+   "slug": "porto-post-doc-2027-full-dome-planetarium-porto",
+   "title": "Porto/Post/Doc 2027, Full Dome Planetarium (Porto)",
+   "desc": "A non-competitive Full Dome Planetarium section at Porto/Post/Doc (Porto, November 18 to 27, 2027) for fulldome works completed in 2026 or 2027, screened in the Porto Planetarium. Makers anywhere enter online; EUR 10 until January 31, 2027, then EUR 15 (April 30) and EUR 20 (July 31). Portuguese premiere required; no award for this section.",
+   "type": "Open Call",
+   "eligibility": [
+    "XR Creators",
+    "Artists"
+   ],
+   "region": "Europe",
+   "country": "",
+   "mode": "Remote",
+   "deadline_type": null,
+   "deadline_date": "January 31, 2027",
+   "url": "https://filmfreeway.com/portopostdoc"
+  },
+  {
+   "slug": "north-east-international-film-festival-2027-vr-immersive-360",
+   "title": "North East International Film Festival 2027, VR, Immersive & 360 Film (Newcastle)",
+   "desc": "NEIFF (Newcastle upon Tyne, November 15 to 22, 2027) has a VR, Immersive & 360 category for untethered VR and MR, PCVR and 360 films up to 40 minutes completed after January 1, 2022. Makers anywhere enter online for GBP 18 at every deadline, first deadline December 27, 2026, final September 26, 2027. No premiere rule; English subtitles needed.",
+   "type": "Open Call",
+   "eligibility": [
+    "XR Creators",
+    "Artists"
+   ],
+   "region": "Europe",
+   "country": "",
+   "mode": "Remote",
+   "deadline_type": null,
+   "deadline_date": "September 26, 2027",
+   "url": "https://filmfreeway.com/NorthEastInternationalFilmFestival-1"
+  },
+  {
+   "slug": "nottingham-film-festival-2027-virtual-reality-or-360-videos",
+   "title": "Nottingham Film Festival 2027, Virtual Reality or 360 Videos",
+   "desc": "Nottingham Film Festival (November 21 to 27, 2027) shows VR and 360 works in headsets and gives a Best VR award. Works finished after January 1, 2026, any country, no premiere rule; GBP 4.99 until December 31, 2026, rising monthly to GBP 13.99 at the final deadline, September 30, 2027. No cash prize stated.",
+   "type": "Open Call",
+   "eligibility": [
+    "XR Creators",
+    "Artists"
+   ],
+   "region": "Europe",
+   "country": "",
+   "mode": "Remote",
+   "deadline_type": null,
+   "deadline_date": "September 30, 2027",
+   "url": "https://filmfreeway.com/NottinghamFilmFestival"
+  },
+  {
+   "slug": "african-smartfilm-international-film-festival-2027-vr-360-fi",
+   "title": "African SmartFilm International Film Festival 2027, VR & 360 Film (Lagos)",
+   "desc": "Africa's first mobile film festival (Lagos, December 16 to 19, 2027) has a VR & 360 Film category. Free for entries by March 31, 2027, then USD 20 (July 31) and USD 25.50 (September 30). Makers from any country; English subtitles required. No cash amounts stated.",
+   "type": "Open Call",
+   "eligibility": [
+    "XR Creators",
+    "Artists",
+    "Open to all"
+   ],
+   "region": "Africa",
+   "country": "",
+   "mode": "Remote",
+   "deadline_type": null,
+   "deadline_date": "March 31, 2027",
+   "url": "https://filmfreeway.com/africansmartphonefilmfestival"
   }
  ]
 }
