@@ -4336,6 +4336,9 @@ PRESS = [
     {"k": "Podcast", "t": "Voices of VR #1728, Preserving Tunisian Cultural Heritage with Tanit XR",
      "d": "Kent Bye interviewed Ines Said at AWE USA 2026 about phone-based reality capture, volunteers and heritage at risk.",
      "u": "https://voicesofvr.com/1728-preserving-tunisian-cultural-heritage-with-tanit-xr-reality-capture", "date": "July 2, 2026", "anchor": "voices", "img": "voicesofvr.png", "logo": True},
+    {"k": "Talk", "t": "EMERGE, Machine Learning and Citizen Science: Tanit XR",
+     "d": "Ines Said talked about Tanit XR and answered questions at the monthly lunch and learn of EMERGE, a University of Florida citizen science project built on the NASA GLOBE Observer program and supported by ESIP.",
+     "u": "https://us06web.zoom.us/meeting/register/5Ocw31rtR1inKRG5HxcZUw", "date": "December 3, 2026", "anchor": "emerge", "img": "sv-IMG_1315.jpg", "logo": False},
     {"k": "Talk", "t": "AWE USA 2026, From Scans to XR: A Practical Pipeline for Cultural Heritage",
      "d": "Ines Said and Margarita Johnson presented Tanit XR's pipeline at Augmented World Expo USA 2026 in Long Beach, California, on 18 June.",
      "u": "https://www.awexr.com/usa-2026/speakers/2677-ines-said", "date": "June 2026", "anchor": "awe", "img": "awe.svg", "logo": True},
@@ -4923,7 +4926,7 @@ scanning days.</p></div>
 
 
 def build_press():
-    groups = [("Awards", ["auggie"]), ("Exhibitions", ["xrwomen"]), ("Talks & events", ["awe", "eljem", "immersegt", "citycamp"]),
+    groups = [("Awards", ["auggie"]), ("Exhibitions", ["xrwomen"]), ("Talks & events", ["emerge", "awe", "eljem", "immersegt", "citycamp"]),
               ("Podcasts & video", ["spotlight", "voices", "niantic"]), ("Articles", ["aljazeera-ai", "aljazeera", "carthage", "medium"]),
               ("Partnerships", ["nigeria"])]
     by = {x["anchor"]: x for x in PRESS}

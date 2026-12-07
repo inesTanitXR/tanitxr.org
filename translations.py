@@ -977,6 +977,12 @@ FR = {
         'La cour du musée virtuel avec un bassin, des terrasses et un auvent sculpté',
     'Voices of VR #1728, Preserving Tunisian Cultural Heritage with Tanit XR':
         'Voices of VR #1728, préserver le patrimoine culturel tunisien avec Tanit XR',
+    'EMERGE, Machine Learning and Citizen Science: Tanit XR':
+        'EMERGE, apprentissage automatique et science participative : Tanit XR',
+    "Ines Said talked about Tanit XR and answered questions at the monthly lunch and learn of EMERGE, a University of Florida citizen science project built on the NASA GLOBE Observer program and supported by ESIP.":
+        "Ines Said a présenté Tanit XR et répondu aux questions lors du déjeuner-conférence mensuel d'EMERGE, un projet de science participative de l'University of Florida, construit sur le programme GLOBE Observer de la NASA et soutenu par ESIP.",
+    'December 3, 2026':
+        '3 décembre 2026',
     'Carved Architectural Blocks with Laurel Motifs, Water Temple, Zaghouan':
         'Blocs architecturaux sculptés à motifs de laurier, Temple des Eaux, Zaghouan',
     'Carved Architectural Block with Laurel Motifs, Water Temple, Zaghouan':
@@ -3512,6 +3518,12 @@ AR = {
         'فناء المتحف الافتراضي ببركة وشرفات ومظلة منحوتة',
     'Voices of VR #1728, Preserving Tunisian Cultural Heritage with Tanit XR':
         'Voices of VR #1728، حفظ التراث الثقافي التونسي مع Tanit XR',
+    'EMERGE, Machine Learning and Citizen Science: Tanit XR':
+        'EMERGE، تعلّم الآلة وعلوم المواطن: Tanit XR',
+    "Ines Said talked about Tanit XR and answered questions at the monthly lunch and learn of EMERGE, a University of Florida citizen science project built on the NASA GLOBE Observer program and supported by ESIP.":
+        'تحدّثت Ines Said عن Tanit XR وأجابت عن الأسئلة في جلسة الغداء التعليمية الشهرية لمشروع EMERGE، وهو مشروع لعلوم المواطن في University of Florida مبني على برنامج GLOBE Observer التابع لـ NASA ومدعوم من ESIP.',
+    'December 3, 2026':
+        '3 ديسمبر 2026',
     'Carved Architectural Blocks with Laurel Motifs, Water Temple, Zaghouan':
         'كتل معمارية منقوشة بزخارف الغار، معبد المياه، زغوان',
     'Carved Architectural Block with Laurel Motifs, Water Temple, Zaghouan':
