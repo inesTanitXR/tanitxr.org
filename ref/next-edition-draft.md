@@ -594,6 +594,10 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 | Taiwan Contemporary Culture Lab (C-LAB) | no LinkedIn page found |
 | CINEMARE Ocean Film Festival Kiel | no LinkedIn page found |
 | Sunderland Shorts Film Festival | no LinkedIn page found |
+| Porto/Post/Doc | no LinkedIn page found |
+| North East International Film Festival | no LinkedIn page found |
+| Nottingham Film Festival | no LinkedIn page found |
+| African SmartFilm International Film Festival | no LinkedIn page found |
 
 ### 🎨 EMAP European Media Art Platform Residencies 2027
 
@@ -1504,3 +1508,51 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 ✏️ A Best VR and Immersive award at the North East's largest short film festival, interactive or linear. No premiere rule; the award is a laurel, no cash.
 
 👉 https://filmfreeway.com/SunderlandShorts
+
+### 🌌 Porto/Post/Doc 2027, Full Dome Planetarium (Porto)
+
+📅 Deadline: January 31, 2027 (early); April 30 and July 31, 2027 after
+
+📍 Porto, Portugal, November 18 to 27, 2027; submit online
+
+👥 Makers of any country with a fulldome work completed in 2026 or 2027. EUR 10 early, then EUR 15 and 20
+
+✏️ A non-competitive section that screens fulldome works in the Porto Planetarium during the city's documentary and experimental film festival. Portuguese premiere required.
+
+👉 https://filmfreeway.com/portopostdoc
+
+### 🥽 North East International Film Festival 2027, VR, Immersive & 360 Film (Newcastle)
+
+📅 Deadline: September 26, 2027 (first deadline December 27, 2026; same fee throughout)
+
+📍 Newcastle upon Tyne, England, November 15 to 22, 2027; submit online
+
+👥 Makers of any country with a VR, MR or 360 work up to 40 minutes, finished after January 1, 2022. GBP 18
+
+✏️ A VR, immersive and 360 category that takes untethered VR and MR, PCVR and 360 film. No premiere rule.
+
+👉 https://filmfreeway.com/NorthEastInternationalFilmFestival-1
+
+### 🏹 Nottingham Film Festival 2027, Virtual Reality or 360 Videos
+
+📅 Deadline: December 31, 2026 for GBP 4.99; final deadline September 30, 2027
+
+📍 Nottingham, England, November 21 to 27, 2027; submit online
+
+👥 Makers of any country with a VR or 360 work finished after January 1, 2026. GBP 4.99, rising monthly to GBP 13.99
+
+✏️ A VR and 360 category shown in headsets, with a Best VR award. No premiere rule; works in progress accepted.
+
+👉 https://filmfreeway.com/NottinghamFilmFestival
+
+### 📱 African SmartFilm International Film Festival 2027, VR & 360 Film (Lagos)
+
+📅 Deadline: March 31, 2027 (free); July 31 and September 30, 2027 after
+
+📍 Lagos, Nigeria, December 16 to 19, 2027; submit online
+
+👥 Makers of any country. Free until March 31, then USD 20 and 25.50
+
+✏️ Africa's first mobile film festival has a VR & 360 Film category for 360 and virtual reality films. English subtitles required.
+
+👉 https://filmfreeway.com/africansmartphonefilmfestival
