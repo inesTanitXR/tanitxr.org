@@ -1970,6 +1970,27 @@
    "source": "suggestion",
    "raw": "Accepted Nov 29",
    "status": "still held: gnration.pt refused connections again"
+  },
+  {
+   "key": "berkman klein center fellowships 2027-2028 open call",
+   "date": "2026-12-09",
+   "source": "screenshot",
+   "raw": "Tanit Inbox/shot-2.png (Dec 7), newsletter email screenshot",
+   "status": "suggestion raised on the report page: AI research fellowship, not XR or art; Jan 8, 2027, 11:59 pm ET read on cyber.harvard.edu"
+  },
+  {
+   "key": "nova fellows program nova games foundation",
+   "date": "2026-12-09",
+   "source": "share",
+   "raw": "Tanit Inbox/shot-4.png + shot-2.html (Dec 7), LinkedIn post by the foundation",
+   "status": "suggestion raised on the report page: USD 100,000 game grants, only for students and recent graduates of 13 partner universities; Jan 10, 2027 read on novagamesfoundation.org"
+  },
+  {
+   "key": "gerda henkel foundation grant news djerba heritage project",
+   "date": "2026-12-09",
+   "source": "share",
+   "raw": "Tanit Inbox/shot-3.png + shot.html (Dec 7), LinkedIn post",
+   "status": "watch list: news about a funder, no open call in the post; Gerda Henkel Patrimonies is already on the watch list"
   }
  ],
  "slack_last_ts": "1795516367.000000",
@@ -2237,6 +2258,12 @@
    "file": "shot-2.png",
    "raw": "screenshot, Korean Cultural Center DC newsletter",
    "what": "K-Art Song Storytelling Workshop (concert and storytelling), Korean Cultural Center DC, Tue Dec 8, 5:30 to 7:30 pm"
+  },
+  {
+   "date": "2026-12-09",
+   "file": "shot.png",
+   "raw": "screenshot of a group chat image (Dec 6)",
+   "what": "Georgetown Arabic Music Ensemble, Arabic Maqam Concert, Gonda Theater, Dec 8, 7 pm, free (already past)"
   }
  ]
 }
