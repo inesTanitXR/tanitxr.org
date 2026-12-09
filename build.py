@@ -321,7 +321,8 @@ header.site.scrolled .logo img,header.site.solid .logo img{height:68px}
 .hside{display:flex;align-items:center;gap:26px;width:100%;min-width:0}
 /* both link groups sit the same distance from the logo; socials pin to the far left, donate/langs to the far right */
 .hl{justify-content:flex-end}
-.hl .socials{margin-inline-end:auto}
+.hl .socials{margin-inline-end:0}
+.hl .sx-open{margin-inline-end:auto}
 .hr{justify-content:flex-start}
 .hcta{display:flex;align-items:center;gap:16px;margin-inline-start:auto}
 .hlinks{display:flex;align-items:center;gap:44px}
@@ -339,9 +340,11 @@ header.site.solid .hlinks a:hover,header.site.scrolled .hlinks a:hover,
 header.site.solid .hlinks a.on,header.site.scrolled .hlinks a.on{color:var(--gold-text)}
 header.site.solid .socials a,header.site.scrolled .socials a{color:var(--gray)}
 @media(max-width:1470px){header.site .socials{display:none}}
-@media(max-width:1320px){.hlinks{gap:24px}.hlinks a{font-size:15px}.hcta{gap:10px}header.site .bar{gap:34px}
+@media(max-width:1600px){.hlinks{gap:24px}.hlinks a{font-size:15px}.hcta{gap:10px}header.site .bar{gap:34px}
   header.site .donate{padding:8px 16px}header.site .logo img{height:80px}
   header.site.scrolled .logo img,header.site.solid .logo img{height:62px}}
+@media(max-width:1345px){.hlinks{gap:16px}.hlinks a{font-size:14.5px}.hside{gap:16px}.hcta{gap:8px}
+  header.site .bar{gap:22px}}
 #mobnav{display:none}
 .drop{position:relative}
 .drop>a::after{content:" ▾";font-size:11px}
@@ -806,6 +809,32 @@ form.nice .hint{font-size:13px;color:var(--gray);margin-top:5px}
 .trend a{display:flex;gap:12px;align-items:center;text-decoration:none;font-size:14.5px;font-weight:500}
 .trend a img{width:56px;height:56px;border-radius:8px;object-fit:cover;flex:none}
 .trend a:hover{color:var(--gold-text)}
+.sx-open{display:inline-flex;align-items:center;color:rgba(255,255,255,.9);padding:6px}
+.sx-open:hover{color:var(--gold)}
+header.site.solid .sx-open,header.site.scrolled .sx-open{color:var(--ink)}
+header.site.solid .sx-open:hover,header.site.scrolled .sx-open:hover{color:var(--gold-text)}
+.sx-open svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+section.pad.sx-page{padding-top:190px}
+@media(max-width:1240px){section.pad.sx-page{padding-top:120px}}
+.sx-form input{width:100%;font:inherit;font-size:19px;padding:15px 20px;border:1.5px solid var(--mist);border-radius:10px;
+  background:#fff;margin-top:22px}
+.sx-form input:focus{outline:none;border-color:var(--gold)}
+.sx-count{color:var(--gray);font-size:14px;margin:14px 0 6px;min-height:20px}
+.sx-hit{display:block;padding:16px 0;border-bottom:1px solid var(--mist);text-decoration:none}
+.sx-hit b{display:block;font-size:18px;margin:5px 0 4px}
+.sx-hit:hover b{color:var(--gold-text)}
+.sx-kind{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--gold-text)}
+.sx-snip{display:block;color:var(--gray);font-size:14.5px;line-height:1.5}
+.sx-hint{margin-top:26px;font-size:14.5px;color:var(--gray)}
+.sx-hint a{color:var(--gold-text);font-weight:700}
+.nws-jump{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 38px}
+.nws-jump a{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--mist);border-radius:24px;
+  padding:8px 18px;font-size:14.5px;font-weight:700;text-decoration:none;background:#fff}
+.nws-jump a:hover{border-color:var(--gold);color:var(--gold-text)}
+.nws-jump a b{font-weight:500;color:var(--gray);font-size:13px}
+.nws-sec{scroll-margin-top:110px}
+.trend .trend-all{margin-top:20px;font-size:14.5px}
+.trend .trend-all a{display:inline;font-weight:700;color:var(--gold-text)}
 
 /* partners */
 .partners{display:flex;flex-wrap:wrap;gap:38px;align-items:center;justify-content:center}
@@ -2838,9 +2867,8 @@ NAV = [
         ("Impact in numbers", "impact.html"),
     ]),
     ("Our Team", "team.html"),
-    ("News", "news.html"),
+    ("Stories", "news.html"),
     ("Get Involved", "volunteer.html", [
-        ("2 Dec online: Was Queen Elissa real?", "elissa.html"),
         ("Volunteer", "volunteer.html"),
         ("Scanning Guide", "scanning-guide.html"),
         ("Splats With Phones course", "splats-with-phones.html"),
@@ -2891,27 +2919,40 @@ def header_html(active, transparent, fname="index.html"):
 <a href="{FACEBOOK}" target="_blank" rel="noopener" aria-label="Facebook">{ICO_FB}</a>
 </div>"""
     donate = f'<a class="donate" href="{DONATE_URL}" target="_blank" rel="noopener">Donate</a>'
+    find = (f'<a class="sx-open" href="search.html" aria-label="{term("Search")}" title="{term("Search")}">'
+            '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/>'
+            '<path d="M20 20l-3.8-3.8"/></svg></a>')
     cls = "site" if transparent else "site solid"
     return f"""<header class="{cls}"><div class="bar">
-<div class="hside hl">{socials}<div class="hlinks">{left}</div></div>
+<div class="hside hl">{socials}{find}<div class="hlinks">{left}</div></div>
 <a class="logo" href="index.html"><img src="{logo}" alt="Tanit XR"></a>
 <div class="hside hr"><div class="hlinks">{right}</div><div class="hcta">{donate}{lang_switcher(fname)}</div></div>
 <button id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
 </div>
 <nav id="mobnav">{_nav_items(NAV, active)}
+<a class="sx-mob" href="search.html">{term("Search")}</a>
 {donate}
 {lang_switcher(fname)}
 </nav></header>"""
 
 
+def latest_stories(n=3):
+    """The newest stories (announcements only fill the gap if there are too few stories)."""
+    newest = sorted(NEWS, key=lambda x: x["date"], reverse=True)
+    return ([x for x in newest if not is_note(x)] + [x for x in newest if is_note(x)])[:n]
+
+
 def trending_html():
+    # This block sits above the footer of every page. It used to be a fixed "Trending now"
+    # list (two scans and the two oldest posts), so a new story never showed up in it.
     rows = []
-    for title, href, thumb in TRENDING:
-        t = img(thumb, 300) if thumb else None
-        timg = f'<img src="{t}" alt="{esc(title)}">' if t else ""
-        rows.append(f'<a href="{href}">{timg}<span>{esc(title)}</span></a>')
+    for x in latest_stories(3):
+        t = img(x["img"], 300) if x.get("img") else None
+        timg = f'<img src="{t}" alt="{esc(x["title"])}" loading="lazy">' if t else ""
+        rows.append(f'<a href="{x["href"]}">{timg}<span>{esc(x["title"])}</span></a>')
     return f"""<section class="trend pad-sm"><div class="wrap">
-<h3>Trending now</h3><div class="row">{''.join(rows)}</div></div></section>"""
+<h3>{term("Latest stories")}</h3><div class="row">{''.join(rows)}</div>
+<p class="trend-all"><a href="news.html">{term("All news and stories")} →</a></p></div></section>"""
 
 
 def footer_html():
@@ -2932,7 +2973,7 @@ public everywhere.</p>
 <a href="galleries.html">Galleries</a>
 <a href="community.html">Community</a>
 <a href="museum.html">Virtual Museum</a>
-<a href="news.html">News</a>
+<a href="news.html">Stories</a>
 <a href="opportunities.html">Opportunities</a></div>
 <div><h4>Get Involved</h4>
 <a href="volunteer.html" style="color:var(--gold);font-weight:700">Volunteer →</a>
@@ -3684,6 +3725,7 @@ def page(fname, title, body, active=None, transparent=False, desc=TAGLINE, trend
         f.write(dedash(doc))
     if not is_404:
         SITEMAP.append(out_dir_rel)
+        _search_add(fname, out_dir_rel, doc, desc)
     if not (is_index or is_404):
         # flat alias (archive.html -> archive/) so links shared before the rename keep working
         stem = fname[:-5]
@@ -3719,6 +3761,94 @@ def page(fname, title, body, active=None, transparent=False, desc=TAGLINE, trend
                 f'<meta http-equiv="refresh" content="0;url={target}">'
                 f'<script>location.replace("{target}"+location.hash);</script></head>'
                 f'<body><p><a href="{target}">Continue to {esc(title)}</a></p></body></html>')
+
+
+# ---- site search: one small JSON file per language, read by search.html in the browser.
+# Every page that page() writes is listed with its title, description and opening text.
+SEARCH = {}
+_SEARCH_SKIP = {"search.html", "thank-you.html", "coming-soon.html", "privacy.html", "create-profile.html"}
+
+
+def _search_add(fname, out_dir_rel, doc, desc):
+    if fname in _SEARCH_SKIP or 'name="robots" content="noindex' in doc:
+        return
+    kind = ("story" if fname.startswith("news/") else "scan" if fname.startswith("archive/")
+            else "person" if fname.startswith("team/") else "page")
+    m = re.search(r"<title>(.*?)</title>", doc, re.S)
+    title = re.sub(r"\s*[\u2013|-]\s*TANIT XR\s*$", "", htmod.unescape(m.group(1)).strip(), flags=re.I) if m else fname
+    main = doc.split("</header>", 1)[-1]
+    for stop in ('<section class="trend', '<footer class="site"'):
+        main = main.split(stop, 1)[0]
+    main = re.sub(r"<(script|style|nav|form)\b.*?</\1>", " ", main, flags=re.S)
+    text = re.sub(r"\s+", " ", htmod.unescape(re.sub(r"<[^>]+>", " ", main))).strip()
+    thumb = re.search(r'<meta property="og:image" content="([^"]*)"', doc)
+    SEARCH.setdefault(LANG, []).append({
+        "t": title, "u": "/" + out_dir_rel, "k": kind,
+        "d": htmod.unescape(desc or "")[:220],
+        "x": text[:6000 if kind == "story" else 900]})
+
+
+def write_search_index():
+    with open(os.path.join(DOCS, LANG_DIRS[LANG], "search.json"), "w", encoding="utf-8") as f:
+        json.dump(SEARCH.get(LANG, []), f, ensure_ascii=False, separators=(",", ":"))
+
+
+def build_search():
+    labels = {"story": term("Story"), "scan": term("3D scan"), "person": term("Person"), "page": term("Page")}
+    body = f"""
+<section class="pad sx-page"><div class="wrap" style="max-width:860px">
+<h1 class="sec-title" style="text-align:start">{term("Search the site")}</h1>
+<form class="sx-form" role="search" onsubmit="return false">
+<input id="sx-q" type="search" autocomplete="off" autofocus aria-label="{term("Search the site")}"
+ placeholder="{term("A place, an object, a person, an event")}">
+</form>
+<p id="sx-count" class="sx-count" aria-live="polite"></p>
+<div id="sx-out" data-none="{term("Nothing found for")}" data-n="{term("results")}"
+ data-story="{labels['story']}" data-scan="{labels['scan']}" data-person="{labels['person']}" data-page="{labels['page']}"></div>
+<p class="sx-hint">{term("Try")}: <a href="search.html?q=Carthage">Carthage</a> · <a href="search.html?q=mosaic">mosaic</a> ·
+<a href="search.html?q=embassy">embassy</a> · <a href="search.html?q=workshop">workshop</a> · <a href="search.html?q=Kairouan">Kairouan</a></p>
+</div></section>
+<script>
+(function(){{
+  const q=document.getElementById('sx-q'),out=document.getElementById('sx-out'),cnt=document.getElementById('sx-count');
+  const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f\\u064b-\\u0652]/g,'');
+  const escH=s=>{{const d=document.createElement('span');d.textContent=s||'';return d.innerHTML}};
+  let idx=null;
+  fetch('/{LANG_DIRS[LANG]}search.json').then(r=>r.json()).then(j=>{{
+    idx=j.map(e=>({{e,t:norm(e.t),d:norm(e.d),x:norm(e.x)}}));run();}}).catch(()=>{{}});
+  function snippet(e,words){{
+    const nx=norm(e.x);let at=-1;
+    for(const w of words){{at=nx.indexOf(w);if(at>=0)break}}
+    if(at<0||words.every(w=>norm(e.t).includes(w)))return e.d||e.x.slice(0,170);
+    const a=Math.max(0,at-70);
+    return (a?'…':'')+e.x.slice(a,at+130)+'…';
+  }}
+  function run(){{
+    if(!idx)return;
+    const words=norm(q.value).split(/\\s+/).filter(w=>w.length>1);
+    if(!words.length){{out.innerHTML='';cnt.textContent='';return}}
+    const hits=[];
+    for(const r of idx){{
+      let sc=0,ok=true;
+      for(const w of words){{
+        const a=r.t.includes(w),b=r.d.includes(w),c=r.x.includes(w);
+        if(!(a||b||c)){{ok=false;break}}
+        sc+=(a?6:0)+(b?2:0)+(c?1:0);
+      }}
+      if(ok){{if(r.e.k==='story')sc+=2;hits.push([sc,r.e])}}
+    }}
+    hits.sort((a,b)=>b[0]-a[0]);
+    cnt.textContent=hits.length?hits.length+' '+out.dataset.n:out.dataset.none+' "'+q.value.trim()+'"';
+    out.innerHTML=hits.slice(0,40).map(([s,e])=>'<a class="sx-hit" href="'+e.u+'"><span class="sx-kind sx-'+e.k+'">'
+      +escH(out.dataset[e.k])+'</span><b>'+escH(e.t)+'</b><span class="sx-snip">'+escH(snippet(e,words))+'</span></a>').join('');
+    try{{history.replaceState(null,'','?q='+encodeURIComponent(q.value.trim()))}}catch(_){{}}
+  }}
+  q.value=new URLSearchParams(location.search).get('q')||'';
+  let t;q.addEventListener('input',()=>{{clearTimeout(t);t=setTimeout(run,120)}});
+}})();
+</script>"""
+    page("search.html", term("Search"), body, trending=False,
+         desc="Search Tanit XR: every 3D scan, story, person and page on the site.")
 
 
 def page_hero(title, crumb=None, bg=None, pos="center"):
@@ -4313,13 +4443,6 @@ def _find_featured():
     return out or MODELS[:3]
 
 FEATURED = _find_featured()
-TRENDING = []  # (title, href, thumb-url), filled after models/news known
-_tr_models = [m for m in MODELS if "Punic Stela" in m["title"] or "Corinthian Capital" in m["title"]][:2]
-for m in _tr_models:
-    TRENDING.append((m["title"], m["href"], m["img"]))
-for n in sorted(NEWS, key=lambda x: x["date"]):
-    TRENDING.append((n["title"], n["href"], n["img"]))
-TRENDING = TRENDING[:4]
 
 
 # ---------------------------------------------------------------- pages
@@ -4546,6 +4669,14 @@ def build_home():
           f'<div class="more">Read More →</div></a>'
         for p in TEAM)
 
+    # the three newest stories, so the home page always leads to the latest write-up
+    stories = "".join(
+        f'<a class="card" href="{n["href"]}"><div class="ph"><img src="{img(n["img"], 800)}" '
+        f'alt="{esc(n["title"])}" loading="lazy"></div><div class="tx">'
+        f'<div class="meta">{n["date"]}' + (f' · {esc(news_author(n)[1])}' if news_author(n)[1] else "")
+        + f'</div><h3>{esc(n["title"])}</h3></div></a>'
+        for n in latest_stories(3))
+
     quotes = [
         ("I joined Tanit XR because I didn’t want to see our history disappear. When you walk through ruins in "
          "Carthage or Dougga, you can already see the erosion and damage from weather and time. Volunteering with "
@@ -4619,6 +4750,13 @@ open archive of Tunisia’s heritage, which we hope will be a model for other un
 <p style="margin-top:34px"><a class="btn btn-line" href="archive.html">Open the Full Archive</a></p>
 </div></section>
 
+<section class="pad cream" id="stories"><div class="wrap center">
+<div class="eyebrow">{term("Latest stories")}</div>
+<h2 class="sec-title">{term("From the field and the community")}</h2>
+<div class="cards" style="text-align:start;margin-top:34px">{stories}</div>
+<p style="margin-top:34px"><a class="btn btn-line" href="news.html">{term("All news and stories")}</a></p>
+</div></section>
+
 {events_block(cloud=True)}
 <section class="pad collection-band"><div class="wrap">
 <div class="cb-grid">
@@ -4651,7 +4789,7 @@ each maker's own gallery, or put on a headset.</p>
 <div class="partners" style="margin-top:22px">{partners}</div>
 </div></section>
 """
-    page("index.html", "Home", body, transparent=True,
+    page("index.html", "Home", body, transparent=True, trending=False,
          share_title="Tunisia's heritage, scanned in 3D", share_img="share-card-2026-11.jpg",
          desc="Tanit XR is a volunteer nonprofit preserving Tunisia's endangered heritage in 3D. Explore Carthage, Kairouan, Zaghouan and the medina of Tunis as free 3D models you can turn in your browser, in AR and in VR.",
          jsonld=[{"@context": "https://schema.org", "@type": "WebSite", "name": "Tanit XR", "url": SITE_URL,
@@ -6549,10 +6687,10 @@ def build_news():
     stories = [n for n in newest if not is_note(n)]
     notes = [n for n in newest if is_note(n)]
 
-    def section(title, blurb, items):
+    def section(title, blurb, items, anchor):
         if not items:
             return ""
-        return f"""<h2 class="sec-title" style="text-align:start;margin-top:8px">{title}</h2>
+        return f"""<h2 class="sec-title nws-sec" id="{anchor}" style="text-align:start;margin-top:8px">{title}</h2>
 <p style="color:var(--gray);max-width:62ch;margin:6px 0 26px">{blurb}</p>
 <div class="cards">{"".join(card(n) for n in items)}</div>"""
 
@@ -6560,11 +6698,16 @@ def build_news():
 {page_hero(term("News and stories"), "News", bg="aug-PXL_0811_150055.jpg")}
 {events_block(cloud=False)}
 <section class="pad"><div class="wrap">
-{section(term("Stories"), term("Written by our volunteers: what they scanned, and what they found out about it."), stories)}
+<nav class="nws-jump" aria-label="{term("News and stories")}">
+<a href="news.html#stories">{term("Stories")} <b>{len(stories)}</b></a>
+{f'<a href="news.html#announcements">{term("Announcements")} <b>{len(notes)}</b></a>' if notes else ''}
+<a href="news.html#press">{term("Press &amp; Recognition")}</a>
+</nav>
+{section(term("Stories"), term("Written by our volunteers: what they scanned, and what they found out about it."), stories, "stories")}
 <div style="height:54px"></div>
-{section(term("Announcements"), term("What we are doing and where we will be."), notes)}
+{section(term("Announcements"), term("What we are doing and where we will be."), notes, "announcements")}
 <div style="height:54px"></div>
-<h2 class="sec-title" style="text-align:start;margin-top:8px">{term("Press &amp; Recognition")}</h2>
+<h2 class="sec-title nws-sec" id="press" style="text-align:start;margin-top:8px">{term("Press &amp; Recognition")}</h2>
 <p style="color:var(--gray);max-width:62ch;margin:6px 0 26px">{term("Awards, talks, podcasts and articles about Tanit XR.")}</p>
 {press_cards(PRESS[:6])}
 <p style="margin-top:26px"><a class="btn btn-line" href="press.html">{term("All press, talks and papers")}</a></p>
@@ -6572,6 +6715,7 @@ def build_news():
     _newest = (stories or newest)
     _nxt_news = ((None, "/" + LANG_DIRS[LANG] + _newest[0]["href"][:-5] + "/") if _newest else None)
     page("news.html", term("News and stories"), body, active="news.html", nura_next=_nxt_news,
+         trending=False,
          desc="Stories written by Tanit XR volunteers about Carthage and Tunisian heritage, "
               "and announcements about where the project will be next.")
 
@@ -9017,6 +9161,12 @@ TERMS = {
            "Process and send": "Traiter et envoyer", "Tips and support": "Conseils et aide",
            "Sign the consent form": "Signer le formulaire de consentement",
            "Scanning guide sections": "Sections du guide de numérisation",
+           "Latest stories": "Derniers récits", "All news and stories": "Toutes les actualités et tous les récits",
+           "From the field and the community": "Du terrain et de la communauté",
+           "Search": "Rechercher", "Search the site": "Rechercher sur le site",
+           "A place, an object, a person, an event": "Un lieu, un objet, une personne, un événement",
+           "Nothing found for": "Aucun résultat pour", "results": "résultats", "Try": "Essayez",
+           "Story": "Récit", "3D scan": "Scan 3D", "Person": "Personne", "Page": "Page",
            "News and stories": "Actualités et récits", "Stories": "Récits",
            "Announcements": "Annonces", "Announcement": "Annonce",
            "Written by our volunteers: what they scanned, and what they found out about it.":
@@ -9087,6 +9237,12 @@ TERMS = {
            "Process and send": "المعالجة والإرسال", "Tips and support": "نصائح ومساعدة",
            "Sign the consent form": "توقيع استمارة الموافقة",
            "Scanning guide sections": "أقسام دليل المسح",
+           "Latest stories": "أحدث الحكايات", "All news and stories": "كل الأخبار والحكايات",
+           "From the field and the community": "من الميدان ومن المجتمع",
+           "Search": "بحث", "Search the site": "ابحث في الموقع",
+           "A place, an object, a person, an event": "مكان، قطعة، شخص، فعالية",
+           "Nothing found for": "لا نتائج عن", "results": "نتائج", "Try": "جرّب",
+           "Story": "حكاية", "3D scan": "مسح ثلاثي الأبعاد", "Person": "شخص", "Page": "صفحة",
            "News and stories": "أخبار وحكايات", "Stories": "حكايات",
            "Announcements": "إعلانات", "Announcement": "إعلان",
            "Written by our volunteers: what they scanned, and what they found out about it.":
@@ -9347,6 +9503,8 @@ def main():
         build_support()
         build_partners()
         build_misc()
+        build_search()
+        write_search_index()
         print(f"  {LANG}: done")
     LANG = "en"
     build_redirects()
