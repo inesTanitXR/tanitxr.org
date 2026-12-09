@@ -293,6 +293,18 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 
 👉 https://tanitxr.org/go/teeem-foundation-community-impact-grants-2026/?ref=nl21
 
+### 💃 ZED Festival Internazionale Videodanza 2027, XR Dance Experiences (Bologna)
+
+📅 Deadline: April 30, 2027
+
+📍 Bologna, Italy, July 1 to 4, 2027; submit online through FilmFreeway
+
+👥 Makers of any country with an XR work about dance or movement, made for a VR headset and released in 2021 or later. Free
+
+✏️ An XR section at a dance film festival, shown on up to four VR installations. No length limit; English subtitles where there is dialogue. No prize stated.
+
+👉 https://filmfreeway.com/ZEDFestivalInternazionaleVideodanza
+
 ## 🏷 Pages to tag
 
 | Mention | LinkedIn page |
@@ -1616,3 +1628,4 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 ✏️ A 360, VR and Immersive category with a Best VR, Immersive and 360 Project award; GBP 5,000 cash is shared across the special awards.
 
 👉 https://www.asff.co.uk/submit/
+| ZED Festival Internazionale Videodanza | no LinkedIn page found |

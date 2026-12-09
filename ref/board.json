@@ -3899,6 +3899,22 @@
    "deadline_type": null,
    "deadline_date": "May 31, 2027",
    "url": "https://www.asff.co.uk/submit/"
+  },
+  {
+   "slug": "zed-festival-internazionale-videodanza-2027-xr-dance-experie",
+   "title": "ZED Festival Internazionale Videodanza 2027, XR Dance Experiences (Bologna)",
+   "desc": "ZED Festival in Bologna (July 1 to 4, 2027) takes XR works about dance, choreography and movement made for a VR headset and released in 2021 or later. Entry is free through FilmFreeway and there is no duration limit. English subtitles are required where there is dialogue.",
+   "type": "Open Call",
+   "eligibility": [
+    "XR Creators",
+    "Artists"
+   ],
+   "region": "Global",
+   "country": "",
+   "mode": "Remote",
+   "deadline_type": null,
+   "deadline_date": "April 30, 2027",
+   "url": "https://filmfreeway.com/ZEDFestivalInternazionaleVideodanza"
   }
  ]
 }

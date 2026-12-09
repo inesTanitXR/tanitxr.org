@@ -175,6 +175,7 @@ _Dec 3: the Dec 4 edition took the number 22 because the Nov 20 file was never p
 
 - _Dec 7 board check, from the watch list, each verified on the official page:_ 🌱 Prince Claus Seed Awards 2027 (EUR 5,000, Tunisia eligible, free) — Jan 11, 2027 — princeclausfund.nl 🇹🇳 · 🚀 MIT TR Innovators Under 35 2027 (free, self-nomination) — Jan 19 · 🏛 CyArk Heritage Amplified Grant 2027 (3D documentation + hosted web experience, USD 1,000 per team member, free) — Jan 22 — cyark.org ★ Tanit · 🎛 Harvestworks AIR 2027 (USD 5,000, US-based, free) — Jan 30 · 🥽 Aesthetica SFF 2027 VR category (GBP 40) — May 31. All five on the board and in next-edition-draft.md. ARCHAIVE extended to Dec 14 (board updated). Games for Change Student Challenge now has a close: registration ends Mar 29, 2027.
 
+- _Dec 9 sweep, added without Ines under the auto rule, read on the FilmFreeway page today:_ 💃 ZED Festival Internazionale Videodanza 2027, XR Dance Experiences (Bologna; free; any country; entered online) — Apr 30, 2027 — filmfreeway.com/ZEDFestivalInternazionaleVideodanza _(candidate for a later edition; same kind as Moovy)_
 ## Rolling (mention once, keep on the board)
 - Pollination Project seed grants (≤$500, monthly) ★ Tanit
 - Gerda Henkel Patrimonies (Africa; documentation + conservation) ★ Tanit via Tunisian team
