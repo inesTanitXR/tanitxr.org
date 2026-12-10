@@ -2026,6 +2026,34 @@
    "source": "suggestion",
    "raw": "Similar-finds research",
    "status": "suggestion raised on the report page (wildcard)"
+  },
+  {
+   "key": "call for papers xr and digital cultural heritage international research perspectives screenshot",
+   "date": "2026-12-10",
+   "source": "screenshot",
+   "raw": "Tanit Inbox/shot-8.png (Dec 8, 21:49), FormSubmit email screenshot",
+   "status": "duplicate: same IRP journal call already in the hold queue since Dec 9 (irp-xr-digital-heritage-cfp); irp-journal.org still shows no call, guidelines or fees, so nothing published"
+  },
+  {
+   "key": "us embassy tunis public diplomacy grants fy2027",
+   "date": "2026-12-10",
+   "source": "suggestion",
+   "raw": "Similar-finds research",
+   "status": "suggestion raised on the report page (Round 1 Jan 8, 2027; was on the watch list)"
+  },
+  {
+   "key": "annecy festival 2027 immersive works",
+   "date": "2026-12-10",
+   "source": "suggestion",
+   "raw": "Similar-finds research",
+   "status": "suggestion raised on the report page (EUR 30 plus VAT, just over the auto fee line; was on the watch list)"
+  },
+  {
+   "key": "arts technologies ecologies residency 2027 stereolux nantes",
+   "date": "2026-12-10",
+   "source": "suggestion",
+   "raw": "Similar-finds research",
+   "status": "suggestion raised on the report page (wildcard; European in-person residency, so not auto)"
   }
  ],
  "slack_last_ts": "1795516367.000000",
@@ -2299,6 +2327,30 @@
    "file": "shot.png",
    "raw": "screenshot of a group chat image (Dec 6)",
    "what": "Georgetown Arabic Music Ensemble, Arabic Maqam Concert, Gonda Theater, Dec 8, 7 pm, free (already past)"
+  },
+  {
+   "date": "2026-12-10",
+   "file": "shot-5.png",
+   "raw": "screenshot (Dec 8, 13:39), Instagram story @ccdcedu",
+   "what": "Korean Language & Culture Event, Columbia College, 8620 Westwood Center Dr, Vienna VA, Wed Dec 16, 12 pm (calligraphy, snacks); Korea, personal"
+  },
+  {
+   "date": "2026-12-10",
+   "file": "shot-6.png",
+   "raw": "screenshot (Dec 8, 13:49), Instagram post @ccdcedu",
+   "what": "Same Columbia College Korean Language & Culture Event, Dec 16, 12 pm, RSVP by QR"
+  },
+  {
+   "date": "2026-12-10",
+   "file": "shot-3.html",
+   "raw": "https://www.instagram.com/p/DgiguFkNSvl/ (@ccdcedu)",
+   "what": "Same Columbia College Korean Language & Culture Event post, Dec 16"
+  },
+  {
+   "date": "2026-12-10",
+   "file": "shot-7.png",
+   "raw": "screenshot (Dec 8, 13:50), Instagram @bricksrunclub",
+   "what": "BRICKS run club weekly schedule: Mon Dec 7 7 pm, Wed Dec 9 6 am, Sat Dec 12 9 am"
   }
  ]
 }
