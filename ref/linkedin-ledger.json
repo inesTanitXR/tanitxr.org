@@ -1,15 +1,15 @@
 {
  "_what": "State for the tanitxr-site-freshness scheduled task, Part B. last_checked = date of the last LinkedIn pass; last_post = the newest post seen on Ines's activity feed and on the Tanit XR company page, so the next run only looks at newer ones.",
- "last_checked": "2026-12-04",
+ "last_checked": "2026-12-11",
  "ines_activity": {
-  "newest_post": "~2026-11-21 Elissa session invitation is still her newest own post; since then only a repost of Caroline Nickerson's Dec 14 cybersecurity webinar (checked 2026-12-04)",
-  "followers": 7505
+  "newest_post": "~2026-11-21 Elissa session invitation is still her newest own post; nothing new on the feed since (checked 2026-12-11)",
+  "followers": 7521
  },
  "company_page": {
   "url": "https://www.linkedin.com/company/tanit-xr/",
   "id": "108342542",
-  "newest_post": "no new post since 2026-10-07 (the Oct 22 embassy invitation); checked 2026-12-04",
-  "followers": 519
+  "newest_post": "no new post since 2026-10-07 (the Oct 22 embassy invitation); checked 2026-12-11",
+  "followers": 526
  },
  "seen_not_published": [
   {

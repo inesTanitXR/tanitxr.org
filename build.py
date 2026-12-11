@@ -5165,12 +5165,16 @@ EVENTS = [
      "start": "2026-12-02T18:00:00-05:00", "end": "2026-12-02T19:00:00-05:00",
      "online": True, "img": "dc-tanit-sign-mosaic.jpg", "announced": "2026-11-14",
      "title": "Was Queen Elissa Real? An online session with Julia Moreno-Molen",
-     "where": "Online, the link comes by email",
+     "where": "Online",
      "desc": "Elissa of Tyre founded Carthage in legend, with the people who came with her and the hide "
              "of an ox. Julia separates the threads: how the myth changed with each teller, what "
              "archaeology suggests about how Carthage began, and why her story has lasted nearly "
              "3,000 years. Free, hosted with Florida Community Innovation.",
-     "links": [("Save my spot", "elissa.html")]},
+     "links": [("Save my spot", "elissa.html")],
+     "recap": "An hour online with Julia Moreno-Molen on Elissa of Tyre: the founding myth and how it "
+              "changed with each teller, what archaeology suggests about how Carthage began, and what "
+              "her story means in Tunisia today. Our first online history session.",
+     "past_links": [("The session page", "elissa.html")]},
     {"date": "2026-10-27", "when": "Tuesday, October 27",
      "start": "2026-10-27", "end": "2026-10-27",
      "city": "Lexington", "region": "VA", "country": "US",
@@ -8438,17 +8442,18 @@ Questions: <a href="mailto:info@tanitxr.org">info@tanitxr.org</a>.</p>"""
 <section class="pad" style="padding-top:34px"><div class="wrap">
 <div class="dcv-facts">
 <div class="dcv-fact"><small>When</small><b>Wednesday 2 December</b><span>2026, 6pm to 7pm ET</span></div>
-<div class="dcv-fact"><small>Where</small><b>Online</b><span>The link comes by email<br>before the session</span></div>
+<div class="dcv-fact"><small>Where</small><b>Online</b><span>This session has taken place</span></div>
 <div class="dcv-fact"><small>With</small><b>Julia Moreno-Molen</b><span>Project manager and volunteer<br>coordinator, Tanit XR</span></div>
-<div class="dcv-fact"><small>Cost</small><b>Free</b><span>Hosted by Tanit XR and<br>Florida Community Innovation</span></div>
+<div class="dcv-fact"><small>Next</small><b>Thursdays, 12pm ET</b><span>The volunteer call, on Zoom<br><a href="volunteer.html">Join us</a></span></div>
 </div>
 <div class="dcv-grid">
 <div>
-<div class="eyebrow">Save your spot</div>
+<div class="eyebrow">Thank you</div>
 <h2 class="sec-title" style="margin-bottom:10px">Was Queen Elissa real?</h2>
 <p class="sec-sub" style="margin:0 0 14px">She’s the founder of Carthage in legend: a Phoenician princess from Tyre who escaped a murderous brother, crossed the sea, and built one of the great cities of the ancient world with only the people who accompanied her and the hide of an ox. Rome remembered her as Dido. Virgil turned her into a heartbroken queen. Others remembered her as a ruler who chose death over a forced marriage.</p>
-<p class="sec-sub" style="margin:0 0 18px">But how much of that is history, and how much is story?</p>
-{form}
+<p class="sec-sub" style="margin:0 0 14px">But how much of that is history, and how much is story? Julia Moreno-Molen took an hour on that question online on Wednesday 2 December 2026. Our thanks to everyone who came and asked questions.</p>
+<p class="sec-sub" style="margin:0 0 18px">This was the first of our online history sessions. The volunteer call runs every Thursday at 12pm ET, and anyone can join it from anywhere.</p>
+<p><a class="btn btn-gold" href="volunteer.html">Join the Thursday call</a> &nbsp; <a class="btn btn-line" href="explore.html">Explore Carthage in 3D</a></p>
 </div>
 <div class="dcv-two">
 <figure class="dcv-fig"><img src="{img('elissa-portrait-painting.png', 600, as_jpeg=True)}" alt="A painted portrait of Elissa, Queen of Carthage, wearing a jewelled diadem and a grey veil" loading="lazy">
@@ -8505,13 +8510,13 @@ willingness to tell what we know apart from what we wish we knew.”</p></div>
 <p class="sec-sub" style="margin:0 auto 18px">This session is hosted by Tanit XR, a volunteer-driven organization working to digitally
 preserve Tunisia’s heritage, together with its fiscal sponsor, Florida Community Innovation (FCI). Tanit XR is
 built on the idea that anyone with curiosity and care can help keep history alive.</p>
-<p class="sec-sub" style="margin:0 auto 24px"><b>“I can’t wait to see you there!”</b> Julia</p>
-<p><a class="btn btn-gold" href="#el-rsvp">Save my spot</a> &nbsp; <a class="btn btn-line" href="explore.html">Explore Carthage in 3D</a></p>
+<p class="sec-sub" style="margin:0 auto 24px"><b>“I can’t wait to see you there!”</b> Julia, before the session</p>
+<p><a class="btn btn-gold" href="volunteer.html">Volunteer with us</a> &nbsp; <a class="btn btn-line" href="explore.html">Explore Carthage in 3D</a></p>
 </div></section>
 
 <section class="pad dcv-band"><div class="wrap center" style="max-width:760px">
 <div class="eyebrow">Keep history alive</div>
-<h2 class="sec-title">This session is free. Help keep it that way.</h2>
+<h2 class="sec-title">This session was free. Help keep it that way.</h2>
 <p class="sec-sub" style="margin:0 auto 22px">Tanit XR is run entirely by volunteers, and everything we make, from talks like this one
 to the 3D scans of Carthage, is free for anyone. A gift of any size keeps the work going. Donations go through our fiscal
 sponsor, Florida Community Innovation, a U.S. 501(c)(3), so they are tax-deductible. Even $10 helps.</p>
@@ -8519,7 +8524,7 @@ sponsor, Florida Community Innovation, a U.S. 501(c)(3), so they are tax-deducti
 </div></section>"""
     page("elissa.html", "Was Queen Elissa Real?", body,
          active="community.html", share_img="dc-tanit-sign-mosaic.jpg",
-         desc="A free online session on Wednesday 2 December 2026, 6pm ET, with Julia Moreno-Molen of Tanit XR: "
+         desc="A free online session held on Wednesday 2 December 2026 with Julia Moreno-Molen of Tanit XR: "
               "the founding myth of Carthage, what archaeology suggests, and why Elissa, Dido to Rome, "
               "still matters 3,000 years on.")
 
