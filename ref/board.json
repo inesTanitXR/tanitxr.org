@@ -1,6 +1,6 @@
 {
  "_what": "Every opportunity on the board, written on each build.",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "items": [
   {
    "slug": "the-kyoto-retreat-2026",
@@ -3915,6 +3915,37 @@
    "deadline_type": null,
    "deadline_date": "April 30, 2027",
    "url": "https://filmfreeway.com/ZEDFestivalInternazionaleVideodanza"
+  },
+  {
+   "slug": "kala-art-institute-media-arts-fellowship-2027-2028-berkeley",
+   "title": "Kala Art Institute Media Arts Fellowship 2027-2028 (Berkeley)",
+   "desc": "Four media arts fellowships at Kala Art Institute in Berkeley, California, for artists working across film and video, sound, animation, performance cinema and media arts installation. Each fellow gets a USD 3,000 stipend, unlimited access to Kala's print studio, darkroom, digital lab and project spaces for up to nine months, one free class and a group exhibition. Applications open January 1, 2027 and are free until March 1, then USD 25.",
+   "type": "Residency",
+   "eligibility": [
+    "Artists"
+   ],
+   "region": "North America",
+   "country": "",
+   "mode": "In-person",
+   "deadline_type": null,
+   "deadline_date": "April 1, 2027",
+   "url": "https://www.kala.org/residencies/kalas-media-arts-artist-residence-exhibition-award/"
+  },
+  {
+   "slug": "interfaccia-digitale-2027-new-technologies-award-for-360-vr-",
+   "title": "INTERFACCIA DIGITALE 2027, New Technologies Award for 360, VR and AR screendance (Pesaro)",
+   "desc": "An international screendance award run by Hangartfest in Pesaro, Italy, with a New Technologies Award for 360, VR and AR dance works. Up to five works are shown in the VR Corner at VIDEOBOX in April 2027 and up to three finalists go on to the Pesaro Film Festival in June. Entry is free until January 7, 2027, then EUR 5.",
+   "type": "Award",
+   "eligibility": [
+    "XR Creators",
+    "Artists"
+   ],
+   "region": "Global",
+   "country": "",
+   "mode": "Remote",
+   "deadline_type": null,
+   "deadline_date": "February 7, 2027",
+   "url": "https://filmfreeway.com/INTERFACCIADIGITALE"
   }
  ]
 }

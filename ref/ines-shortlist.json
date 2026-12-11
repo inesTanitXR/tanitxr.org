@@ -289,8 +289,8 @@
   {
    "slug": "newimages-2027-virtual-worlds",
    "deadline": "December 10, 2026",
-   "status": "reminded",
-   "reason": "Free, €3,000 award, 2 festival passes; the Tanit XR virtual museum is a close fit (check that browser-based WebXR qualifies). Early deadline Dec 10, last call Dec 22. The XR Competition next door has an Impact Award (€45 self-produced rate).",
+   "status": "skipped",
+   "reason": "Free, €3,000 award, 2 festival passes; the Tanit XR virtual museum is a close fit (check that browser-based WebXR qualifies). Early deadline Dec 10, last call Dec 22. The XR Competition next door has an Impact Award (€45 self-produced rate). (deadline passed, not applied, per the deadline alarm on December 11, 2026; the separate NewImages XR Competition is still open to December 22)",
    "title": "NewImages 2027 Virtual Worlds Competition (Paris)",
    "url": "https://www.newimages.art/calls-for-projects",
    "added": "2026-09-27",
@@ -806,7 +806,7 @@
    "title": "The League of Stars, Iceland 2027 (sky-gazing residency, paid retreat)",
    "url": "https://www.theleagueofstars.com/iceland",
    "deadline": "December 21, 2026",
-   "status": "new",
+   "status": "reminded",
    "reason": "You chose 'Just for me' on the hold page (Nov 13). One-week sky-gazing residency and retreat, April 2 to 8, 2027, about two hours from Keflavik. You pay EUR 1,790 shared room or EUR 2,290 single, flights not included; early bird 10% off until November 23, 2026. Apply with a 300-word bio, a 300-word motivation letter and a link to your work. No hour given; assume 11:59 pm Iceland time (6:59 pm ET)."
   },
   {
@@ -914,6 +914,14 @@
    "reason": "EUR 5,000, free, Tunisia eligible. Eligibility doubt: applicants must be from AND live and work in an eligible country, and be early career with little institutional support, so living in the US and your awards likely rule you out. Better to pass to Tunisia-based artists in the network.",
    "added": "2026-12-07",
    "source": "Dec 7 board check (watch list)"
+  },
+  {
+   "slug": "dh-afrika-2028-kigali",
+   "title": "DH Afrika 2028, Digital Heritage Africa (Kigali)",
+   "deadline": null,
+   "status": "watch",
+   "url": "https://gdh.org/",
+   "reason": "Conference and workshop on digital heritage documentation in Africa, 10 to 14 January 2028 in Kigali, hosted by Inteko Y'Umuco (Rwanda Cultural Heritage Academy) with Global Digital Heritage as sponsor and technical lead. Topics: virtual museums, LiDAR, extended reality, photogrammetry, digitising the intangible, local capacity building. Exactly Tanit XR's subject, on the continent. The call for papers is promised but not published; bursaries for students and junior professionals are mentioned. Contact DHAfrika@gdh.org. Added from your Inbox note, December 11, 2026; check gdh.org monthly from January."
   }
  ]
 }

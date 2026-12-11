@@ -73,6 +73,13 @@ partner of an EU coordinator), Anna Lindh Foundation (needs membership of the Tu
 Tunisian partner), Niantic Spatial (no grant programme found), Endangered Archives Programme (archives,
 not 3D). Charity Navigator lists only FCI, never a sponsored project.
 
+**DIV Fund** (checked 2026-12-03, rolling, no deadline; https://www.div.fund/apply): grants for
+innovations that reduce poverty in low and middle income countries, Stage 1 pilots up to $300k. Tunisia
+qualifies and FCI can apply, but DIV wants a post-pilot innovation with measurable poverty outcomes and a
+path to a million people. Heritage scanning as it stands is not that. Possible only after a livelihoods
+pilot in Tunisia (paid scanning and digital heritage work, income measured) has run with real people.
+No pre-submission calls; they decline applications that read as AI-written, so the text must be hers.
+
 ## What every application will need, and where it lives
 
 - Numbers with a source and a date: tanitxr.org/impact/ (built from ref/stats.json and

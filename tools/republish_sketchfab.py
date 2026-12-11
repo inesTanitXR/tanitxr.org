@@ -8,7 +8,7 @@ published. This uploads a plain glb in its place, keeping the same model id, so 
 already written into the site and into ref/made-pieces.json still works.
 
 Build the plain files first:
-  python3 tools/convert_unity_pieces.py ~/Documents/GitHub/VRApp --sketchfab /tmp/skfb
+  python3 tools/convert_unity_pieces.py ~/Projects/GitHub/VRApp --sketchfab /tmp/skfb
 
 Then:
   SKETCHFAB_TOKEN=... python3 tools/republish_sketchfab.py /tmp/skfb            # dry run

@@ -16,7 +16,7 @@ media/models/<slug>.glb plus a thumbnail in media/thumbs/<slug>.png; build.py sh
 import json, os, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VRAPP = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser("~/Documents/GitHub/VRApp")
+VRAPP = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser("~/Projects/GitHub/VRApp")
 BLENDER = "/Applications/Blender.app/Contents/MacOS/Blender"
 pieces = json.load(open(os.path.join(HERE, "ref", "made-pieces.json")))["pieces"]
 SKFB = ""

@@ -305,6 +305,30 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 
 👉 https://filmfreeway.com/ZEDFestivalInternazionaleVideodanza
 
+### 🎛 Kala Art Institute Media Arts Fellowship 2027-2028 (Berkeley)
+
+📅 Deadline: April 1, 2027 (applications open January 1, 2027)
+
+📍 Berkeley, California; up to nine months between 2027 and 2028
+
+👥 Artists working in film and video, sound, animation, performance cinema or media arts installation; local, national and international. Free until March 1, 2027, then USD 25
+
+✏️ Four fellowships: a USD 3,000 stipend, unlimited access to Kala's print studio, darkroom, digital lab and project spaces, one free class and a group show. Artists enrolled in a degree programme during the fellowship are not eligible.
+
+👉 https://www.kala.org/residencies/kalas-media-arts-artist-residence-exhibition-award/
+
+### 💃 INTERFACCIA DIGITALE 2027, New Technologies Award (Pesaro)
+
+📅 Deadline: February 7, 2027, 23:59 (free until January 7, then EUR 5)
+
+📍 Pesaro, Italy; submit online through FilmFreeway
+
+👥 Artists 18 and over from any country, with a 360, VR or AR dance work of 3 to 60 minutes that runs on Meta Quest 3, finished after January 1, 2024
+
+✏️ Up to five works are shown in the VR Corner at VIDEOBOX, April 12 to 18, 2027, and up to three finalists are presented at the Pesaro Film Festival in June. The award is non-monetary.
+
+👉 https://filmfreeway.com/INTERFACCIADIGITALE
+
 ## 🏷 Pages to tag
 
 | Mention | LinkedIn page |
@@ -1629,3 +1653,5 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 
 👉 https://www.asff.co.uk/submit/
 | ZED Festival Internazionale Videodanza | no LinkedIn page found |
+| Kala Art Institute | no LinkedIn page found |
+| Hangartfest (INTERFACCIA DIGITALE) | no LinkedIn page found |
