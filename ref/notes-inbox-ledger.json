@@ -2108,6 +2108,24 @@
    "date": "2026-12-12",
    "source": "auto",
    "status": "published: auto, on the board and in the draft (free entry to 2026-12-31)"
+  },
+  {
+   "key": "rji professional innovation fellowships 2027 emerging technology track",
+   "date": "2026-12-12",
+   "source": "suggestion",
+   "status": "suggestion raised on the report page (Jan 8, 2027; USD 100,000; wildcard, journalism framing)"
+  },
+  {
+   "key": "runway ai film festival 2027",
+   "date": "2026-12-12",
+   "source": "suggestion",
+   "status": "suggestion raised on the report page (Apr 5, 2027; free; AI film, not XR)"
+  },
+  {
+   "key": "acm uist 2027 call for papers vienna",
+   "date": "2026-12-12",
+   "source": "suggestion",
+   "status": "suggestion raised on the report page (abstracts Mar 31, 2027; free to submit)"
   }
  ],
  "slack_last_ts": "1796912697.353849",
