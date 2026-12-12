@@ -2544,6 +2544,13 @@ FR = {
         'Faire vivre l’histoire</div>',
     'This session is free. Help keep it that way.':
         'Cette séance est gratuite. Aidez-nous à ce qu’elle le reste.',
+
+    # ---- added 2026-12-12: pages that were still English ----
+    'This session was free. Help keep it that way.':
+        'Cette session était gratuite. Aidez-nous à ce qu’elle le reste.',
+    'This session has taken place': 'Cette session a eu lieu',
+    'The session page': 'La page de la session',
+    'Online': 'En ligne',
 }
 
 
@@ -5056,4 +5063,11 @@ AR = {
         'لنُبقِ التاريخ حيًّا</div>',
     'This session is free. Help keep it that way.':
         'هذه الجلسة مجانية. ساعدونا لتبقى كذلك.',
+
+    # ---- added 2026-12-12: pages that were still English ----
+    'This session was free. Help keep it that way.':
+        'كانت هذه الجلسة مجانية. ساعدونا على إبقائها كذلك.',
+    'This session has taken place': 'انعقدت هذه الجلسة',
+    'The session page': 'صفحة الجلسة',
+    'Online': 'عبر الإنترنت',
 }
