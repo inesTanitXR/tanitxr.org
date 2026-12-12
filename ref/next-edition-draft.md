@@ -1652,6 +1652,20 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 ✏️ A 360, VR and Immersive category with a Best VR, Immersive and 360 Project award; GBP 5,000 cash is shared across the special awards.
 
 👉 https://www.asff.co.uk/submit/
+
+### 🌎 #NarrarElFuturo 2027, Bogotá: El Futuro es Ahora (new media)
+
+📅 Deadline: December 31, 2026 for free entry (then USD 8 to February 28 and USD 15 to April 25, 2027)
+
+📍 Bogotá, Colombia, September 14 to 19, 2027; submit online
+
+👥 Makers of any country. Free until December 31, then USD 8 to 15
+
+✏️ The new media section competes for Best Immersive Experience (VR, AR, MR), Best 180 degree dome film, Best Transmedia Narrative and Best New Media for Good. VR and 360 copies must be 4K or above.
+
+👉 https://filmfreeway.com/NarrarElFuturo
+
 | ZED Festival Internazionale Videodanza | no LinkedIn page found |
 | Kala Art Institute | no LinkedIn page found |
 | Hangartfest (INTERFACCIA DIGITALE) | no LinkedIn page found |
+| #NarrarElFuturo | no LinkedIn page found |

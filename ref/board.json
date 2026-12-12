@@ -1,6 +1,6 @@
 {
  "_what": "Every opportunity on the board, written on each build.",
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "items": [
   {
    "slug": "the-kyoto-retreat-2026",
@@ -3946,6 +3946,23 @@
    "deadline_type": null,
    "deadline_date": "February 7, 2027",
    "url": "https://filmfreeway.com/INTERFACCIADIGITALE"
+  },
+  {
+   "slug": "narrarelfuturo-2027-bogota-el-futuro-es-ahora-new-media",
+   "title": "#NarrarElFuturo 2027, Bogotá: El Futuro es Ahora (new media)",
+   "desc": "The 14th #NarrarElFuturo Film and New Media Festival in Bogota, September 14 to 19, 2027. Its El Futuro es Ahora section competes in categories that include Best Immersive Experience (VR, AR, MR), Best 180 degree dome film, Best Transmedia Narrative and Best New Media for Good. Entry is free in the first period, which closes December 31, 2026; USD 8 from January 1 and USD 15 from March 1.",
+   "type": "Open Call",
+   "eligibility": [
+    "XR Creators",
+    "Artists",
+    "Open to all"
+   ],
+   "region": "Global",
+   "country": "",
+   "mode": "Remote",
+   "deadline_type": null,
+   "deadline_date": "December 31, 2026",
+   "url": "https://filmfreeway.com/NarrarElFuturo"
   }
  ]
 }
