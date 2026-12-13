@@ -3810,7 +3810,7 @@ AR = {
     'Curved bench': 'مقعد منحني',
     'From the sea': 'من البحر',
     'Kairouan (4)': 'القيروان (4)',
-    'Neapolis (1)': 'نابوليس (1)',
+    'Neapolis (1)': 'نيابوليس (1)',
     'Optimized by': 'تحسين بواسطة',
     'Tell me more': 'أخبروني أكثر',
     'XR Developer': 'مطوّر XR',
