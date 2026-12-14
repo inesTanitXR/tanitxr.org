@@ -2174,6 +2174,72 @@
    "date": "2026-12-13",
    "source": "research",
    "status": "watch list: no page for it found on esa.int, so eligibility and deadline unverified"
+  },
+  {
+   "key": "xcoax 2027 computation communication aesthetics and x evora",
+   "date": "2026-12-14",
+   "source": "research",
+   "status": "skipped: already a pending suggestion since Oct 16, deadline Jan 31 2027 re-verified today"
+  },
+  {
+   "key": "kurzfilmtage oberhausen 2027 international competition",
+   "date": "2026-12-14",
+   "source": "research",
+   "status": "skipped: general short film festival with no XR, immersive or expanded category"
+  },
+  {
+   "key": "galway film fleadh xr immersive submissions",
+   "date": "2026-12-14",
+   "source": "research",
+   "status": "skipped: closed May 15, 2026"
+  },
+  {
+   "key": "fine acts brave new futures mena strategic imagination labs",
+   "date": "2026-12-14",
+   "source": "research",
+   "status": "skipped: closed October 31, 2025, and for organisations only"
+  },
+  {
+   "key": "jadwal cite internationale des arts tunisia residency",
+   "date": "2026-12-14",
+   "source": "research",
+   "status": "skipped: closed January 11, 2026"
+  },
+  {
+   "key": "metaheritage pitching showcase digital heritage",
+   "date": "2026-12-14",
+   "source": "research",
+   "status": "skipped: closed August 7, 2026, no 2027 round announced"
+  },
+  {
+   "key": "mutek montreal call for projects 2027",
+   "date": "2026-12-14",
+   "source": "research",
+   "status": "skipped: artists living in Canada only"
+  },
+  {
+   "key": "florence biennale xvi digital art category",
+   "date": "2026-12-14",
+   "source": "research",
+   "status": "skipped: pay to exhibit, participation fee by space plus transport"
+  },
+  {
+   "key": "arrival gallery new york open call 2027",
+   "date": "2026-12-14",
+   "source": "research",
+   "status": "skipped: participation fee from GBP 50 if selected"
+  },
+  {
+   "key": "oasis in the park 2027 photography and moving image",
+   "date": "2026-12-14",
+   "source": "research",
+   "status": "skipped: EU citizens or EU residents only"
+  },
+  {
+   "key": "ortung 15 schwabach art prize biennale",
+   "date": "2026-12-14",
+   "source": "research",
+   "status": "skipped: Germany in-person art biennale, against the Europe lean"
   }
  ],
  "slack_last_ts": "1796912697.353849",
@@ -2477,6 +2543,54 @@
    "file": "shot-2.png",
    "raw": "screenshot (Dec 10, 09:04) of a group chat message",
    "what": "World Arabic Language Day Celebration, 'Arabic in the Age of AI', Sultan Qaboos Cultural Center, 1100 16th St NW, Washington DC, Wed Dec 16, 5:30 to 8 pm, business attire, Eventbrite"
+  },
+  {
+   "date": "2026-12-14",
+   "file": "shot.png",
+   "raw": "screenshot (Dec 13, 16:46), Instagram @artconnect.opps",
+   "what": "Carousel 'Art residencies in South Korea', a roundup with no single call or deadline; Korea item, left in place"
+  },
+  {
+   "date": "2026-12-14",
+   "file": "shot-2.html",
+   "raw": "https://www.instagram.com/p/Dg5Cyd7CeHG/ (@artconnect.opps)",
+   "what": "Same South Korea art residencies roundup; caption read in the browser, names no residency and no deadline"
+  },
+  {
+   "date": "2026-12-14",
+   "file": "shot-2.png",
+   "raw": "screenshot (Dec 13, 19:22), Instagram ad @enchantwdc",
+   "what": "Enchant Christmas DC, light maze and ice skating at Nationals Park, tickets on sale"
+  },
+  {
+   "date": "2026-12-14",
+   "file": "shot-3.html",
+   "raw": "https://www.instagram.com/p/DfVQ4UOs7Xt/ (@enchantwdc)",
+   "what": "Same Enchant Christmas DC ad post"
+  },
+  {
+   "date": "2026-12-14",
+   "file": "shot-3.png",
+   "raw": "screenshot (Dec 10, 23:04), Instagram @secret.washington.dc",
+   "what": "Georgetown waterfront artisanal holiday market, Saturday, 40+ local vendors"
+  },
+  {
+   "date": "2026-12-14",
+   "file": "shot.html",
+   "raw": "https://www.instagram.com/p/DgYv7QhBvSo/ (@urbansketchersdc)",
+   "what": "Urban Sketchers DC sketch together at the US Botanic Garden, Sat Dec 5, 2 to 4 pm (now past)"
+  },
+  {
+   "date": "2026-12-14",
+   "file": "shot-4.png",
+   "raw": "screenshot (Dec 11, 16:37), Instagram profile @dcartsstudios",
+   "what": "DC Arts Studios profile: Takoma nonprofit art studios since 1979, classes, open studios, holiday market"
+  },
+  {
+   "date": "2026-12-14",
+   "file": "shot-5.png",
+   "raw": "screenshot (Dec 13, 21:34), Instagram story ad @mayadallosart",
+   "what": "Free beginner watercolour sketching workshop, 'Sketch a sunny moment with me', Thursday 1 pm New York"
   }
  ]
 }
