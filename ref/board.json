@@ -2368,7 +2368,7 @@
   {
    "slug": "acm-creativity-cognition-2027-artworks-track",
    "title": "ACM Creativity & Cognition 2027, Artworks Track",
-   "desc": "Curated exhibition of completed or proposed installation, performance, time-based, interactive and screen-based works for the virtual Creativity & Cognition conference, June 13 to 16, 2027. The theme, Creativity and the Unseen, covers craft traditions, tacit knowledge, memory, archives and cultural heritage. Written submission of up to 2,000 words via PCS; accepted works appear in the ACM Digital Library with no article processing charge, and one author must register and present. Abstract due January 19, 2027, full submission January 25, 2027, 11:59 pm Anywhere on Earth.",
+   "desc": "Curated exhibition of completed or proposed installation, performance, time-based, interactive and screen-based works for the virtual Creativity & Cognition conference, June 13 to 16, 2027. The theme, Creativity and the Unseen, covers craft traditions, tacit knowledge, memory, archives and cultural heritage. Written submission of up to 2,000 words via PCS, which opens December 15, 2026; accepted works appear in the ACM Digital Library with no article processing charge, and one author must register and present. Full submission deadline January 25, 2027, 11:59 pm Anywhere on Earth.",
    "type": "Conference",
    "eligibility": [
     "Artists",
@@ -2379,7 +2379,7 @@
    "country": "",
    "mode": "Remote",
    "deadline_type": null,
-   "deadline_date": "January 19, 2027",
+   "deadline_date": "January 25, 2027",
    "url": "https://cc.acm.org/2027/submit/artworks/"
   },
   {
@@ -2631,7 +2631,7 @@
   {
    "slug": "fulldome-festival-montevideo-2027",
    "title": "Fulldome Festival Montevideo 2027",
-   "desc": "Fulldome festival in Montevideo, Uruguay, April 8 to 11, 2027, open to artists and collectives worldwide with no age limit. Works must be in fulldome format (1:1 domemaster), up to 12 minutes, finished after 2021; AI-made content must be declared. Submission is free on FilmFreeway with the code FDFM2027; deadline December 19, 2026, results January 10, 2027.",
+   "desc": "Fulldome festival in Montevideo, Uruguay, April 8 to 11, 2027, open to artists and collectives worldwide with no age limit. Works must be in fulldome format (1:1 domemaster), up to 12 minutes, finished after 2021; AI-made content must be declared. Submission is free on FilmFreeway with the code FDFM2027; deadline January 3, 2027, results January 17, 2027.",
    "type": "Open Call",
    "eligibility": [
     "Artists",
@@ -2642,7 +2642,7 @@
    "country": "",
    "mode": "Remote",
    "deadline_type": null,
-   "deadline_date": "December 19, 2026",
+   "deadline_date": "January 3, 2027",
    "url": "https://filmfreeway.com/FulldomeFestivalmvd"
   },
   {
@@ -3963,6 +3963,21 @@
    "deadline_type": null,
    "deadline_date": "December 31, 2026",
    "url": "https://filmfreeway.com/NarrarElFuturo"
+  },
+  {
+   "slug": "nawat-fes-artist-residencies-2027-2028-fes-medina-morocco",
+   "title": "Nawat Fes Artist Residencies 2027-2028, Fes medina, Morocco",
+   "desc": "Two funded two-month residencies at a time in the Fes medina, hosted by the American Language Center Fes and the Arabic Language Institute in Fez, for residencies between October 2027 and July 2028. Residents live and work in Dar Bennis, a restored house in the medina, and receive a stipend of about USD 1,200; disciplines are visual and performance art, music composition and performance, and literature in English or Arabic, with no dance or film projects. The application form goes live by December 15, 2026 and closes January 7, 2027 at 11:59 pm Casablanca time; the fee is 250 Moroccan dirhams (about USD 27 plus a 3 percent card fee) and can be waived on request. Applicants must hold a passport that needs no visa or Morocco Electronic Travel Authorization for a 60-day stay.",
+   "type": "Residency",
+   "eligibility": [
+    "Artists"
+   ],
+   "region": "MENA",
+   "country": "",
+   "mode": "In-person",
+   "deadline_type": null,
+   "deadline_date": "January 7, 2027",
+   "url": "https://nawatfes.org/applications.html"
   }
  ]
 }

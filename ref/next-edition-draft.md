@@ -1665,6 +1665,18 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 
 👉 https://filmfreeway.com/NarrarElFuturo
 
+### 🏠 Nawat Fes Artist Residencies 2027-2028 (Fes medina, Morocco)
+
+📅 Deadline: January 7, 2027, 11:59 pm Casablanca time (the application form goes live by December 15, 2026)
+
+📍 Dar Bennis, a restored house in the Fes medina, Morocco; residencies run between October 2027 and July 2028
+
+👥 Artists in visual and performance art, music composition and performance, or literature written in English or Arabic; collaboratives of up to three apply together. Applicants need a passport that enters Morocco with no visa and no Electronic Travel Authorization for a 60-day stay. Dance and film projects cannot be hosted. Fee 250 Moroccan dirhams (about USD 27 plus a 3 percent card fee), waived on request for economic hardship or no access to secure online payment
+
+✏️ Two funded two-month residencies at a time, hosted by the American Language Center Fes and the Arabic Language Institute in Fez. Residents get a stipend of about USD 1,200, multilingual staff support and two public moments to share their work with the Fes community.
+
+👉 https://nawatfes.org/applications.html
+
 | ZED Festival Internazionale Videodanza | no LinkedIn page found |
 | Kala Art Institute | no LinkedIn page found |
 | Hangartfest (INTERFACCIA DIGITALE) | no LinkedIn page found |

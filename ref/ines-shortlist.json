@@ -668,9 +668,9 @@
   },
   {
    "slug": "acm-creativity-cognition-2027-artworks-track",
-   "deadline": "January 19, 2027 (abstract; full work January 25)",
+   "deadline": "January 25, 2027, 11:59 pm Anywhere on Earth",
    "status": "new",
-   "reason": "Virtual exhibition themed on craft, memory, archives and cultural heritage, free with no publication charge; a heritage XR piece from Tanit XR scans fits the theme closely."
+   "reason": "Virtual exhibition themed on craft, memory, archives and cultural heritage, free with no publication charge; a heritage XR piece from Tanit XR scans fits the theme closely. The separate January 19 abstract stage is gone from the official key dates: the page now shows one full submission deadline of January 25, 2027, with the PCS portal open from December 15, 2026."
   },
   {
    "slug": "mit-museum-brain-digital-content-open-call-2027",
@@ -922,6 +922,12 @@
    "status": "watch",
    "url": "https://gdh.org/",
    "reason": "Conference and workshop on digital heritage documentation in Africa, 10 to 14 January 2028 in Kigali, hosted by Inteko Y'Umuco (Rwanda Cultural Heritage Academy) with Global Digital Heritage as sponsor and technical lead. Topics: virtual museums, LiDAR, extended reality, photogrammetry, digitising the intangible, local capacity building. Exactly Tanit XR's subject, on the continent. The call for papers is promised but not published; bursaries for students and junior professionals are mentioned. Contact DHAfrika@gdh.org. Added from your Inbox note, December 11, 2026; check gdh.org monthly from January."
+  },
+  {
+   "slug": "nawat-fes-artist-residencies-2027-2028-fes-medina-morocco",
+   "deadline": "January 7, 2027, 11:59 pm Casablanca time",
+   "status": "new",
+   "reason": "Funded two-month residency in the Fes medina with a stipend of about USD 1,200, housing in a restored house in the old city, and a fee of about USD 27 that can be waived on request. Close to home for a Tunisian artist and set in a UNESCO medina full of artisan work. Eligibility doubt: the programme hosts visual and performance art, music and literature but says it cannot host film projects, so ask whether a 360 or XR piece counts as visual art; applicants also need a passport that enters Morocco with no visa and no Electronic Travel Authorization for a 60-day stay, which both a Tunisian and a US passport do. The form goes live by December 15, 2026."
   }
  ]
 }
