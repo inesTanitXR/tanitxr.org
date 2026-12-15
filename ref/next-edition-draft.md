@@ -66,13 +66,13 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 
 ### 🎤 iLRN 2027, 13th Immersive Learning Research Network Conference
 
-📅 Academic Stream deadline: October 4, 2026 · practitioner iLEAD stream: January 12, 2027
+📅 Practitioner iLEAD stream: January 24, 2027, Anywhere on Earth (extended from January 12; the Academic Stream closed October 4, 2026)
 
 📍 Online June 11-13, 2027; in person June 26-29, 2027, Kyungpook National University, Daegu, Republic of Korea
 
 👥 Researchers, educators, designers and practitioners. No submission fee; accepted authors must register
 
-✏️ Theme is "XR + AI Collaboration". The Academic Stream takes full papers (12-15 pages, Scopus-indexed Springer CCIS), short papers (8-11 pages), 4-7 page extended abstracts for a poster, and doctoral colloquium papers. The iLEAD stream is the practitioner route: a 2-5 page extended abstract gets you a talk, poster, workshop, panel, guided virtual adventure or product demo, and it closes January 12. Online presenters record a 3-5 minute video.
+✏️ Theme is "XR + AI Collaboration". iLEAD is the practitioner route: a 2-5 page extended abstract (a sixth page allowed for figures) as a Practitioner Paper, a Design and Development Paper or a Research-to-Practice Paper. Double-blind review; present online in early June or in person in Daegu in late June.
 
 👉 https://tanitxr.org/go/ilrn-2027-13th-immersive-learning-research-network-conferenc/?ref=nl21
 
