@@ -3573,7 +3573,7 @@ def read_badge_html(kind):
 
 def page(fname, title, body, active=None, transparent=False, desc=TAGLINE, trending=True,
          share_img="aug-20260813_124249.jpg", jsonld=None, read_badge=None, nura_next=None,
-         share_title=None):
+         share_title=None, head_title=None):
     # like the original site, the menu floats over the page hero photo wherever there is one
     transparent = transparent or 'class="page-hero"' in body
     if LANG == "ar":
@@ -3632,7 +3632,7 @@ def page(fname, title, body, active=None, transparent=False, desc=TAGLINE, trend
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(title)} – TANIT XR</title>
+<title>{esc(head_title or title)} – TANIT XR</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{page_url}">
 {hreflang}
@@ -7467,6 +7467,10 @@ def build_volunteer():
          "No. Our first scans were made with a phone by someone who had never scanned anything. People here "
          "write, design, research, teach, translate, organise trips, model objects, clean up scans, apply for "
          "grants and run our social media. If you are curious about Tunisia's history, there is a place for you."),
+        ("Can I volunteer remotely?",
+         "Yes. Only the scanning trips in Tunisia are in person. Cleaning up scans, 3D modelling, XR development, research, writing, translation and design all happen online, and the weekly call is on Zoom."),
+        ("I know Blender or photogrammetry. What would I do?",
+         "Take a raw phone scan and make it ready for the web, AR and VR: clean the mesh, reduce the polygon count and fix the textures. Or model a heritage object by hand for the virtual museum. Your name goes on every model you work on."),
         ("Is it paid?",
          "Not yet. Everyone at Tanit XR is a volunteer, including the founders, and most costs so far have come "
          "out of our own pockets. We will never ask volunteers to work so that someone else earns; when funding "
@@ -7498,6 +7502,7 @@ def build_volunteer():
 <div class="center">
 {art_spot("alyssa-illustration-3.png", "Two hands holding a phone that shows the Draped Statue of Byrsa Hill in augmented reality")}
 <h2 class="sec-title">Want to join our team of volunteers?</h2>
+<p class="sec-sub">Tanit XR is a small volunteer nonprofit that preserves endangered heritage with 3D scanning and photogrammetry. You can help from anywhere: scan with your phone, clean up and optimize 3D models in Blender, build for AR and VR, or research, write, translate and design.</p>
 <p class="sec-sub">Fill out our volunteer interest form and we will connect with you about available
 opportunities.</p>
 <a class="btn btn-gold" href="{VOLUNTEER_FORM_URL}" target="_blank" rel="noopener">Volunteer Interest Form</a>
@@ -7523,8 +7528,8 @@ Thursday calls and weekend scanning trips. Whatever time you have, there is a pi
 do.</p>
 <a class="btn btn-gold" href="{VOLUNTEER_FORM_URL}" target="_blank" rel="noopener">Volunteer</a>
 </div></section>"""
-    page("volunteer.html", "Volunteer", body,
-         desc="Volunteer with Tanit XR from anywhere: 3D scanning, model cleanup, XR development, history research, writing, translation and design. No archaeology or 3D background needed, all remote friendly.",
+    page("volunteer.html", "Volunteer", body, head_title="Volunteer in 3D heritage preservation, from anywhere",
+         desc="Volunteer with Tanit XR, a small nonprofit preserving endangered heritage in 3D. Remote roles in 3D scanning, photogrammetry, Blender model cleanup, XR development, research, writing, translation and design. No experience needed.",
          jsonld=[{"@context": "https://schema.org", "@type": "FAQPage",
                   "mainEntity": [{"@type": "Question", "name": _q,
                                   "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", _a)}}
@@ -9313,7 +9318,7 @@ to {SITE_URL}. Last updated {today}.
 - [Explore in 3D]({SITE_URL}explore/): the collection in the browser, one object at a time, no app or headset needed. Works in VR headsets too.
 - [Art, XR and Impact Opportunities]({SITE_URL}opportunities/): a free curated board of grants, residencies, fellowships, open calls and events for artists, XR creators, educators, students and changemakers. Also sent free by email.
 - [The archive]({SITE_URL}archive/): every 3D scan, each with its own page, history and downloadable or viewable model.
-- [Volunteer]({SITE_URL}volunteer/): how to join, no archaeology or 3D background needed.
+- [Volunteer]({SITE_URL}volunteer/): how to join as a volunteer, remote or on site. Roles in 3D scanning, photogrammetry, cleaning up and optimizing 3D models in Blender, AR and VR development, research, writing, translation and design. No archaeology or 3D background needed.
 - [Partner with us]({SITE_URL}partners/): for companies and foundations.
 - [Contact]({SITE_URL}contact/): info@tanitxr.org
 

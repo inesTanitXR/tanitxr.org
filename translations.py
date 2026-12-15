@@ -1515,6 +1515,20 @@ FR = {
     'Scanned here': 'Numérisé ici',
     'Video · 2026': 'Vidéo · 2026',
     '🎮 Game-ready': '🎮 Prêt pour le jeu',
+    'Volunteer in 3D heritage preservation, from anywhere':
+        'Bénévolat en préservation du patrimoine en 3D, d’où que vous soyez',
+    'Volunteer with Tanit XR, a small nonprofit preserving endangered heritage in 3D. Remote roles in 3D scanning, photogrammetry, Blender model cleanup, XR development, research, writing, translation and design. No experience needed.':
+        'Devenez bénévole chez Tanit XR, une petite association à but non lucratif qui préserve en 3D un patrimoine en danger. Missions à distance : numérisation 3D, photogrammétrie, nettoyage de modèles dans Blender, développement XR, recherche, rédaction, traduction et design. Aucune expérience requise.',
+    'Tanit XR is a small volunteer nonprofit that preserves endangered heritage with 3D scanning and photogrammetry. You can help from anywhere: scan with your phone, clean up and optimize 3D models in Blender, build for AR and VR, or research, write, translate and design.':
+        'Tanit XR est une petite association de bénévoles, à but non lucratif, qui préserve un patrimoine en danger grâce à la numérisation 3D et à la photogrammétrie. Vous pouvez aider d’où que vous soyez : scanner avec votre téléphone, nettoyer et optimiser des modèles 3D dans Blender, créer pour la réalité augmentée et virtuelle, ou faire de la recherche, écrire, traduire et dessiner.',
+    'Can I volunteer remotely?':
+        'Puis-je être bénévole à distance ?',
+    'Yes. Only the scanning trips in Tunisia are in person. Cleaning up scans, 3D modelling, XR development, research, writing, translation and design all happen online, and the weekly call is on Zoom.':
+        'Oui. Seules les sorties de numérisation en Tunisie se font sur place. Le nettoyage des scans, la modélisation 3D, le développement XR, la recherche, la rédaction, la traduction et le design se font en ligne, et l’appel hebdomadaire a lieu sur Zoom.',
+    'I know Blender or photogrammetry. What would I do?':
+        'Je connais Blender ou la photogrammétrie. Que ferais-je ?',
+    'Take a raw phone scan and make it ready for the web, AR and VR: clean the mesh, reduce the polygon count and fix the textures. Or model a heritage object by hand for the virtual museum. Your name goes on every model you work on.':
+        'Vous prenez un scan brut fait au téléphone et vous le préparez pour le web, la réalité augmentée et la réalité virtuelle : nettoyer le maillage, réduire le nombre de polygones et corriger les textures. Ou bien vous modélisez à la main un objet du patrimoine pour le musée virtuel. Votre nom figure sur chaque modèle auquel vous contribuez.',
     'Is it paid?': 'Est-ce rémunéré ?',
     'Next object': 'Objet suivant',
     'What we did': 'Ce que nous avons fait',
@@ -4044,6 +4058,20 @@ AR = {
     'Scanned here': 'تمّ المسح هنا',
     'Video · 2026': 'فيديو · 2026',
     '🎮 Game-ready': '🎮 جاهز للألعاب',
+    'Volunteer in 3D heritage preservation, from anywhere':
+        'تطوّع في حفظ التراث بتقنية ثلاثية الأبعاد، من أي مكان',
+    'Volunteer with Tanit XR, a small nonprofit preserving endangered heritage in 3D. Remote roles in 3D scanning, photogrammetry, Blender model cleanup, XR development, research, writing, translation and design. No experience needed.':
+        'تطوّع مع Tanit XR، جمعية صغيرة غير ربحية تحفظ التراث المهدَّد بتقنية ثلاثية الأبعاد. مهام عن بُعد: المسح ثلاثي الأبعاد، والتصوير المساحي (الفوتوغرامتري)، وتنقيح النماذج في Blender، وتطوير الواقع الممتد، والبحث، والكتابة، والترجمة، والتصميم. لا حاجة لخبرة سابقة.',
+    'Tanit XR is a small volunteer nonprofit that preserves endangered heritage with 3D scanning and photogrammetry. You can help from anywhere: scan with your phone, clean up and optimize 3D models in Blender, build for AR and VR, or research, write, translate and design.':
+        'Tanit XR جمعية صغيرة غير ربحية يديرها متطوّعون، تحفظ التراث المهدَّد بالمسح ثلاثي الأبعاد والتصوير المساحي (الفوتوغرامتري). يمكنك المساعدة من أي مكان: امسح بهاتفك، أو نقّح النماذج ثلاثية الأبعاد وحسّنها في Blender، أو ابنِ تجارب للواقع المعزَّز والافتراضي، أو ابحث واكتب وترجم وصمّم.',
+    'Can I volunteer remotely?':
+        'هل يمكنني التطوّع عن بُعد؟',
+    'Yes. Only the scanning trips in Tunisia are in person. Cleaning up scans, 3D modelling, XR development, research, writing, translation and design all happen online, and the weekly call is on Zoom.':
+        'نعم. رحلات المسح في تونس وحدها تتمّ حضوريًا. أمّا تنقيح المسوح، والنمذجة ثلاثية الأبعاد، وتطوير الواقع الممتد، والبحث، والكتابة، والترجمة، والتصميم فكلّها تتمّ عبر الإنترنت، واللقاء الأسبوعي على Zoom.',
+    'I know Blender or photogrammetry. What would I do?':
+        'أعرف Blender أو التصوير المساحي. ماذا سأفعل؟',
+    'Take a raw phone scan and make it ready for the web, AR and VR: clean the mesh, reduce the polygon count and fix the textures. Or model a heritage object by hand for the virtual museum. Your name goes on every model you work on.':
+        'تأخذ مسحًا خامًا التُقط بالهاتف وتجهّزه للويب وللواقع المعزَّز والافتراضي: تنظّف الشبكة، وتقلّل عدد المضلّعات، وتصلح الخامات. أو تصمّم بيدك قطعة تراثية للمتحف الافتراضي. ويُذكر اسمك على كل نموذج تعمل عليه.',
     'Is it paid?': 'هل العمل مدفوع الأجر؟',
     'Next object': 'القطعة التالية',
     'What we did': 'ما الذي أنجزناه',
