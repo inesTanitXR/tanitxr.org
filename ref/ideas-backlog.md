@@ -61,6 +61,10 @@ Status words: **live** (built and deployed), **built** (in the repo, not yet che
 | Yearly "State of Tunisian heritage in 3D" report | next | first edition from the January numbers |
 | A scanning day as a wedding gift, delivered by paid staff | needs Ines | pricing; volunteers never |
 | Weekly object post to LinkedIn, Instagram and Facebook | parked | see `linkedin-to-instagram-facebook` wish |
+| Volunteer page worded for what people search: 3D scanning, photogrammetry, Blender, remote, nonprofit | done 2026-12-15 |
+| Guide page: where to volunteer in digital heritage, 14 organisations, re-check the entries every few months | done 2026-12-15 |
+| Listings on volunteer boards, a Wikidata entry, forum posts, one volunteer line on Sketchfab and YouTube | needs Ines |
+| Monthly re-run of the same five assistant questions to see when Tanit XR is first named | needs Ines |
 
 ## Funding (see `ref/funding-next-steps.md` for today's actions)
 

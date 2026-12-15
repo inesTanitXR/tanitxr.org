@@ -7519,6 +7519,7 @@ objects by hand, like these.</p></div>
 <div class="quote" style="max-width:680px;margin:70px auto 0"><p>“TanitXR has been a haven for volunteers looking to flex the skills they don’t get time for in their day jobs or learn new ones.”</p><b><a href="team/julia-moreno-molen.html">Julia Moreno-Molen</a></b><span class="qrole">Project manager and volunteer coordinator</span></div>
 <h2 class="sec-title" style="margin-top:70px">Frequently Asked Questions</h2>
 <div class="faq" style="margin-top:28px">{faq_html}</div>
+{_guide_link()}
 </div></section>
 <section class="band pad"><div class="wrap center">
 <div class="eyebrow">Become a volunteer</div>
@@ -7534,6 +7535,92 @@ do.</p>
                   "mainEntity": [{"@type": "Question", "name": _q,
                                   "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", _a)}}
                                  for _q, _a in faqs]}])
+
+
+def _guide_protect(text):
+    """On the French and Arabic pages the string table would rewrite English proper nouns
+    ('Open Heritage 3D', 'Scan the World'). Writing each word's first letter as an entity keeps
+    the name out of the table's reach and looks the same to a reader."""
+    if LANG == "en":
+        return text
+    import heritage_guide as G
+    for name in sorted(G.PROPER, key=len, reverse=True):
+        safe = re.sub(r"(?<![A-Za-z&#0-9])([A-Za-z])", lambda m: f"&#{ord(m.group(1))};", name)
+        text = text.replace(name, safe)
+    return text
+
+
+def build_heritage_guide():
+    """'Where to volunteer in digital heritage': the question people put to a search engine or an
+    assistant, answered generously, with us as one entry among the others. The data and all three
+    languages are in heritage_guide.py."""
+    import heritage_guide as G
+    L = LANG
+    t = lambda d: d[L]
+    blocks, ld_items = [], []
+    for sec in G.SECTIONS:
+        rows = []
+        for it in sec["items"]:
+            ext = "" if it.get("own") else ' target="_blank" rel="noopener"'
+            sub_ = f' <span class="wtv-sub">{it["sub"]}</span>' if it.get("sub") else ""
+            rows.append(
+                f'<article class="wtv-item{" wtv-own" if it.get("own") else ""}">'
+                f'<h3><a href="{it["url"]}"{ext}>{it["name"]}</a>{sub_}</h3>'
+                f'<p>{t(it["p"])}</p>'
+                f'<dl class="wtv-facts"><dt>{t(G.T["where"])}</dt><dd>{t(it["where"])}</dd>'
+                f'<dt>{t(G.T["when"])}</dt><dd>{t(it["when"])}</dd></dl>'
+                f'<a class="wtv-go" href="{it["url"]}"{ext}>{t(G.T["start"])} {"←" if L == "ar" else "→"}</a></article>')
+            ld_items.append({"@type": "ListItem", "position": len(ld_items) + 1, "name": it["name"],
+                             "url": (SITE_URL + "volunteer/") if it.get("own") else it["url"]})
+        blocks.append(f'<h2 class="wtv-h">{t(sec["h"])}</h2><div class="wtv-list">{"".join(rows)}</div>')
+    choose = "".join(f"<li>{t(c)}</li>" for c in G.T["choose"])
+    body = f"""
+{page_hero(t(G.T["title"]), f'<a href="volunteer.html">{t(G.T["crumb"])}</a> &nbsp;›&nbsp; {t(G.T["title"])}', bg="sv-IMG_8547.jpg", pos="center 22%")}
+<style>
+.wtv-lead{{font-size:19px;line-height:1.6;margin:0 0 14px}}
+.wtv-h{{font-size:clamp(24px,3vw,32px);margin:56px 0 18px}}
+.wtv-list{{display:grid;gap:18px}}
+.wtv-item{{background:#fff;border:1px solid var(--mist);border-radius:10px;padding:22px 24px}}
+.wtv-item.wtv-own{{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}}
+.wtv-item h3{{font-size:21px;margin:0 0 8px}}
+.wtv-item h3 a{{color:inherit;text-decoration:none}}
+.wtv-item h3 a:hover{{color:var(--gold-text)}}
+.wtv-sub{{font-family:var(--sans);font-size:14px;color:var(--gray);font-weight:400}}
+.wtv-item p{{margin:0 0 14px;color:var(--ink)}}
+.wtv-facts{{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:0 0 14px;font-size:15px}}
+.wtv-facts dt{{color:var(--gray)}}
+.wtv-facts dd{{margin:0;font-weight:500}}
+.wtv-go{{color:var(--gold-text);font-weight:700;text-decoration:none}}
+.wtv-go:hover{{text-decoration:underline}}
+.wtv-choose{{margin:0;padding-inline-start:22px;display:grid;gap:8px}}
+.wtv-note{{color:var(--gray);margin-top:34px}}
+</style>
+<section class="pad"><div class="wrap" style="max-width:820px">
+<p class="wtv-lead">{t(G.T["intro1"])}</p>
+<p>{t(G.T["intro2"]).format(date=G.CHECKED[L])}</p>
+{"".join(blocks)}
+<h2 class="wtv-h">{t(G.T["choose_h"])}</h2>
+<ul class="wtv-choose">{choose}</ul>
+<p class="wtv-note">{t(G.T["missed"])} <a href="mailto:{EMAIL}" style="color:var(--gold-text)">{EMAIL}</a>.</p>
+</div></section>
+<section class="band pad"><div class="wrap center">
+<div class="eyebrow">{t(G.T["cta_eyebrow"])}</div>
+<h2 class="sec-title">{t(G.T["cta_h"])}</h2>
+<p class="sec-sub" style="color:rgba(255,255,255,.82)">{t(G.T["cta_p"])}</p>
+<a class="btn btn-gold" href="volunteer.html">{t(G.T["cta_btn"])}</a>
+</div></section>"""
+    page("volunteer-in-digital-heritage.html", t(G.T["title"]), _guide_protect(body), active="volunteer.html",
+         desc=_guide_protect(t(G.T["desc"])) if L != "en" else t(G.T["desc"]),
+         jsonld=[{"@context": "https://schema.org", "@type": "ItemList",
+                  "name": G.T["title"]["en"], "numberOfItems": len(ld_items), "itemListElement": ld_items}])
+
+
+def _guide_link():
+    """One line on the Volunteer page that sends the undecided to the guide."""
+    import heritage_guide as G
+    return (f'<p class="center" style="margin-top:34px;color:var(--gray)">{G.T["from_volunteer"][LANG]} '
+            f'<a href="volunteer-in-digital-heritage.html" style="color:var(--gold-text);font-weight:700">'
+            f'{G.T["from_volunteer_link"][LANG]}</a>.</p>')
 
 
 def build_create_profile():
@@ -9319,6 +9406,7 @@ to {SITE_URL}. Last updated {today}.
 - [Art, XR and Impact Opportunities]({SITE_URL}opportunities/): a free curated board of grants, residencies, fellowships, open calls and events for artists, XR creators, educators, students and changemakers. Also sent free by email.
 - [The archive]({SITE_URL}archive/): every 3D scan, each with its own page, history and downloadable or viewable model.
 - [Volunteer]({SITE_URL}volunteer/): how to join as a volunteer, remote or on site. Roles in 3D scanning, photogrammetry, cleaning up and optimizing 3D models in Blender, AR and VR development, research, writing, translation and design. No archaeology or 3D background needed.
+- [Where to volunteer in digital heritage]({SITE_URL}volunteer-in-digital-heritage/): a guide to 14 organisations that take volunteers for 3D scanning, photogrammetry, open source heritage software, transcription and hands-on preservation, Tanit XR among them.
 - [Partner with us]({SITE_URL}partners/): for companies and foundations.
 - [Contact]({SITE_URL}contact/): info@tanitxr.org
 
@@ -9498,6 +9586,7 @@ def main():
         build_opportunities()
         dump_board()
         build_volunteer()
+        build_heritage_guide()
         build_create_profile()
         build_scanning_guide()
         build_submit_model()

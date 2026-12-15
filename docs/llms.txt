@@ -15,6 +15,7 @@ to https://tanitxr.org/. Last updated 2026-12-15.
 - [Art, XR and Impact Opportunities](https://tanitxr.org/opportunities/): a free curated board of grants, residencies, fellowships, open calls and events for artists, XR creators, educators, students and changemakers. Also sent free by email.
 - [The archive](https://tanitxr.org/archive/): every 3D scan, each with its own page, history and downloadable or viewable model.
 - [Volunteer](https://tanitxr.org/volunteer/): how to join as a volunteer, remote or on site. Roles in 3D scanning, photogrammetry, cleaning up and optimizing 3D models in Blender, AR and VR development, research, writing, translation and design. No archaeology or 3D background needed.
+- [Where to volunteer in digital heritage](https://tanitxr.org/volunteer-in-digital-heritage/): a guide to 14 organisations that take volunteers for 3D scanning, photogrammetry, open source heritage software, transcription and hands-on preservation, Tanit XR among them.
 - [Partner with us](https://tanitxr.org/partners/): for companies and foundations.
 - [Contact](https://tanitxr.org/contact/): info@tanitxr.org
 
@@ -128,6 +129,7 @@ How to cite an object: Tanit XR volunteers, "<title>", 3D scan, <site>, <year>, 
 - [Ryan George](https://tanitxr.org/team/ryan-george/): Ryan George, 3D Modeler & Web Contributor with Tanit XR, preserving Tunisian heritage in 3D.
 - [Thank you](https://tanitxr.org/thank-you/): Your message to Tanit XR has been received.
 - [TanitXR & the Unique Mappers](https://tanitxr.org/unique-mappers/): The Unique Mappers Network, over 500 citizen scientists in Nigeria, is replicating the Tanit XR model: documenting local heritage in 3D and publishing it free.
+- [Where to volunteer in digital heritage](https://tanitxr.org/volunteer-in-digital-heritage/): A guide to volunteering in digital heritage and 3D preservation: 14 organisations that take volunteers for 3D scanning, photogrammetry, open source software, transcription and hands-on preservation, with what you would do and how to start.
 - [Volunteer](https://tanitxr.org/volunteer/): Volunteer with Tanit XR, a small nonprofit preserving endangered heritage in 3D. Remote roles in 3D scanning, photogrammetry, Blender model cleanup, XR development, research, writing, translation and design. No experience needed.
 
 ## Also available
