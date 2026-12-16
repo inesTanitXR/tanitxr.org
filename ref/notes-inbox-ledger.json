@@ -2240,6 +2240,42 @@
    "date": "2026-12-14",
    "source": "research",
    "status": "skipped: Germany in-person art biennale, against the Europe lean"
+  },
+  {
+   "key": "open world animation festival 2027 the immersive award vr allentown pennsylvania",
+   "date": "2026-12-16",
+   "source": "auto",
+   "status": "published: auto"
+  },
+  {
+   "key": "file 2027 electronic language international festival augmented and virtual reality so paulo",
+   "date": "2026-12-16",
+   "source": "auto",
+   "status": "published: auto"
+  },
+  {
+   "key": "snap lens freemium game challenge",
+   "date": "2026-12-16",
+   "source": "research",
+   "status": "raised: suggestion pending"
+  },
+  {
+   "key": "cyark heritage documentation training grant 2027",
+   "date": "2026-12-16",
+   "source": "research",
+   "status": "raised: suggestion pending"
+  },
+  {
+   "key": "george town festival 2027 call for program proposals",
+   "date": "2026-12-16",
+   "source": "research",
+   "status": "raised: suggestion pending"
+  },
+  {
+   "key": "siggraph 2027 talks",
+   "date": "2026-12-16",
+   "source": "research",
+   "status": "raised: suggestion pending"
   }
  ],
  "slack_last_ts": "1796912697.353849",

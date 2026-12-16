@@ -1,6 +1,6 @@
 {
  "_what": "Every opportunity on the board, written on each build.",
- "built": "2026-12-15",
+ "built": "2026-12-16",
  "items": [
   {
    "slug": "the-kyoto-retreat-2026",
@@ -3978,6 +3978,40 @@
    "deadline_type": null,
    "deadline_date": "January 7, 2027",
    "url": "https://nawatfes.org/applications.html"
+  },
+  {
+   "slug": "open-world-animation-festival-2027-the-immersive-award-vr-al",
+   "title": "Open World Animation Festival 2027, The Immersive Award (VR) (Allentown, Pennsylvania)",
+   "desc": "A volunteer-run animation festival at the Alternative Gallery in Allentown, Pennsylvania, November 4 to 7, 2027, with its own Immersive Award for animated VR films, shown on VR set-ups at the festival. Open to anyone, for work made after December 31, 2025; USD 10 at the February 28 early deadline (USD 5 for students), then USD 15 to May 31 and USD 20 to August 31, 2027. Entries that use generative AI are disqualified.",
+   "type": "Open Call",
+   "eligibility": [
+    "XR Creators",
+    "Artists",
+    "Open to all"
+   ],
+   "region": "North America",
+   "country": "",
+   "mode": "Hybrid",
+   "deadline_type": null,
+   "deadline_date": "February 28, 2027",
+   "url": "https://filmfreeway.com/OpenWorldAnimationFestival"
+  },
+  {
+   "slug": "file-2027-electronic-language-international-festival-augment",
+   "title": "FILE 2027, Electronic Language International Festival: Augmented and Virtual Reality (São Paulo)",
+   "desc": "Brazil's art and technology festival takes works in ten categories, one of them Augmented and Virtual Reality, for an exhibition at Centro Cultural FIESP in São Paulo, June to August 2027. Free to enter, up to three works made in 2024, 2025 or 2026, with no nationality limit stated; the call closes February 10, 2027 at 23:59 and results arrive by email between February 20 and March 20. No artist fee or travel support is mentioned.",
+   "type": "Open Call",
+   "eligibility": [
+    "Artists",
+    "XR Creators",
+    "Researchers"
+   ],
+   "region": "Global",
+   "country": "",
+   "mode": "Remote",
+   "deadline_type": null,
+   "deadline_date": "February 10, 2027",
+   "url": "https://file.org.br/highlight/file-2027-inscricoes-abertas-para-festival-de-arte-e-tecnologia/"
   }
  ]
 }

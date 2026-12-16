@@ -1677,7 +1677,34 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 
 👉 https://nawatfes.org/applications.html
 
+### 🇧🇷 FILE 2027, Electronic Language International Festival: Augmented and Virtual Reality (São Paulo)
+
+📅 Deadline: February 10, 2027, 23:59
+
+📍 Centro Cultural FIESP, São Paulo, Brazil, June to August 2027; submit online
+
+👥 Artists and researchers of any country; up to 3 works made in 2024 to 2026. Free
+
+✏️ Latin America's long-running art and technology festival has an Augmented and Virtual Reality section. Selected works are shown at the festival; no artist fee or travel is mentioned.
+
+👉 https://file.org.br/highlight/file-2027-inscricoes-abertas-para-festival-de-arte-e-tecnologia/
+
+### 🥽 Open World Animation Festival 2027, The Immersive Award (VR)
+
+📅 Deadline: February 28, 2027 (early, USD 10); later deadlines May 31 and August 31, 2027
+
+📍 Allentown, Pennsylvania, November 4 to 7, 2027; submit online
+
+👥 Animators anywhere with a VR work made after December 31, 2025. USD 10 early (students USD 5), then USD 15 and 20
+
+✏️ An animation festival with its own Immersive Award for VR films, shown on VR set-ups at the festival. Entries made with generative AI are disqualified.
+
+👉 https://filmfreeway.com/OpenWorldAnimationFestival
+
+
 | ZED Festival Internazionale Videodanza | no LinkedIn page found |
 | Kala Art Institute | no LinkedIn page found |
 | Hangartfest (INTERFACCIA DIGITALE) | no LinkedIn page found |
 | #NarrarElFuturo | no LinkedIn page found |
+| FILE, Electronic Language International Festival | no LinkedIn page found |
+| Open World Animation Festival (Alternative Gallery) | no LinkedIn page found |
