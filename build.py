@@ -3042,11 +3042,16 @@ _ATTR_SKIP = re.compile(
 def _translate(doc):
     """Apply the current language's string table to everything outside <script> blocks."""
     if LANG == "en":
-        return doc
+        return doc.replace("<!--notr-->", "").replace("<!--/notr-->", "")
     pats = _tr_patterns(LANG)
-    parts = re.split(r"(<script.*?</script>)", doc, flags=re.S)
+    # <!--notr--> ... <!--/notr--> marks a block that is already in its own language (the El Jem
+    # page shows the same abstract in English, French and Arabic): the table must leave it alone
+    parts = re.split(r"(<script.*?</script>|<!--notr-->.*?<!--/notr-->)", doc, flags=re.S)
     for i, part in enumerate(parts):
         if part.startswith("<script"):
+            continue
+        if part.startswith("<!--notr-->"):
+            parts[i] = part[len("<!--notr-->"):-len("<!--/notr-->")]
             continue
         bits = _ATTR_SKIP.split(part)
         for j in range(0, len(bits), 2):
@@ -8214,18 +8219,18 @@ def build_el_jem():
 {page_hero("El Jem Conference", "El Jem Conference", bg="el-jem.jpg")}
 <section class="pad"><div class="wrap"><div class="prose">
 <div class="eyebrow">English</div>
-<p>This paper was presented at the El Jem Conference in April 2026 and explores how digital documentation,
+<!--notr--><p>This paper was presented at the El Jem Conference in April 2026 and explores how digital documentation,
 extended reality (XR), and citizen science can support scalable, community-driven heritage preservation in
 Tunisia and beyond. Using Tanit XR as a case study, the paper highlights how accessible technologies and
 volunteer training can expand documentation efforts, reach underrepresented sites, and connect global
-audiences to Tunisian heritage.</p>
+audiences to Tunisian heritage.</p><!--/notr-->
 <div class="eyebrow" style="margin-top:34px">Français</div>
-<p>Cet article a été présenté à la conférence d’El Jem en avril 2026. Il explore comment la documentation
+<!--notr--><p>Cet article a été présenté à la conférence d’El Jem en avril 2026. Il explore comment la documentation
 numérique, la réalité étendue (XR) et la science participative peuvent soutenir une préservation du
 patrimoine évolutive et portée par les communautés, en Tunisie et au-delà. À travers l’exemple de Tanit XR,
 l’article montre comment des technologies accessibles et la formation de bénévoles permettent d’élargir les
 efforts de documentation, d’inclure des sites sous-représentés et de connecter des publics du monde entier
-au patrimoine tunisien.</p>
+au patrimoine tunisien.</p><!--/notr-->
 <div class="eyebrow" style="margin-top:34px">دارجة تونسية</div>
 <p dir="rtl" lang="ar">الورقة هاذي تقدمت في مؤتمر الجم في أفريل 2026 وتتحدث كيفاش التوثيق الرقمي والواقع
 الممتد (XR) والعلوم التشاركية ينجموا يدعموا حفظ التراث بطريقة مجتمعية وقابلة للتوسع في تونس وخارجها.</p>
