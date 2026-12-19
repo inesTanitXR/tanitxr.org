@@ -1703,8 +1703,22 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 
 
 | ZED Festival Internazionale Videodanza | no LinkedIn page found |
+| Akademie Schloss Solitude (Web Residencies) | no LinkedIn page found |
 | Kala Art Institute | no LinkedIn page found |
 | Hangartfest (INTERFACCIA DIGITALE) | no LinkedIn page found |
 | #NarrarElFuturo | no LinkedIn page found |
 | FILE, Electronic Language International Festival | no LinkedIn page found |
 | Open World Animation Festival (Alternative Gallery) | no LinkedIn page found |
+
+### 🌐 Akademie Schloss Solitude × C-LAB Web Residencies No. 23: Manuals for Uncertain Times (online)
+
+📅 Deadline: January 15, 2027, 2 pm CET (8 am Eastern)
+
+📍 Online, eight weeks, February 25 to April 25, 2027
+
+👥 Artists of all disciplines, any country, no age limit. Free to apply
+
+✏️ Eight unfinished, process-based projects are picked for an online residency run by Akademie Schloss Solitude and C-LAB Taipei, each with a EUR 2,400 grant. Applications in English.
+
+👉 https://www.akademie-solitude.de/en/call-for-web-residencies-no-23-what-if/
+

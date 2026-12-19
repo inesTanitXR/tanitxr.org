@@ -1,6 +1,6 @@
 {
  "_what": "Every opportunity on the board, written on each build.",
- "built": "2026-12-18",
+ "built": "2026-12-19",
  "items": [
   {
    "slug": "the-kyoto-retreat-2026",
@@ -4012,6 +4012,22 @@
    "deadline_type": null,
    "deadline_date": "February 10, 2027",
    "url": "https://file.org.br/highlight/file-2027-inscricoes-abertas-para-festival-de-arte-e-tecnologia/"
+  },
+  {
+   "slug": "akademie-schloss-solitude-c-lab-web-residencies-no-23-manual",
+   "title": "Akademie Schloss Solitude × C-LAB Web Residencies No. 23: Manuals for Uncertain Times (online)",
+   "desc": "Akademie Schloss Solitude in Stuttgart and C-LAB Taipei select eight unfinished, process-based projects for an eight-week online residency (February 25 to April 25, 2027) with a grant of EUR 2,400 each. Artists of all disciplines, no age limit, free to apply in English; the call closes January 15, 2027 at 2 pm CET.",
+   "type": "Residency",
+   "eligibility": [
+    "Artists",
+    "XR Creators"
+   ],
+   "region": "Global",
+   "country": "",
+   "mode": "Remote",
+   "deadline_type": null,
+   "deadline_date": "January 15, 2027",
+   "url": "https://www.akademie-solitude.de/en/call-for-web-residencies-no-23-what-if/"
   }
  ]
 }

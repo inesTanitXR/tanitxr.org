@@ -2328,6 +2328,18 @@
    "date": "2026-12-18",
    "source": "research",
    "status": "raised: suggestion pending"
+  },
+  {
+   "key": "akademie schloss solitude c lab web residencies no 23",
+   "date": "2026-12-19",
+   "source": "auto",
+   "status": "published: board + draft (auto)"
+  },
+  {
+   "key": "milan machinima festival 2027",
+   "date": "2026-12-19",
+   "source": "research",
+   "status": "raised: suggestion pending"
   }
  ],
  "slack_last_ts": "1796912697.353849",
