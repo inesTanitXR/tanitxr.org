@@ -19,3 +19,6 @@ social/
 
 # which class files tools/class_drop.py has already handled on this laptop
 ref/class-drop-state.json
+
+# private working notes, kept on disk only
+ref/outreach/dc-universities-ladder.md
