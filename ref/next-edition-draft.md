@@ -1722,3 +1722,29 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 
 👉 https://www.akademie-solitude.de/en/call-for-web-residencies-no-23-what-if/
 
+
+### 🖼 CVPR 2027 AI Art Gallery
+
+📅 Deadline: March 31, 2027, Anywhere on Earth
+
+📍 Seattle Convention Center, June 22 to 24, 2027, and an online gallery; you do not have to attend
+
+👥 Artists and researchers anywhere, any medium, works made in 2026 or 2027. No fee mentioned
+
+✏️ The art exhibition of the computer vision conference CVPR, for work made with or about AI and computer vision. Cash prizes for the best works.
+
+👉 https://cvpr.thecvf.com/Conferences/2027/CallForArt
+
+### 🥽 Reality Hack at MIT 2027
+
+<!-- 2026-12-21 board check: board only, it closes before any edition can go out; drop this block at assembly. -->
+
+📅 Deadline: December 24, 2026 (decisions by December 31)
+
+📍 MIT, Cambridge, Massachusetts, January 28 to February 1, 2027, in person
+
+👥 Individuals from anywhere, any background; no team applications. Free; travel and lodging at your own cost
+
+✏️ A five-day XR and AI hackathon at MIT.
+
+👉 https://www.realityhackatmit.com/faqs

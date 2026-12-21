@@ -3264,7 +3264,7 @@
    "country": "",
    "mode": "In-person",
    "deadline_type": null,
-   "deadline_date": "December 31, 2026",
+   "deadline_date": "January 31, 2027",
    "url": "https://filmfreeway.com/SXSWLondon"
   },
   {
@@ -3320,7 +3320,7 @@
   {
    "slug": "academia-film-olomouc-2027-afo-62-immersive-media-competitio",
    "title": "Academia Film Olomouc 2027 (AFO 62), Immersive Media Competition",
-   "desc": "The science documentary festival in Olomouc, Czech Republic (April 27 to May 2, 2027) takes XR, VR, AR, 360, fulldome and installation works that can be read as science projects. USD 1,000 for the best immersive work. Makers anywhere; fee waived with the code on AFO's own page. Extended deadline January 10, 2027 (the official deadline was December 13, 2026); selected works are told by February 15, 2027.",
+   "desc": "The science documentary festival in Olomouc, Czech Republic (April 27 to May 2, 2027) takes XR, VR, AR, 360, fulldome and installation works that can be read as science projects. USD 1,000 for the best immersive work. Makers anywhere; fee waived with the code on AFO's own page. Extended deadline January 10, 2027, and a late deadline of January 31, 2027 for entries using the waiver code (the official deadline was December 13, 2026); selected works are told by February 15, 2027.",
    "type": "Open Call",
    "eligibility": [
     "XR Creators",
@@ -3330,7 +3330,7 @@
    "country": "",
    "mode": "In-person",
    "deadline_type": null,
-   "deadline_date": "January 10, 2027",
+   "deadline_date": "January 31, 2027",
    "url": "https://afo.cz/en/submit-your-film-to-afo-62/"
   },
   {
@@ -3394,7 +3394,7 @@
    "country": "",
    "mode": "In-person",
    "deadline_type": null,
-   "deadline_date": "January 31, 2027",
+   "deadline_date": "February 28, 2027",
    "url": "https://filmfreeway.com/SproutsFilmFestival"
   },
   {
@@ -3410,7 +3410,7 @@
    "country": "",
    "mode": "In-person",
    "deadline_type": null,
-   "deadline_date": "January 10, 2027",
+   "deadline_date": "February 10, 2027",
    "url": "https://filmfreeway.com/SHAPESHIFTFESTIVAL"
   },
   {
@@ -3426,7 +3426,7 @@
    "country": "",
    "mode": "In-person",
    "deadline_type": null,
-   "deadline_date": "March 15, 2027",
+   "deadline_date": "June 1, 2027",
    "url": "https://filmfreeway.com/IbridaFestival"
   },
   {
@@ -3768,7 +3768,7 @@
    "country": "",
    "mode": "Remote",
    "deadline_type": null,
-   "deadline_date": "January 31, 2027",
+   "deadline_date": "July 31, 2027",
    "url": "https://filmfreeway.com/portopostdoc"
   },
   {
@@ -3817,7 +3817,7 @@
    "country": "",
    "mode": "Remote",
    "deadline_type": null,
-   "deadline_date": "March 31, 2027",
+   "deadline_date": "September 30, 2027",
    "url": "https://filmfreeway.com/africansmartphonefilmfestival"
   },
   {
@@ -3897,7 +3897,7 @@
    "country": "",
    "mode": "Hybrid",
    "deadline_type": null,
-   "deadline_date": "May 31, 2027",
+   "deadline_date": "June 6, 2027",
    "url": "https://www.asff.co.uk/submit/"
   },
   {
@@ -3961,7 +3961,7 @@
    "country": "",
    "mode": "Remote",
    "deadline_type": null,
-   "deadline_date": "December 31, 2026",
+   "deadline_date": "April 25, 2027",
    "url": "https://filmfreeway.com/NarrarElFuturo"
   },
   {
@@ -3993,7 +3993,7 @@
    "country": "",
    "mode": "Hybrid",
    "deadline_type": null,
-   "deadline_date": "February 28, 2027",
+   "deadline_date": "August 31, 2027",
    "url": "https://filmfreeway.com/OpenWorldAnimationFestival"
   },
   {
@@ -4028,6 +4028,40 @@
    "deadline_type": null,
    "deadline_date": "January 15, 2027",
    "url": "https://www.akademie-solitude.de/en/call-for-web-residencies-no-23-what-if/"
+  },
+  {
+   "slug": "cvpr-2027-ai-art-gallery",
+   "title": "CVPR 2027 AI Art Gallery",
+   "desc": "The computer vision conference CVPR shows art made with or about AI and computer vision, in any medium, at the Seattle Convention Center on June 22 to 24, 2027 and in an online gallery. Artists and researchers anywhere can submit works made in 2026 or 2027; no fee is mentioned, attendance is not required, and the best works get cash prizes. Deadline March 31, 2027, Anywhere on Earth.",
+   "type": "Open Call",
+   "eligibility": [
+    "Artists",
+    "Researchers",
+    "Open to all"
+   ],
+   "region": "Global",
+   "country": "",
+   "mode": "Hybrid",
+   "deadline_type": null,
+   "deadline_date": "March 31, 2027",
+   "url": "https://cvpr.thecvf.com/Conferences/2027/CallForArt"
+  },
+  {
+   "slug": "reality-hack-at-mit-2027",
+   "title": "Reality Hack at MIT 2027",
+   "desc": "An in-person XR and AI hackathon at MIT in Cambridge, Massachusetts, January 28 to February 1, 2027. Individuals from anywhere and any background apply on their own (no team applications); it is free to apply and take part, and travel and lodging are at your own cost. Applications close December 24, 2026, with decisions by December 31.",
+   "type": "Challenge",
+   "eligibility": [
+    "XR Creators",
+    "Students",
+    "Open to all"
+   ],
+   "region": "North America",
+   "country": "",
+   "mode": "In-person",
+   "deadline_type": null,
+   "deadline_date": "December 24, 2026",
+   "url": "https://www.realityhackatmit.com/faqs"
   }
  ]
 }
