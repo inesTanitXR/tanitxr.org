@@ -379,8 +379,8 @@
   {
    "slug": "yaddo-2027-28",
    "deadline": "December 20, 2026",
-   "status": "reminded",
-   "reason": "Spring 2027 funded-residency search (Ines asked Sept 27: April/May, rent paid, fits her profile). Stays from May 2027: room, studio, all meals, access grants; 2 weeks to 2 months. Portal opens Nov 1. $35 fee. Film/video, installation, mixed media categories.",
+   "status": "skipped",
+   "reason": "Spring 2027 funded-residency search (Ines asked Sept 27: April/May, rent paid, fits her profile). Stays from May 2027: room, studio, all meals, access grants; 2 weeks to 2 months. Portal opens Nov 1. $35 fee. Film/video, installation, mixed media categories. (deadline passed, not applied, per the deadline alarm on 2026-12-21)",
    "title": "Yaddo (Saratoga Springs, NY)",
    "url": "https://www.yaddo.org/apply/",
    "added": "2026-09-27",
@@ -476,8 +476,8 @@
   {
    "slug": "in-situ-artist-residencies-in-the-medina-of-tunis-and-zaghou",
    "deadline": "December 20, 2026",
-   "status": "reminded",
-   "reason": "Funded short residency (up to 10 days, about EUR 6,000 average for fee and production) in the Medina of Tunis and Zaghouan, any nationality, free, new media eligible: heritage work at home, paid. Rolling review every two months from October 20, so apply early. Its sister call for Tunisia-resident artists (ANIMED, Nov 30) is on the board too; Tanit XR itself only qualifies for that one with a Tunisia-registered partner.",
+   "status": "skipped",
+   "reason": "Funded short residency (up to 10 days, about EUR 6,000 average for fee and production) in the Medina of Tunis and Zaghouan, any nationality, free, new media eligible: heritage work at home, paid. Rolling review every two months from October 20, so apply early. Its sister call for Tunisia-resident artists (ANIMED, Nov 30) is on the board too; Tanit XR itself only qualifies for that one with a Tunisia-registered partner. (deadline passed, not applied, per the deadline alarm on 2026-12-21)",
    "added": "2026-09-30",
    "source": "weekly board check (watch list)"
   },
@@ -765,9 +765,9 @@
    "slug": "filmgate-interactive-13-miami",
    "title": "FilmGate Interactive 13, Miami (VR, AR, dome, interactive)",
    "url": "https://filmfreeway.com/FilmgateInteractive",
-   "deadline": "December 20, 2026",
+   "deadline": "January 18, 2027",
    "status": "reminded",
-   "reason": "US immersive festival, March 19 to 24, 2027, with VR, AR, dome and public installation categories; USD 35 regular, USD 50 late (January 18). Close to home and a good exhibition venue for a finished XR piece. FilmFreeway blocks automated checks, so re-read the dates there."
+   "reason": "US immersive festival, March 19 to 24, 2027, with VR, AR, dome and public installation categories; USD 35 regular, USD 50 late (January 18). Close to home and a good exhibition venue for a finished XR piece. FilmFreeway blocks automated checks, so re-read the dates there. Checked on FilmFreeway 2026-12-21: the regular deadline passed; the late deadline of January 18, 2027 (USD 50) is now the open tier."
   },
   {
    "slug": "thessaloniki-documentary-festival-2027-immersive",
@@ -840,8 +840,8 @@
   {
    "slug": "immersive-impact-review-issue-3-a-great-story-call-for-submi",
    "deadline": "December 20, 2026",
-   "status": "reminded",
-   "reason": "Free, low effort, small honorarium: a written piece on Tanit XR's story for an XR and social impact publication."
+   "status": "skipped",
+   "reason": "Free, low effort, small honorarium: a written piece on Tanit XR's story for an XR and social impact publication. (deadline passed, not applied, per the deadline alarm on 2026-12-21)"
   },
   {
    "slug": "little-big-fellowship-2027",
@@ -934,6 +934,46 @@
    "deadline": "January 24, 2027, Anywhere on Earth (iLEAD stream, extended from January 12)",
    "status": "new",
    "reason": "Practitioner iLEAD stream of iLRN 2027: a 2-5 page extended abstract, free to submit, presented online June 11-13 or in person in Daegu, Korea, June 26-29, 2027, while Ines is in Korea. A Practitioner Paper on Tanit XR's scanning workshops and volunteer learning community fits 'immersive learning in authentic settings'. Ines said on December 15, 2026 that she is applying; no draft until she asks. Added late: it had been on the board since September 21 but dropped off when the Academic Stream closed October 4."
+  },
+  {
+   "slug": "marco-castro-cosio-media-art-technology-fellowship-2027",
+   "title": "Marco Castro Cosio Media Art and Technology Fellowship 2027 (Brown Institute, Columbia)",
+   "deadline": "January 8, 2027 (Submittable closes January 9, 3:00 am ET)",
+   "status": "new",
+   "url": "https://brown.submittable.com/submit",
+   "reason": "USD 10,000 and a remote residency for one media art and technology project; no citizenship rule (must be able to receive US funds). Asks for a one-page CV, one-page proposal, two reference names, up to three work samples. Best fit for the VR story of a Sejnane potter. One fellow only. Found in the Dec 20 search for calls like ren AiR; no draft until she asks."
+  },
+  {
+   "slug": "k-hanji-village-residency-jeonju-2027",
+   "title": "K-Hanji Village Creative Activities residency, Jeonju (2027 call not posted yet)",
+   "deadline": "",
+   "status": "watch",
+   "url": "https://jjcf.or.kr/main/inner.php?sMenu=F1100",
+   "reason": "Jeonju Cultural Foundation hanji residency for international artists: studio, room, free handmade hanji, workshop and exhibition. The 2026 call was open only January 28 to 30, 2026, and session 1 ran February 24 to May 16. Watch daily from mid January. Direct fit for the hanji and Nabeul vessels."
+  },
+  {
+   "slug": "cheongju-international-craft-competition-2027",
+   "title": "Cheongju International Craft Competition 2027",
+   "deadline": "May 5, 2027",
+   "status": "new",
+   "url": "https://www.ccbcompetition.com/sub.php?code=3",
+   "reason": "Free, any nationality, any craft; online entry March 26 to May 5, 2027 while she is in Korea; grand prize KRW 60 million. Needs a finished work and a portfolio of 10 craft works, which she does not have yet: a stretch."
+  },
+  {
+   "slug": "korea-hanji-competition-wonju-2027",
+   "title": "Korea Hanji Competition, Wonju (27th edition, 2027 dates not posted)",
+   "deadline": "",
+   "status": "watch",
+   "url": "https://wonjuhanji.co.kr/board/board.php?b_id=hanji_contest",
+   "reason": "Open to anyone, KRW 50,000 per work; in 2026 works were received April 10 to 12. A first lit hanji vessel made in class could enter the contemporary category."
+  },
+  {
+   "slug": "spector-craft-prize-emerging-artists-2026-27",
+   "title": "Spector Craft Prize for Emerging Artists 2026-27",
+   "deadline": "February 15, 2027",
+   "status": "new",
+   "url": "https://spectorcraftprize.org/emerging-artists-prize",
+   "reason": "USD 10,000 to five US-based craft artists (paper arts and textiles count), free, non-citizens fine with a W-9. Weak today: it asks for a full-time professional craft practice and mastery of technique."
   }
  ]
 }
