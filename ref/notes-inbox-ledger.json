@@ -2384,6 +2384,37 @@
    "source": "screenshot",
    "status": "published: board + draft; shortlist",
    "url": "https://www.ren.global/air"
+  },
+  {
+   "key": "learn ar with specs round 3",
+   "raw": "learn-specs.devpost.com (round 3, Dec 22 to Jan 25)",
+   "date": "2026-12-22",
+   "source": "research",
+   "status": "updated: board + draft (new round of an accepted item)"
+  },
+  {
+   "key": "galway film fleadh 2027 xr",
+   "date": "2026-12-22",
+   "source": "research",
+   "status": "raised: suggestion pending"
+  },
+  {
+   "key": "festival ecra 2027 installations interactive arts",
+   "date": "2026-12-22",
+   "source": "research",
+   "status": "raised: suggestion pending"
+  },
+  {
+   "key": "media art grants 2027 haus fur medienkunst oldenburg",
+   "date": "2026-12-22",
+   "source": "research",
+   "status": "raised: suggestion pending"
+  },
+  {
+   "key": "banyan propulsion prize 2027",
+   "date": "2026-12-22",
+   "source": "research",
+   "status": "raised: suggestion pending"
   }
  ],
  "slack_last_ts": "1796912697.353849",

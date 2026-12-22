@@ -867,11 +867,11 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 
 ### 👓 Learn AR with SPECS, Devpost Hackathon with Snap
 
-📅 Deadline: December 7, 2026, 5:00 pm ET (new round, opened November 10)
+📅 Deadline: January 25, 2027, 5:00 pm ET (round 3, opened December 22)
 
 📍 Online
 
-👥 Open worldwide (US-sanctioned countries excluded), adults, teams and organisations; free
+👥 Open worldwide (US-sanctioned countries, Brazil and Quebec excluded), adults, teams and organisations; free
 
 ✏️ Design a new AR Lens for SPECS glasses and let a coding agent build it in Lens Studio; no glasses needed. Submit a public repo, a short description and a YouTube demo under 3 minutes. Prizes USD 1,250, 750 and 500.
 
