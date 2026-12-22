@@ -1748,3 +1748,19 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 ✏️ A five-day XR and AI hackathon at MIT.
 
 👉 https://www.realityhackatmit.com/faqs
+
+### 🎨 ren AiR 2027, a digital residency
+
+<!-- 2026-12-22 sweep: closes before edition 23 has a send date; drop this block at assembly if the send is after December 31. -->
+
+📅 Deadline: December 31, 2026 (no hour given); winners announced January 25, 2027
+
+📍 Online, from wherever you are
+
+👥 Artists working in sculpture, design and craft; painting and illustration; movement and performance; photography and film. No fee and no country limit shown on the page
+
+✏️ Four artists get $5,000 each to make new work and share the process on the ren app; eight more get $2,000 community prizes. You apply through the app and a short form.
+
+👉 https://www.ren.global/air
+
+| ren | no LinkedIn page found |

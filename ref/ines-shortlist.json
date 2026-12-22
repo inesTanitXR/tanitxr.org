@@ -806,8 +806,8 @@
    "title": "The League of Stars, Iceland 2027 (sky-gazing residency, paid retreat)",
    "url": "https://www.theleagueofstars.com/iceland",
    "deadline": "December 21, 2026",
-   "status": "reminded",
-   "reason": "You chose 'Just for me' on the hold page (Nov 13). One-week sky-gazing residency and retreat, April 2 to 8, 2027, about two hours from Keflavik. You pay EUR 1,790 shared room or EUR 2,290 single, flights not included; early bird 10% off until November 23, 2026. Apply with a 300-word bio, a 300-word motivation letter and a link to your work. No hour given; assume 11:59 pm Iceland time (6:59 pm ET)."
+   "status": "skipped",
+   "reason": "You chose 'Just for me' on the hold page (Nov 13). One-week sky-gazing residency and retreat, April 2 to 8, 2027, about two hours from Keflavik. You pay EUR 1,790 shared room or EUR 2,290 single, flights not included; early bird 10% off until November 23, 2026. Apply with a 300-word bio, a 300-word motivation letter and a link to your work. No hour given; assume 11:59 pm Iceland time (6:59 pm ET). (deadline passed, not applied, per the deadline alarm on December 22, 2026)"
   },
   {
    "slug": "east-atelier-seoul-residency-feb-2027",
@@ -1006,6 +1006,16 @@
    "status": "new",
    "url": "https://echoinggreen.org/fellowship/talent-platform/",
    "reason": "Free request to join; only platform members get invited to apply for the Fellowship (USD 100,000 stipend over 18 months). One founder per organisation, about 10 to 20 percent admitted. Fellowship dates come in early 2027. Added by the Dec 21 board check."
+  },
+  {
+   "slug": "ren-air-digital-residency-2027",
+   "title": "ren AiR 2027, a digital residency (online)",
+   "deadline": "December 31, 2026",
+   "status": "reminded",
+   "url": "https://www.ren.global/air",
+   "reason": "From your screenshot, Dec 20. USD 5,000 to make a piece, fully remote; the sculpture, design and craft category suits the hanji and Nabeul series. No fee shown. You need the ren app (code RENAIR), a public post about an artist who shaped your practice, then a short form. No closing hour given. Doubt: there is no XR category, and the process has to be shared on their app.",
+   "added": "2026-12-22",
+   "source": "screenshot"
   }
  ]
 }
