@@ -1764,3 +1764,17 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 👉 https://www.ren.global/air
 
 | ren | no LinkedIn page found |
+
+### 🌍 Afrika Film Festival Köln 2027, Virtual Reality category
+
+📅 Deadline: May 1, 2027 (FilmFreeway regular deadline)
+
+📍 Enter online; festival in Cologne, Germany, September 16 to 26, 2027
+
+👥 Films from Africa or the African diaspora only, by African directors or directors with African roots. Fee: EUR 1.50 (students EUR 1.10)
+
+✏️ The 24th edition takes entries in four categories, one of them Virtual Reality. About 90 works are selected, with audience, diversity and jury prizes.
+
+👉 https://filmfreeway.com/AfricanFilmFestivalCologne
+
+| Afrika Film Festival Köln (FilmInitiativ Köln) | no LinkedIn page found |
