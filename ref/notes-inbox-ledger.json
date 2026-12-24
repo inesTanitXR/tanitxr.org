@@ -2463,6 +2463,24 @@
    "date": "2026-12-24",
    "source": "auto",
    "status": "published: board + draft (auto rule, from the review pile)"
+  },
+  {
+   "key": "architecture film festival rotterdam affr 2027 immersive media",
+   "date": "2026-12-24",
+   "source": "research",
+   "status": "raised: suggestion pending"
+  },
+  {
+   "key": "bitsummit 2027 official indie selection kyoto",
+   "date": "2026-12-24",
+   "source": "research",
+   "status": "raised: suggestion pending"
+  },
+  {
+   "key": "international ceramics competition mino japan 14th",
+   "date": "2026-12-24",
+   "source": "research",
+   "status": "raised: suggestion pending"
   }
  ],
  "slack_last_ts": "1796912697.353849",
