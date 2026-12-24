@@ -7,7 +7,7 @@
 > Innovation, a US 501(c)(3). Founded and led by Ines Said.
 
 Everything on this site is free to read, quote and link. Please credit Tanit XR and link back
-to https://tanitxr.org/. Last updated 2026-12-23.
+to https://tanitxr.org/. Last updated 2026-12-24.
 
 ## What people usually want
 
@@ -26,7 +26,7 @@ How to cite an object: Tanit XR volunteers, "<title>", 3D scan, <site>, <year>, 
 
 ## Open calls and opportunities, curated by Tanit XR
 
-Updated 2026-12-23. Full board with filters: https://tanitxr.org/opportunities/
+Updated 2026-12-24. Full board with filters: https://tanitxr.org/opportunities/
 
 - The Kyoto Retreat 2026 (Residency, In-person, , deadline July 15, 2026): The Kyoto Retreat is a four-week international artist retreat in Kyoto, Japan, open to artists, curators, and writers at all career stages. Selected participants receive a roundtrip flight, private accommodation, and $800 USD for meals and local transport. https://www.kyotoretreat.com
 - HTW Berlin – IUNO AI + XR Artistic Fellowship 2026 (Fellowship, In-person, , deadline March 31, 2026): HTW Berlin’s IUNO project is an EU-funded research initiative supporting artists at the intersection of AI and XR. The selected artist or team will co-develop a project at HTW Berlin from May 2026 to January 2027, with access to equipment, mentorship, a scientific paper publication, and public networking events. https://www.berlinartlink.com/2026/02/17/open-call-htw-berlin-artistic-fellowship-ai-xr/
@@ -247,6 +247,7 @@ Updated 2026-12-23. Full board with filters: https://tanitxr.org/opportunities/
 - Reality Hack at MIT 2027 (Challenge, In-person, North America, deadline December 24, 2026): An in-person XR and AI hackathon at MIT in Cambridge, Massachusetts, January 28 to February 1, 2027. Individuals from anywhere and any background apply on their own (no team applications); it is free to apply and take part, and travel and lodging are at your own cost. Applications close December 24, 2026, with decisions by December 31. https://www.realityhackatmit.com/faqs
 - ren AiR 2027, a digital residency (online) (Residency, Remote, Global, deadline December 31, 2026): Four artists get $5,000 each to make new work from wherever they are and share the process on the ren app, one in each category: sculpture, design and craft; painting and illustration; movement and performance; photography and film. Eight more artists chosen by the community get $2,000 each. To apply, you download the app, post an answer to a prompt and fill in a short form; winners are announced January 25, 2027. https://www.ren.global/air
 - Afrika Film Festival Köln 2027, Virtual Reality category (Open Call, Remote, Africa, deadline May 1, 2027): The 24th Afrika Film Festival Köln (Cologne, September 16 to 26, 2027) takes entries on FilmFreeway in four categories, one of them Virtual Reality. Only films from Africa or the African diaspora, by African directors or directors with African roots. Entry fee EUR 1.50; deadline May 1, 2027. https://filmfreeway.com/AfricanFilmFestivalCologne
+- SIGGRAPH 2027 Immersive Pavilion and Spatial Storytelling (Open Call, In-person, North America, deadline February 23, 2027): Juried call for VR, AR, MR and multi-person immersive installations shown at SIGGRAPH 2027 in Anaheim, California, August 8 to 12, 2027; Spatial Storytelling takes live XR demos and performances. Open to anyone from any country, and accepted contributors do not pay for their space; one contributor per accepted piece gets a free Full Conference registration. Travel is at your own cost. Deadline February 23, 2027, 22:00 UTC. https://s2027.siggraph.org/program/immersive-pavilion/
 
 ## The 3D collection
 

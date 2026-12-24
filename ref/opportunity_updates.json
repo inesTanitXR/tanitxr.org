@@ -3111,6 +3111,23 @@
    "url": "https://filmfreeway.com/AfricanFilmFestivalCologne",
    "published": "2026-12-23",
    "desc": "The 24th Afrika Film Festival Köln (Cologne, September 16 to 26, 2027) takes entries on FilmFreeway in four categories, one of them Virtual Reality. Only films from Africa or the African diaspora, by African directors or directors with African roots. Entry fee EUR 1.50; deadline May 1, 2027."
+  },
+  {
+   "title": "SIGGRAPH 2027 Immersive Pavilion and Spatial Storytelling",
+   "type": "Open Call",
+   "mode": "In-person",
+   "region": "North America",
+   "eligibility": [
+    "XR Creators",
+    "Artists",
+    "Researchers",
+    "Open to all"
+   ],
+   "deadline_date": "2027-02-23",
+   "deadline_type": null,
+   "url": "https://s2027.siggraph.org/program/immersive-pavilion/",
+   "published": "2026-12-24",
+   "desc": "Juried call for VR, AR, MR and multi-person immersive installations shown at SIGGRAPH 2027 in Anaheim, California, August 8 to 12, 2027; Spatial Storytelling takes live XR demos and performances. Open to anyone from any country, and accepted contributors do not pay for their space; one contributor per accepted piece gets a free Full Conference registration. Travel is at your own cost. Deadline February 23, 2027, 22:00 UTC."
   }
  ],
  "featured": {

@@ -1778,3 +1778,17 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 👉 https://filmfreeway.com/AfricanFilmFestivalCologne
 
 | Afrika Film Festival Köln (FilmInitiativ Köln) | no LinkedIn page found |
+
+### 🥽 SIGGRAPH 2027 Immersive Pavilion and Spatial Storytelling
+
+📅 Deadline: February 23, 2027, 22:00 UTC
+
+📍 Anaheim, California, August 8 to 12, 2027, in person
+
+👥 XR developers, artists and researchers from any country. Free to submit; travel at your own cost
+
+✏️ Juried call for VR, AR, MR and multi-person immersive installations. Spatial Storytelling takes live XR demos and performances. One free Full Conference registration per accepted piece.
+
+👉 https://s2027.siggraph.org/program/immersive-pavilion/
+
+| ACM SIGGRAPH | linkedin.com/company/acm-siggraph |

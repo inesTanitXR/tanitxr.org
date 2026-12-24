@@ -2457,6 +2457,12 @@
    "date": "2026-12-23",
    "source": "research",
    "status": "raised: suggestion pending"
+  },
+  {
+   "key": "siggraph 2027 immersive pavilion and spatial storytelling",
+   "date": "2026-12-24",
+   "source": "auto",
+   "status": "published: board + draft (auto rule, from the review pile)"
   }
  ],
  "slack_last_ts": "1796912697.353849",
