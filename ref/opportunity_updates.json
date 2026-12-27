@@ -3077,11 +3077,11 @@
     "Students",
     "Open to all"
    ],
-   "deadline_date": "2026-12-24",
+   "deadline_date": "2026-12-30",
    "deadline_type": null,
    "url": "https://www.realityhackatmit.com/faqs",
    "published": "2026-12-21",
-   "desc": "An in-person XR and AI hackathon at MIT in Cambridge, Massachusetts, January 28 to February 1, 2027. Individuals from anywhere and any background apply on their own (no team applications); it is free to apply and take part, and travel and lodging are at your own cost. Applications close December 24, 2026, with decisions by December 31."
+   "desc": "An in-person XR and AI hackathon at MIT in Cambridge, Massachusetts, January 28 to February 1, 2027. Individuals from anywhere and any background apply on their own (no team applications); it is free to apply and take part, and travel and lodging are at your own cost. Applications close December 30, 2026 at 11:59 pm Eastern (extended from December 24), with decisions by January 2, 2027."
   },
   {
    "title": "ren AiR 2027, a digital residency (online)",
@@ -3128,6 +3128,51 @@
    "url": "https://s2027.siggraph.org/program/immersive-pavilion/",
    "published": "2026-12-24",
    "desc": "Juried call for VR, AR, MR and multi-person immersive installations shown at SIGGRAPH 2027 in Anaheim, California, August 8 to 12, 2027; Spatial Storytelling takes live XR demos and performances. Open to anyone from any country, and accepted contributors do not pay for their space; one contributor per accepted piece gets a free Full Conference registration. Travel is at your own cost. Deadline February 23, 2027, 22:00 UTC."
+  },
+  {
+   "title": "Binário Open Call 2027-2028, Art and Technology Commission (gnration and Teatro das Figuras)",
+   "type": "Grant",
+   "mode": "In-person",
+   "region": "Europe",
+   "eligibility": [
+    "Artists",
+    "XR Creators"
+   ],
+   "deadline_date": "2026-12-29",
+   "deadline_type": null,
+   "url": "https://teatrodasfiguras.pt/teatro/iniciativas-e-projetos/binario",
+   "published": "2026-12-25",
+   "desc": "One project receives EUR 10,000 to create a new performative or hybrid art and technology work, AR and XR included, with a residency in Braga (May 31 to June 8, 2027), a premiere there on October 9, 2027 and a show in Faro in January 2028. Open to emerging professional artists or collectives who have publicly shown one to four works; no nationality limit is written, and proposals are in Portuguese or English. The EUR 10,000 also covers travel, lodging and production. Applications close December 29, 2026."
+  },
+  {
+   "title": "421 Artist Residency Program 2027 (421 Arts Campus, Abu Dhabi)",
+   "type": "Residency",
+   "mode": "In-person",
+   "region": "MENA",
+   "eligibility": [
+    "Artists"
+   ],
+   "deadline_date": "2027-01-03",
+   "deadline_type": null,
+   "url": "https://www.421.online/en/opportunities/residency-program-2026/",
+   "published": "2026-12-26",
+   "desc": "Five-month studio residency at 421 Arts Campus in Abu Dhabi, in two cohorts: January 25 to June 27, 2027 and July 5 to December 5, 2027, three artists each. Open to creative practitioners over 21 who are from, based in, or working on projects relevant to West Asia, North Africa and South Asia, and not enrolled in a degree; 421 arranges travel and housing for artists based outside the UAE and gives a stipend and production budget (amounts not stated). No fee is mentioned. Applications close January 3, 2027 at 11:59 pm UAE time."
+  },
+  {
+   "title": "KO:SH Film Fest 2027, Immersive Competition for VR films (Korça, Albania)",
+   "type": "Open Call",
+   "mode": "Remote",
+   "region": "Global",
+   "eligibility": [
+    "XR Creators",
+    "Artists",
+    "Open to all"
+   ],
+   "deadline_date": "2027-06-20",
+   "deadline_type": null,
+   "url": "https://filmfreeway.com/korcashortfest",
+   "published": "2026-12-26",
+   "desc": "An international short film festival in Korça, Albania, October 4 to 9, 2027, with an Immersive Competition for virtual reality films of up to 20 minutes made after January 1, 2026 and a Best VR Film award. Filmmakers from any country enter online through FilmFreeway; an Albanian premiere and English subtitles are required. Entry is USD 13 at each monthly deadline through May 30, 2027 and USD 20 at the final deadline, June 20, 2027."
   }
  ],
  "featured": {

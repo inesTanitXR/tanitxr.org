@@ -1739,7 +1739,7 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 
 <!-- 2026-12-21 board check: board only, it closes before any edition can go out; drop this block at assembly. -->
 
-📅 Deadline: December 24, 2026 (decisions by December 31)
+📅 Deadline: December 30, 2026, 11:59 pm Eastern (extended from December 24; decisions by January 2, 2027)
 
 📍 MIT, Cambridge, Massachusetts, January 28 to February 1, 2027, in person
 
@@ -1792,3 +1792,51 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 👉 https://s2027.siggraph.org/program/immersive-pavilion/
 
 | ACM SIGGRAPH | linkedin.com/company/acm-siggraph |
+
+### 🎛️ Binário Open Call 2027-2028 (gnration and Teatro das Figuras)
+
+<!-- 2026-12-25: Ines's Accept of Nov 29, read today on the co-organiser's page; closes Dec 29, so board only unless an edition goes out before then. -->
+
+📅 Deadline: December 29, 2026 (no hour given)
+
+📍 Braga and Faro, Portugal, in person: residency May 31 to June 8, 2027, premiere October 9, 2027, Faro show January 2028
+
+👥 Emerging professional artists or collectives with one to four public works; no nationality limit written. Proposals in Portuguese or English. No fee stated
+
+✏️ One project gets EUR 10,000 to create a new performative or hybrid art and technology work, AR and XR included. The money also covers travel, lodging and production.
+
+👉 https://teatrodasfiguras.pt/teatro/iniciativas-e-projetos/binario
+
+| gnration (Braga) | no LinkedIn page found |
+
+### 🏠 421 Artist Residency Program 2027 (421 Arts Campus, Abu Dhabi)
+
+<!-- 2026-12-26: from Ines's Instagram save (421.online, Dec 1), read on the official page today. Tunisia block candidate; closes Jan 3, so board only unless an edition goes out before then. -->
+
+📅 Deadline: January 3, 2027, 11:59 pm UAE time
+
+📍 421 Arts Campus, Abu Dhabi, in person: January 25 to June 27, 2027 or July 5 to December 5, 2027
+
+👥 Creative practitioners over 21 from, based in, or working on projects relevant to West Asia, North Africa and South Asia; not enrolled in a degree. No fee mentioned
+
+✏️ Five months in a private studio, three artists per cohort. 421 arranges travel and housing for artists based outside the UAE and gives a stipend and production budget; no amounts are stated.
+
+👉 https://www.421.online/en/opportunities/residency-program-2026/
+
+| 421 Arts Campus | linkedin.com/company/421online |
+
+### 🎬 KO:SH Film Fest 2027, Immersive Competition for VR films (Korça, Albania)
+
+<!-- 2026-12-26: added without Ines under the auto-publish rule; read on its FilmFreeway page today. Edition 23 or 24 candidate. -->
+
+📅 Deadline: June 20, 2027 final (monthly deadlines before that)
+
+📍 Entered online; festival in Korça, Albania, October 4 to 9, 2027
+
+👥 Filmmakers from any country. Fee: USD 13 through May 30, USD 20 at the final deadline
+
+✏️ A competition for VR films of up to 20 minutes made after January 1, 2026, with a Best VR Film award. An Albanian premiere and English subtitles are required.
+
+👉 https://filmfreeway.com/korcashortfest
+
+| KO:SH Film Fest | no LinkedIn page found |
