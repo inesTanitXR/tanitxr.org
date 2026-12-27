@@ -2667,6 +2667,18 @@
    "date": "2026-12-26",
    "source": "research",
    "status": "raised: suggestion pending"
+  },
+  {
+   "key": "siggraph 2027 panels (anaheim)",
+   "date": "2026-12-27",
+   "source": "research",
+   "status": "raised: suggestion pending"
+  },
+  {
+   "key": "siggraph 2027 courses (anaheim)",
+   "date": "2026-12-27",
+   "source": "research",
+   "status": "raised: suggestion pending"
   }
  ],
  "slack_last_ts": "1796912697.353849",
