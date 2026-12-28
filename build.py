@@ -5307,6 +5307,22 @@ v.addEventListener('touchstart',function(){{hold=true}},{{passive:true}});v.addE
 }})}})();</script>"""
 
 
+def scan_day_block():
+    """Melek's film of a day at Kerkouane, for the pages that ask people to join: this is what they join."""
+    return f"""<section class="pad sd-sec" style="background:var(--cloud)"><div class="wrap sd-grid">
+<video src="{vid("tunisia-kerkouane.mp4")}" poster="{img("tunisia-kerkouane-group.jpg", 1400)}" autoplay muted loop playsinline preload="metadata" aria-label="Our volunteers at the Punic city of Kerkouane"></video>
+<div><div class="eyebrow">A day with us</div>
+<h2 class="sec-title">This is what a field trip looks like</h2>
+<p>Sun, hats, old stones and friends. Our volunteers at Kerkouane, the Punic town on Cape Bon, in the summer of 2026.</p>
+<p class="sd-credit">Filmed and edited by Melek Said</p></div>
+</div></section>
+<style>.sd-grid{{display:grid;grid-template-columns:1.5fr 1fr;gap:34px;align-items:center}}
+.sd-grid video{{width:100%;display:block;border-radius:14px;aspect-ratio:16/9;object-fit:cover;box-shadow:0 14px 34px rgba(0,0,0,.18);background:#161b20}}
+.sd-credit{{font-size:13.5px;opacity:.7;margin:0}}
+@media(max-width:900px){{.sd-grid{{grid-template-columns:1fr;gap:18px}}}}
+</style>"""
+
+
 REELS = [
     ("DQzoh8kjMxS", "reel-DQzoh8kjMxS.jpg", "A day out scanning"),
     ("DRQHsRRjKcT", "reel-DRQHsRRjKcT.jpg", "Inside the amphitheatre of El Jem"),
@@ -7668,6 +7684,7 @@ def build_volunteer():
         f"<details><summary>{q}</summary><div class='a'>{a}</div></details>" for q, a in faqs)
     body = f"""
 {page_hero("Volunteer", "Volunteer", bg="sv-IMG_8547.jpg", pos="center 22%")}
+{scan_day_block()}
 {reels_block()}
 <section class="pad"><div class="wrap" style="max-width:880px">
 <div class="center">
@@ -8805,7 +8822,7 @@ worldwide in 3D photogrammetry to scan heritage sites on the ground. Students an
 and research the models, and they are shown in an interactive online virtual museum alongside other media. Our work in
 Tunisia and beyond is a model for democratizing, protecting and sharing cultural heritage, committed to ethical
 technology use and community engagement.</p>
-</div></section>
+</div>{people_strip()}</section>
 <section class="pad" style="background:var(--cloud)"><div class="wrap">
 <div class="center" style="max-width:820px;margin:0 auto 34px">
 <div class="eyebrow">Impact</div>
@@ -8845,6 +8862,7 @@ style="color:var(--gold-text)">Ines Said</a>, Founder</b></p>
 </div>
 </div></section>
 <section class="pad" style="background:var(--cloud)"><div class="wrap"><div class="prose">
+<img src="{img('oxford-exchange-leadership.jpg', 1400)}" alt="The leadership team together in Tampa" style="border-radius:14px;width:100%;margin-bottom:26px" loading="lazy">
 <h2 style="margin-top:0">A nonprofit, by volunteers</h2>
 <p>Tanit XR operates under fiscal sponsorship with Florida Community Innovation, a U.S. 501(c)(3) nonprofit, which
 lets us accept tax-deductible donations while we grow toward a fully independent organization. Nobody is paid.
@@ -8986,6 +9004,7 @@ def build_support():
     tier_html = "".join(f'<div class="tier"><b class="amt">{a}</b><p>{d}</p></div>' for a, d in tiers)
     body = f"""
 {page_hero("Support", "Support", bg="img_7396-copy.jpg")}
+<section class="pad-sm" style="padding-bottom:0">{people_strip()}</section>
 <section class="pad"><div class="wrap"><div class="prose">
 <p>Tanit XR is run entirely by volunteers. Nobody is paid, and most of what you see here, the scanning
 trips, the tools, the hosting, the hackathon prizes, has so far been paid out of our founders' own pockets.
@@ -9198,7 +9217,9 @@ header.site{display:none}
 .y26s-ctl{display:flex;align-items:center;justify-content:space-between;margin-top:10px}
 .y26s-ctl a.y26s-logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:700}
 .y26s-ctl a.y26s-logo img{height:58px;width:auto}
-.y26s-slide[data-key=doors] .y26s-trio b{font-size:clamp(38px,5.6vw,80px)}
+.y26s-slide[data-key=doors] .y26s-trio b{font-size:clamp(34px,min(5.6vw,9vh),80px)}
+@media(min-width:821px){.y26s-slide[data-key=doors] .y26s-trio{flex-wrap:nowrap;margin-top:12px}.y26s-slide[data-key=doors] .y26s-fp{margin-bottom:12px}.y26s-slide[data-key=doors] .y26s-fp img{height:clamp(80px,15vh,150px)}}
+@media(min-width:821px) and (max-height:700px){.y26s-slide[data-key=doors] .y26s-h{font-size:clamp(26px,6vh,44px)}.y26s-slide[data-key=doors] .y26s-p{font-size:15px;line-height:1.5;margin-top:10px!important}.y26s-slide[data-key=doors] .y26s-trio div span{margin-top:4px;font-size:13px}}
 .y26s-pills{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
 .y26s-pills span{border:1px solid var(--gold);color:var(--gold);border-radius:99px;padding:6px 14px;font-size:14px;font-weight:600}
 .y26s-btns{display:flex;gap:6px;align-items:center}
@@ -9283,6 +9304,7 @@ header.site{display:none}
 .y26s-slide[data-key=partners] .y26s-badges span{font-size:0;padding:7px 11px}.y26s-slide[data-key=partners] .y26s-badges b{font-size:14px}
 .y26s-slide[data-key=partners] .y26s-go .btn-line-light,.y26s-slide[data-key=thursdays] .y26s-go{display:none}.y26s-slide[data-key=made] .y26s-chips{gap:6px;margin-top:12px}.y26s-slide[data-key=made] .y26s-chips button{padding:6px 11px;font-size:12.5px}.y26s-slide[data-key=made] .y26s-credit{margin-top:8px}.y26s-slide[data-key=partners] .y26s-badges{margin-top:14px;gap:7px}.y26s-slide[data-key=models] .y26s-fp img{height:46px}.y26s-slide[data-key=models] .y26s-fp figcaption,.y26s-slide[data-key=models] .y26s-credit,.y26s-slide[data-key=courses] .y26s-use{display:none}.y26s-slide[data-key=models] .y26s-fp{margin-bottom:6px}.y26s-use{font-size:13.5px;margin-top:6px}.y26s-q2{font-size:14px;margin-top:16px}}
 .y26s-film{width:100%;max-height:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.55);background:#161b20}
+.y26s-aug{display:flex;flex-direction:column;align-items:center;gap:6px;margin:14px 0 18px}.y26s-aug span{font-size:clamp(15px,2vw,22px);letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.85)}.y26s-aug b{font-family:var(--serif);font-weight:400;font-size:clamp(60px,min(15vw,18vh),200px);line-height:.95;color:var(--gold)}.y26s-aug i{font-family:var(--serif);font-size:clamp(22px,3.4vw,46px);color:#fff;border-top:1px solid rgba(255,206,0,.5);border-bottom:1px solid rgba(255,206,0,.5);padding:8px 26px;margin-top:8px}
 .y26s-fp{display:flex;justify-content:center;align-items:flex-start;gap:18px;margin:0 0 22px}
 .y26s-fp figure{margin:0;background:#fff;padding:6px 6px 4px;border-radius:3px;box-shadow:0 14px 26px rgba(0,0,0,.5);transform:rotate(-2.5deg)}
 .y26s-fp figure:nth-child(2){transform:rotate(2deg) translateY(8px)}.y26s-fp figure:nth-child(3){transform:rotate(-1deg)}
@@ -9799,6 +9821,8 @@ def build_year_2026():
         return f'<div class="y26s-nura"><img src="{nura_png}" alt="Nura"><span>{line}</span></div>'
 
     def card(key, text, media="", model="", cam="", wide=False, bg=""):
+        # every link on a card opens in a new tab, so the recap stays open behind it
+        text = re.sub(r'<a (?![^>]*(?:target=|href="mailto:))([^>]*)>', r'<a \1 target="_blank" rel="noopener">', text)
         attrs = (f' data-model="{M}{model}"' if model else "") + (f' data-cam="{cam}"' if cam else "")
         if wide:
             return f'<div class="y26s-slide y26s-wide" data-key="{key}"{attrs}>{bg}<div class="y26s-text">{text}</div></div>'
@@ -9869,7 +9893,7 @@ def build_year_2026():
              f'<img class="y26s-cut y26s-cut3" src="{img("y26-sticker-scan-torso.png", 900)}" alt="A volunteer crouching to scan a marble torso with his phone">'
              '</div>'),
         card("storm",
-             fp(("youssef-lakdhar.jpg", "Youssef Lakdhar, who scanned it")) +
+             fp(("oudhna-dsi-team.jpg", "Youssef Lakdhar and Melek Said, who scanned it")) +
              '<div class="y26s-kick">January</div><h2 class="y26s-h">It started with a <em>storm</em></h2>'
              '<p class="y26s-p">Storm Harry stripped the sand off the coast at Nabeul and uncovered parts of ancient '
              "Neapolis. <b>Youssef Lakdhar</b> and <b>Melek Said</b> walked out with their phones and scanned them within days.</p>"
@@ -9949,6 +9973,14 @@ def build_year_2026():
              '<div class="y26s-kick">The world noticed</div><h2 class="y26s-h">A year of <em>firsts</em></h2>'
              '<p class="y26s-p">Every one of these was earned by volunteers.</p>'
              f'<div class="y26s-badges">{badges}</div>', wide=True),
+        card("auggie",
+             '<div class="y26s-kick">June, Long Beach</div>'
+             '<div class="y26s-aug"><span>Auggie Awards 2026</span><b>Finalist</b><i>Best Societal Impact</i></div>'
+             '<p class="y26s-p">The Auggies are the XR industry\'s main awards. This year a community of volunteers '
+             "with phones was on the list.</p>"
+             '<p class="y26s-p y26s-use">The same week at AWE USA, <b>Ines Said</b> and <b>Margarita Johnson</b> gave the talk '
+             "<i>From Scans to XR</i>, and Kent Bye recorded <b>Voices of VR #1728</b> with Ines.</p>"
+             f'<div class="y26s-go"><a class="btn btn-line-light" href="{PRESS[0]["u"]}">See the finalists</a></div>', wide=True),
         card("october",
              '<div class="y26s-kick">October</div><h2 class="y26s-h">An <em>embassy</em> and a classroom</h2>'
              '<p class="y26s-p">At the Embassy of Tunisia in Washington, guests put on headsets and stood inside the '
@@ -9967,11 +9999,11 @@ def build_year_2026():
              "Nabeul and scanned it in Florida.</p>",
              trio(("oudhna-dsi-amphitheatre.jpg", "Oudhna, November", "Technology leaders learn to scan Roman stone"),
                   ("aug-PXL_0814_112926.jpg", "Summer", "Caroline, Ines and Laura in Tunisia"),
-                  ("tunisia-kerkouane-group.jpg", "Kerkouane", "A scanning day on Cape Bon"))),
+                  ("tunisia-kerkouane-group.jpg", "Kerkouane", "A field trip to Cape Bon"))),
         card("film",
              '<div class="y26s-kick">Summer, on film</div><h2 class="y26s-h">A day at <em>Kerkouane</em></h2>'
              '<p class="y26s-p">Melek filmed our trips this summer: Kerkouane, Carthage and the bay. This is what a '
-             "scanning day looks like: sun, hats, old stones and friends.</p>"
+             "field trip looks like: sun, hats, old stones and friends.</p>"
              '<span class="y26s-credit">Filmed and edited by Melek Said</span>',
              f'<video class="y26s-film" src="{vid("tunisia-kerkouane.mp4")}" poster="{img("tunisia-kerkouane-group.jpg", 1400)}" '
              'autoplay muted loop playsinline preload="metadata" aria-label="Our volunteers at the Punic city of Kerkouane"></video>'),
@@ -10002,7 +10034,7 @@ def build_year_2026():
              # Opportunities: 461 "Deadline:" lines across the 21 editions (263 in 2026, 198 in 2025), shown as 450+.
              # All time, as last read per edition on 2026-11-05: 13,186 article views and 74,774 impressions.
              fp(("wl-class-talk.jpg", "Ines, teaching"), ("dc-evening-ines-talk.jpg", "and sharing what she finds")) +
-             '<div class="y26s-kick">Opening doors for others</div><h2 class="y26s-h"><em>2,239</em> people get our newsletter</h2>'
+             '<div class="y26s-kick">Opening doors for others</div><h2 class="y26s-h"><em>2,239</em> people get our opportunities newsletter</h2>'
              '<p class="y26s-p"><i>Art, XR &amp; Impact Opportunities</i>, written by Ines on LinkedIn since September 2025. '
              "Every grant, residency and open call we find, checked at the source and given away.</p>"
              '<div class="y26s-trio">'
@@ -10011,7 +10043,7 @@ def build_year_2026():
              '<div><b data-n="75000" data-suf="+">75,000+</b><span>times it was seen</span></div></div>'
              '<p class="y26s-p" style="margin-top:22px">This year alone: <b>12 editions</b>, <b>10,886 reads</b>, three times '
              "as many as last year, and <b>1,037 new subscribers</b>. "
-             f'<a href="https://www.linkedin.com/newsletters/art-xr-impact-opportunities-7370189407523454976/" target="_blank" rel="noopener">Get the newsletter</a>.</p>', wide=True),
+             f'<a href="https://www.linkedin.com/newsletters/art-xr-impact-opportunities-7370189407523454976/" target="_blank" rel="noopener">Get the opportunities newsletter</a>.</p>', wide=True),
     ]
     if say:
         cards.append(card("words",
@@ -10095,7 +10127,7 @@ def build_year_2026():
         # our volunteers in Carthage, filmed by Melek
         bg=f'<video class="y26s-bgvid" src="{vid("tunisia-carthage-bay.mp4")}" poster="{img("tunisia-carthage-bay-poster.jpg", 1400)}" '
            'autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>'))
-    _order = ["cover", "storm", "people", "thursdays", "models", "made", "tunisia", "film", "october",
+    _order = ["cover", "storm", "people", "thursdays", "models", "made", "auggie", "tunisia", "film", "october",
               "courses", "road", "online", "beyond", "stage", "doors", "words", "party", "fci", "partners",
               "grant", "gift", "end"]
     cards = [c for c in cards if re.search(r'data-key="(\w+)"', c).group(1) not in ("museum",)]

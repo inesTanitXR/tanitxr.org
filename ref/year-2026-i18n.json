@@ -42,6 +42,10 @@
 "ar": "، و",
 "fr": ", et"
 },
+", and Kent Bye recorded": {
+"ar": "، وسجّل Kent Bye",
+"fr": ", et Kent Bye a enregistré"
+},
 ", and a full episode of": {
 "ar": "، وحلقة كاملة من",
 "fr": ", et un épisode entier de"
@@ -228,6 +232,10 @@
 "A day of scanning: transport, mobile data and storage": {
 "ar": "يوم من المسح: التنقل وبيانات الهاتف والتخزين",
 "fr": "Une journée de scan : transport, données mobiles et stockage"
+},
+"A field trip to Cape Bon": {
+"ar": "رحلة ميدانية إلى الوطن القبلي",
+"fr": "Une sortie de terrain au cap Bon"
 },
 "A free workshop or course session": {
 "ar": "ورشة أو حصة دراسية مجانية",
@@ -422,9 +430,17 @@
 "ar": "أوت",
 "fr": "août"
 },
+"Auggie Awards 2026": {
+"ar": "Auggie Awards 2026",
+"fr": "Auggie Awards 2026"
+},
 "Auggie Awards finalist": {
 "ar": "مرشح نهائي في Auggie Awards",
 "fr": "Finaliste des Auggie Awards"
+},
+"Best Societal Impact": {
+"ar": "أفضل أثر مجتمعي",
+"fr": "Meilleur impact sociétal"
 },
 "Beyond Tunisia": {
 "ar": "أبعد من تونس",
@@ -576,6 +592,10 @@
 "ar": "تصوير ومونتاج ملاك سعيد",
 "fr": "Filmé et monté par Melek Said"
 },
+"Finalist": {
+"ar": "في القائمة النهائية",
+"fr": "Finaliste"
+},
 "Finalist, Best Societal Impact": {
 "ar": "ضمن المرشحين النهائيين، أفضل أثر مجتمعي",
 "fr": "Finaliste, Meilleur impact sociétal"
@@ -606,6 +626,10 @@
 "Get the newsletter": {
 "ar": "اشترك في النشرة",
 "fr": "Recevoir la newsletter"
+},
+"Get the opportunities newsletter": {
+"ar": "اشترك في نشرة الفرص",
+"fr": "Recevoir la newsletter d'opportunités"
 },
 "Give now": {
 "ar": "تبرّع الآن",
@@ -711,6 +735,10 @@
 "ar": "جوان",
 "fr": "juin"
 },
+"June, Long Beach": {
+"ar": "يونيو، لونغ بيتش",
+"fr": "Juin, Long Beach"
+},
 "Kerkouane": {
 "ar": "كركوان",
 "fr": "Kerkouane"
@@ -769,6 +797,10 @@
 "Mar": {
 "ar": "مارس",
 "fr": "mars"
+},
+"Melek filmed our trips this summer: Kerkouane, Carthage and the bay. This is what a field trip looks like: sun, hats, old stones and friends.": {
+"ar": "رحلاتنا هذا الصيف بعدسة Melek: كركوان وقرطاج والخليج. هكذا تبدو رحلة ميدانية معنا: شمس وقبعات وحجارة قديمة وأصدقاء.",
+"fr": "Melek a filmé nos sorties cet été : Kerkouane, Carthage et la baie. Voilà à quoi ressemble une sortie de terrain : du soleil, des chapeaux, de vieilles pierres et des amis."
 },
 "Melek filmed our trips this summer: Kerkouane, Carthage and the bay. This is what a scanning day looks like: sun, hats, old stones and friends.": {
 "ar": "رحلاتنا هذا الصيف بعدسة ملاك: كركوان وقرطاج والخليج. هكذا يبدو يوم المسح: شمس وقبعات وحجارة قديمة وأصدقاء.",
@@ -1020,6 +1052,10 @@
 "ar": "مرّر إلى الأسفل لترى العام كله",
 "fr": "Faites défiler pour toute l'année"
 },
+"See the finalists": {
+"ar": "شاهد القائمة النهائية",
+"fr": "Voir les finalistes"
+},
 "See their scans": {
 "ar": "شاهد مسوحهم",
 "fr": "Voir leurs scans"
@@ -1191,6 +1227,10 @@
 "ar": "هكذا كان 2026",
 "fr": "C'était 2026"
 },
+"The Auggies are the XR industry's main awards. This year a community of volunteers with phones was on the list.": {
+"ar": "جوائز Auggie هي أهم جوائز صناعة الواقع الممتد. هذا العام كان على القائمة مجتمع من المتطوعين يحملون هواتفهم.",
+"fr": "Les Auggies sont les principaux prix de l'industrie XR. Cette année, une communauté de bénévoles munis de téléphones figurait sur la liste."
+},
 "The Awesome Foundation in Washington, DC funded": {
 "ar": "موّلت Awesome Foundation في واشنطن العاصمة مشروع",
 "fr": "L'Awesome Foundation de Washington, DC a financé"
@@ -1242,6 +1282,10 @@
 "The same month our paper on community-driven 3D digitization was presented at the": {
 "ar": "وفي الشهر نفسه قُدّمت ورقتنا عن الرقمنة ثلاثية الأبعاد التي يقودها المجتمع في",
 "fr": "Le même mois, notre article sur la numérisation 3D portée par la communauté a été présenté à la"
+},
+"The same week at AWE USA,": {
+"ar": "في الأسبوع نفسه في AWE USA،",
+"fr": "La même semaine à AWE USA,"
 },
 "The virtual museum": {
 "ar": "المتحف الافتراضي",
@@ -1475,6 +1519,10 @@
 "ar": "Youssef Lakdhar و Melek Said في أوذنة",
 "fr": "Youssef Lakdhar et Melek Said à Oudhna"
 },
+"Youssef Lakdhar and Melek Said, who scanned it": {
+"ar": "Youssef Lakdhar و Melek Said، اللذان مسحاه",
+"fr": "Youssef Lakdhar et Melek Said, qui l'ont scanné"
+},
 "Youssef Lakdhar, who scanned Neapolis with Melek Said after the storm": {
 "ar": "Youssef Lakdhar، الذي مسح نيابوليس مع Melek Said بعد العاصفة",
 "fr": "Youssef Lakdhar, qui a scanné Neapolis avec Melek Said après la tempête"
@@ -1635,6 +1683,10 @@
 "ar": "قدّمت مداخلة خاطفة في",
 "fr": "a donné une présentation éclair à"
 },
+"gave the talk": {
+"ar": "قدّما محاضرة",
+"fr": "ont présenté"
+},
 "grants, residencies and calls on the opportunities board, checked every day": {
 "ar": "منحة وإقامة فنية ودعوة على لوحة الفرص، نراجعها كل يوم",
 "fr": "bourses, résidences et appels sur le tableau des opportunités, vérifiés chaque jour"
@@ -1727,6 +1779,10 @@
 "ar": "شخصًا تصلهم نشرتنا",
 "fr": "personnes reçoivent notre newsletter"
 },
+"people get our opportunities newsletter": {
+"ar": "شخصًا تصلهم نشرة الفرص",
+"fr": "personnes reçoivent notre newsletter d'opportunités"
+},
 "people in our community": {
 "ar": "شخص في مجتمعنا",
 "fr": "personnes dans notre communauté"
@@ -1818,6 +1874,10 @@
 "with Ines the day before.": {
 "ar": "مع Ines في اليوم السابق.",
 "fr": "avec Ines la veille."
+},
+"with Ines.": {
+"ar": "مع Ines.",
+"fr": "avec Ines."
 },
 "wrote the story of that week for our news page. The same month, 17 people started": {
 "ar": "كتبت قصة ذلك الأسبوع لصفحة أخبارنا. وفي الشهر نفسه، بدأ 17 شخصًا دورة",
