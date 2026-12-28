@@ -2865,6 +2865,7 @@ NAV = [
         ("Our story", "about.html"),
         ("Community", "community.html"),
         ("Impact in numbers", "impact.html"),
+        ("Our 2026", "year-2026.html"),
     ]),
     ("Our Team", "team.html"),
     ("Stories", "news.html"),
@@ -3490,7 +3491,7 @@ def nura_kind(fname):
 
 
 # pages where a companion would be in the way, or where she already exists in person
-NURA_SKIP = {"explore.html", "404.html", "coming-soon.html", "thank-you.html", "privacy.html"}
+NURA_SKIP = {"year-2026.html", "explore.html", "404.html", "coming-soon.html", "thank-you.html", "privacy.html"}
 
 # pages where she still has something to say, but asking for money would be rude: the page
 # where they are already giving, and every page built around a form to fill in
@@ -8658,7 +8659,7 @@ technology use and community engagement.</p>
 <div><img src="{img('volunteer-1.png', 200, as_jpeg=False)}" alt="Volunteers"><b style="color:var(--gold-text)">{stat('volunteers')}</b><span style="color:var(--gray)">Volunteers</span></div>
 <div><img src="{img('global.png', 200, as_jpeg=False)}" alt="People reached online"><b style="color:var(--gold-text)">{stat('reach')}</b><span style="color:var(--gray)">People reached online</span></div>
 </div>
-<p class="center" style="margin-top:26px"><a class="btn btn-line" href="impact.html">Impact in numbers</a></p>
+<p class="center" style="margin-top:26px"><a class="btn btn-line" href="impact.html">Impact in numbers</a> &nbsp; <a class="btn btn-line" href="year-2026.html">Our 2026, in 3D</a></p>
 </div></section>
 <section class="pad"><div class="wrap">
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:50px;align-items:center">
@@ -8899,6 +8900,879 @@ For a PDF of this page for a grant annex, print it from your browser, or write t
 </div></section>"""
     page("impact.html", "Impact in numbers", body, active="about.html", trending=False,
          desc="What Tanit XR has done so far, in numbers with a source and a date: 3D models published, sites documented, volunteers, reach, and what the browser Collection counts.")
+
+
+# ---------------------------------------------------------------- the year in review
+
+Y26_CSS = """
+<style>
+.y26{background:var(--ink);color:#fff;overflow:hidden}
+.y26 a:not(.btn):not(.y26-piece):not(.y26-face){color:var(--gold)}
+.y26-light a:not(.btn):not(.y26-piece){color:var(--gold-text)}
+.y26-hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;padding:190px 0 90px}
+.y26-hero .y26-bg{position:absolute;inset:0;background-size:cover;background-position:center 30%;opacity:.5}
+.y26-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,21,24,.35),rgba(17,21,24,.2) 40%,var(--ink))}
+.y26-hero .wrap{position:relative;z-index:1}
+.y26-kick{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:18px}
+.y26-hero h1{font-size:clamp(46px,9vw,124px);line-height:.98;max-width:11ch}
+.y26-hero h1 em{font-style:normal;color:var(--gold)}
+.y26-hero p{font-size:clamp(18px,2vw,23px);max-width:640px;margin:26px 0 30px;color:rgba(255,255,255,.88)}
+.y26-sec{padding:96px 0;position:relative}
+.y26-h{font-family:var(--serif);font-size:clamp(30px,4.6vw,56px);line-height:1.08;margin-bottom:16px;max-width:20ch}
+.y26-lead{color:rgba(255,255,255,.78);max-width:680px;font-size:18px}
+.y26-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14);margin-top:46px}
+.y26-num{background:var(--ink);padding:38px 28px}
+.y26-num b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(50px,7vw,96px);line-height:1;color:var(--gold)}
+.y26-num span{display:block;margin-top:12px;font-size:17px;color:#fff}
+.y26-num small{display:block;margin-top:6px;font-size:13.5px;color:rgba(255,255,255,.55);line-height:1.5}
+.y26-month{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:center;padding:60px 0;border-top:1px solid rgba(255,255,255,.12)}
+.y26-month.y26-flip .y26-pic{order:2}
+.y26-pic{position:relative}
+.y26-pic img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.y26-pic.y26-tall img{aspect-ratio:4/5}
+.y26-pic figcaption{font-size:13px;color:rgba(255,255,255,.55);margin-top:9px}
+.y26-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.y26-when{font-family:var(--serif);font-size:clamp(54px,8vw,104px);line-height:.9;color:rgba(255,205,5,.22);margin-bottom:6px}
+.y26-month h3{font-size:clamp(25px,3vw,36px);margin-bottom:14px}
+.y26-month p{color:rgba(255,255,255,.82);margin-bottom:12px}
+.y26-month p b{color:#fff}
+.y26-tag{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:99px;padding:4px 14px;font-size:13px;letter-spacing:.04em;margin:6px 8px 0 0}
+.y26-light{background:#f6f1e6;color:var(--ink)}
+.y26-light .y26-lead{color:#4a5258}
+.y26-light .y26-kick{color:var(--gold-text)}
+.y26-made{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:18px;margin-top:40px}
+.y26-piece{background:#fff;border-radius:6px;overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.y26-piece img{width:100%;aspect-ratio:1;object-fit:cover;background:#1b2126}
+.y26-piece div{padding:12px 14px 15px}
+.y26-piece b{display:block;font-size:15px;line-height:1.35}
+.y26-piece span{font-size:13px;color:var(--gold-text);font-weight:700}
+.y26-quote{border-inline-start:3px solid var(--gold);padding:4px 0 4px 20px;margin:22px 0 0;font-family:var(--slab);font-size:17px;color:rgba(255,255,255,.92)}
+.y26-quote cite{display:block;font-style:normal;font-family:var(--sans);font-size:14px;color:rgba(255,255,255,.6);margin-top:8px}
+.y26-says{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:38px}
+.y26-say{background:#fff;border-radius:6px;padding:28px 28px 24px;border-top:4px solid var(--gold)}
+.y26-say p{font-family:var(--slab);font-size:17px;line-height:1.65}
+.y26-say cite{display:block;font-style:normal;font-size:14px;color:#4a5258;margin-top:16px}
+.y26-split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.y26-split img{border-radius:6px;width:100%}
+.y26-list{list-style:none;margin-top:26px}
+.y26-list li{display:flex;gap:18px;align-items:baseline;padding:14px 0;border-top:1px solid rgba(255,255,255,.14)}
+.y26-light .y26-list li{border-color:rgba(0,0,0,.12)}
+.y26-list b{font-family:var(--serif);font-weight:400;font-size:34px;color:var(--gold);min-width:4.2ch}
+.y26-light .y26-list b{color:var(--gold-text)}
+.y26-wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:26px 18px;margin-top:44px}
+.y26-face{text-align:center;text-decoration:none;color:#fff}
+.y26-face img{width:104px;height:104px;border-radius:50%;object-fit:cover;margin:0 auto 12px;border:2px solid rgba(255,205,5,.6)}
+.y26-face b{display:block;font-size:15.5px;line-height:1.3}
+.y26-face span{display:block;font-size:13px;color:rgba(255,255,255,.6);line-height:1.4;margin-top:3px}
+.y26-also{margin-top:44px;color:rgba(255,255,255,.8);max-width:900px}
+.y26-also b{color:#fff}
+.y26-end{text-align:center;padding:110px 0 120px}
+.y26-end img{width:min(340px,70%);margin:0 auto 26px}
+.y26-end h2{font-size:clamp(36px,6vw,76px);line-height:1.02}
+.y26-end p{max-width:620px;margin:20px auto 30px;color:rgba(255,255,255,.8)}
+.y26-recap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;margin:0 auto 34px;max-width:900px}
+.y26-recap div{font-size:15px;color:rgba(255,255,255,.75)}
+.y26-recap b{font-family:var(--serif);font-weight:400;font-size:30px;color:var(--gold);margin-inline-end:8px}
+.y26-src{font-size:13px;color:rgba(255,255,255,.5);max-width:820px;margin:44px auto 0;line-height:1.6}
+.y26-rise{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.y26-rise.y26-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.y26-rise{opacity:1;transform:none;transition:none}}
+@media (max-width:860px){
+ .y26-nums{grid-template-columns:1fr 1fr}
+ .y26-month,.y26-split{grid-template-columns:1fr;gap:26px}
+ .y26-month.y26-flip .y26-pic{order:0}
+ .y26-sec{padding:70px 0}
+}
+@media (max-width:480px){.y26-nums{grid-template-columns:1fr}}
+</style>"""
+
+Y26_JS = """
+<script>
+(function(){
+  var still = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function count(el){
+    var n = parseInt(el.getAttribute('data-n'), 10), suf = el.getAttribute('data-suf') || '';
+    if (still || !n) { el.textContent = n.toLocaleString() + suf; return; }
+    var t0 = null, dur = 1400;
+    function step(t){ if(!t0) t0 = t; var p = Math.min(1,(t-t0)/dur), e = 1-Math.pow(1-p,3);
+      el.textContent = Math.round(n*e).toLocaleString() + suf; if(p<1) requestAnimationFrame(step); }
+    requestAnimationFrame(step);
+  }
+  var seen = new WeakSet();
+  if (!('IntersectionObserver' in window)) {
+    document.querySelectorAll('.y26-rise').forEach(function(e){ e.classList.add('y26-in'); });
+    document.querySelectorAll('[data-n]').forEach(count); return;
+  }
+  var io = new IntersectionObserver(function(es){ es.forEach(function(en){
+    if(!en.isIntersecting || seen.has(en.target)) return; seen.add(en.target);
+    en.target.classList.add('y26-in');
+    en.target.querySelectorAll('[data-n]').forEach(count);
+    if (en.target.hasAttribute('data-n')) count(en.target);
+    var k = en.target.getAttribute('data-y26'); if (k && window.tx) tx('year_2026/' + k);
+  }); }, {threshold:.18});
+  document.querySelectorAll('.y26-rise').forEach(function(e){ io.observe(e); });
+})();
+</script>"""
+
+
+Y26S_CSS = """
+<style>
+header.site{display:none}
+.y26s{position:relative;height:100vh;height:100dvh;min-height:560px;background:#0d1114;color:#fff;overflow:hidden;
+  user-select:none;-webkit-user-select:none;touch-action:pan-y}
+.y26s-glow{position:absolute;inset:-20%;background:radial-gradient(40% 40% at 70% 35%,rgba(255,205,5,.20),transparent 70%),
+  radial-gradient(45% 45% at 20% 80%,rgba(196,84,52,.22),transparent 70%);animation:y26s-drift 16s ease-in-out infinite alternate;pointer-events:none}
+@keyframes y26s-drift{to{transform:translate(4%,-3%) scale(1.08)}}
+.y26s-top{position:absolute;top:0;left:0;right:0;z-index:6;padding:12px 16px 0}
+.y26s-bars{display:flex;gap:4px}
+.y26s-bars i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.22);overflow:hidden}
+.y26s-bars i b{display:block;height:100%;width:0;background:var(--gold)}
+.y26s-bars i.y26s-done b{width:100%}
+.y26s-ctl{display:flex;align-items:center;justify-content:space-between;margin-top:10px}
+.y26s-ctl a.y26s-logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:700}
+.y26s-ctl a.y26s-logo img{height:58px;width:auto}
+.y26s-slide[data-key=doors] .y26s-trio b{font-size:clamp(38px,5.6vw,80px)}
+.y26s-pills{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.y26s-pills span{border:1px solid var(--gold);color:var(--gold);border-radius:99px;padding:6px 14px;font-size:14px;font-weight:600}
+.y26s-btns{display:flex;gap:6px;align-items:center}
+.y26s-give{background:var(--gold);color:#111518;font-weight:700;font-size:13px;letter-spacing:.04em;text-decoration:none;padding:0 15px;height:38px;border-radius:19px;display:flex;align-items:center;margin-right:6px}
+.y26s-give:hover{background:var(--gold-dark)}
+.y26s-btns button{width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(13,17,20,.5);color:#fff;font-size:15px;cursor:pointer}
+.y26s-btns button:hover{border-color:var(--gold);color:var(--gold)}
+.y26s-canvas{position:absolute;z-index:1;right:0;top:0;width:54%;height:100%;opacity:0;transition:opacity .5s;cursor:grab;touch-action:none}
+.y26s-canvas.y26s-on{opacity:1}
+.y26s-zoom{position:absolute;z-index:4;right:22px;bottom:84px;display:none;flex-direction:column;gap:8px}
+.y26s-canvas.y26s-on~.y26s-zoom{display:flex}
+.y26s-zoom button{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:rgba(10,14,18,.6);color:#fff;font-size:22px;line-height:1;cursor:pointer}
+.y26s-zoom button:hover{border-color:var(--gold);color:var(--gold)}
+.y26s-slide{position:absolute;inset:0;z-index:2;display:grid;grid-template-columns:46% 54%;align-items:center;
+  padding:96px 5vw 70px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .45s,visibility .45s}
+.y26s-slide.y26s-now{opacity:1;visibility:visible}
+.y26s-text{pointer-events:auto;max-width:560px}
+.y26s-media{position:relative;height:100%;display:flex;align-items:center;justify-content:center;min-height:0}
+.y26s-wide{grid-template-columns:1fr;justify-items:center;text-align:center}
+.y26s-wide .y26s-text{max-width:900px}
+.y26s-kick{font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:16px}
+.y26s-big{font-family:var(--serif);font-size:clamp(76px,15vw,210px);line-height:.9;color:var(--gold)}
+.y26s-h{font-family:var(--serif);font-size:clamp(30px,4.6vw,62px);line-height:1.05}
+.y26s-h em{font-style:normal;color:var(--gold)}
+.y26s-p{font-size:clamp(16px,1.5vw,20px);color:rgba(255,255,255,.84);margin-top:18px;line-height:1.6}
+.y26s-p b{color:#fff}
+.y26s-credit{display:inline-block;margin-top:18px;font-size:13.5px;color:rgba(255,255,255,.6)}
+.y26s-hint{position:absolute;bottom:8%;left:50%;transform:translateX(-50%);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:6px 14px;white-space:nowrap;animation:y26s-nudge 2.2s ease-in-out infinite}
+@keyframes y26s-nudge{50%{transform:translateX(-50%) translateX(8px)}}
+.y26s-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.y26s-chips button{pointer-events:auto;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:99px;padding:8px 16px;font-size:14px;cursor:pointer;font-family:var(--sans)}
+.y26s-chips button.y26s-sel{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:700}
+.y26s-photo{width:min(86%,560px);aspect-ratio:4/5;object-fit:cover;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.5);transform:rotate(-2deg)}
+.y26s-photo.y26s-land{aspect-ratio:4/3}
+.y26s-stack{position:relative;width:min(88%,560px);aspect-ratio:1}
+.y26s-stack img{position:absolute;width:62%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.y26s-stack img:nth-child(1){left:0;top:4%;transform:rotate(-6deg)}
+.y26s-stack img:nth-child(2){right:0;top:16%;transform:rotate(5deg)}
+.y26s-stack img:nth-child(3){left:19%;bottom:-2%;transform:rotate(-1deg);width:58%;aspect-ratio:4/3}
+.y26s-now .y26s-photo,.y26s-now .y26s-stack img{animation:y26s-pop .8s cubic-bezier(.2,.9,.3,1.2) both}
+.y26s-now .y26s-stack img:nth-child(2){animation-delay:.18s}.y26s-now .y26s-stack img:nth-child(3){animation-delay:.36s}
+@keyframes y26s-pop{from{opacity:0;scale:.82;translate:0 40px}}
+.y26s-now .y26s-text>*{animation:y26s-up .7s ease both}
+.y26s-now .y26s-text>*:nth-child(2){animation-delay:.12s}.y26s-now .y26s-text>*:nth-child(3){animation-delay:.26s}
+.y26s-now .y26s-text>*:nth-child(4){animation-delay:.4s}.y26s-now .y26s-text>*:nth-child(5){animation-delay:.54s}
+@keyframes y26s-up{from{opacity:0;transform:translateY(28px)}}
+.y26s-nura{display:flex;align-items:flex-end;gap:10px;margin-top:26px}
+.y26s-nura img{width:62px;height:auto;flex:none;animation:y26s-float 3.4s ease-in-out infinite}
+@keyframes y26s-float{50%{transform:translateY(-7px)}}
+.y26s-nura span{background:#fff;color:var(--ink);border-radius:16px 16px 16px 4px;padding:10px 15px;font-size:14.5px;line-height:1.45;max-width:340px;text-align:start}
+.y26s-wide .y26s-nura{justify-content:center}
+.y26s-faces{overflow:hidden;width:100vw;margin:30px calc(50% - 50vw) 0;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.y26s-faces div{display:flex;gap:18px;width:max-content;animation:y26s-roll 38s linear infinite}
+.y26s-faces img{width:92px;height:92px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,205,5,.7)}
+@keyframes y26s-roll{to{transform:translateX(-50%)}}
+.y26s-cities{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:26px;width:min(960px,90vw,118vh)}
+.y26s-cities li.y26s-plain{background:radial-gradient(circle at 30% 20%,rgba(255,205,5,.28),transparent 60%),linear-gradient(160deg,#3a2418,#161b20)}
+.y26s-cities li{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:1/1.12;background:#1b2126}
+.y26s-cities img{width:100%;height:100%;object-fit:cover;opacity:.72}
+.y26s-cities span{position:absolute;left:0;right:0;bottom:0;padding:26px 10px 10px;background:linear-gradient(transparent,rgba(0,0,0,.85));text-align:start;font-size:13px;line-height:1.3}
+.y26s-cities b{display:block;font-family:var(--serif);font-weight:400;font-size:18px;color:var(--gold)}
+.y26s-now .y26s-cities li{animation:y26s-pop .6s ease both}
+.y26s-now .y26s-cities li:nth-child(2){animation-delay:.12s}.y26s-now .y26s-cities li:nth-child(3){animation-delay:.24s}
+.y26s-now .y26s-cities li:nth-child(4){animation-delay:.36s}.y26s-now .y26s-cities li:nth-child(5){animation-delay:.48s}
+.y26s-now .y26s-cities li:nth-child(6){animation-delay:.6s}.y26s-now .y26s-cities li:nth-child(7){animation-delay:.72s}
+.y26s-now .y26s-cities li:nth-child(8){animation-delay:.84s}
+.y26s-now .y26s-cities li:nth-child(9){animation-delay:.96s}.y26s-now .y26s-cities li:nth-child(10){animation-delay:1.08s}
+.y26s-badges{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:28px;max-width:900px}
+.y26s-badges span{border:1px solid var(--gold);border-radius:8px;padding:12px 16px;text-align:start;font-size:14px;line-height:1.35;color:rgba(255,255,255,.8);background:rgba(255,205,5,.06)}
+.y26s-badges b{display:block;color:var(--gold);font-family:var(--serif);font-weight:400;font-size:18px}
+.y26s-now .y26s-badges span{animation:y26s-pop .55s ease both}
+.y26s-now .y26s-badges span:nth-child(2){animation-delay:.1s}.y26s-now .y26s-badges span:nth-child(3){animation-delay:.2s}
+.y26s-now .y26s-badges span:nth-child(4){animation-delay:.3s}.y26s-now .y26s-badges span:nth-child(5){animation-delay:.4s}
+.y26s-now .y26s-badges span:nth-child(6){animation-delay:.5s}.y26s-now .y26s-badges span:nth-child(7){animation-delay:.6s}
+.y26s-now .y26s-badges span:nth-child(8){animation-delay:.7s}
+.y26s-trio{display:flex;gap:clamp(18px,5vw,70px);justify-content:center;margin-top:20px;flex-wrap:wrap}
+.y26s-trio div b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(48px,8vw,110px);line-height:1;color:var(--gold)}
+.y26s-trio div span{display:block;max-width:190px;margin:8px auto 0;font-size:14.5px;color:rgba(255,255,255,.8);line-height:1.4}
+.y26s-go{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.y26s-wide .y26s-go{justify-content:center}
+.y26s-tap{position:absolute;z-index:5;bottom:18px;left:0;right:0;text-align:center;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.5);pointer-events:none}
+@media (max-width:820px){
+ .y26s-pills{display:none}
+ .y26s-slide[data-key=thursdays] .y26s-nura{display:none}
+ .y26s-slide{grid-template-columns:1fr;grid-template-rows:44% 1fr;align-items:start;padding:86px 22px 54px}
+ .y26s-slide .y26s-media{order:-1}
+ .y26s-wide{grid-template-rows:1fr;align-items:center}
+ .y26s-canvas{width:100%;height:48%;top:60px}
+ .y26s-zoom{right:10px;bottom:auto;top:calc(48% - 44px)}
+ .y26s-photo{width:auto;height:100%;max-width:92%}
+ .y26s-stack{height:100%;width:auto}
+ .y26s-cities{grid-template-columns:repeat(2,1fr);gap:8px;margin-top:18px}
+ .y26s-cities{width:100%}
+ .y26s-cities li{aspect-ratio:2/1}
+ .y26s-slide[data-key=online] .y26s-badges{gap:7px}
+ .y26s-slide[data-key=online] .y26s-badges span{font-size:0;padding:7px 11px}
+ .y26s-slide[data-key=online] .y26s-badges b{font-size:14px}
+ .y26s-cities b{font-size:16px}.y26s-cities span{font-size:12px;padding:18px 9px 7px}
+ .y26s-badges span{padding:8px 11px;font-size:12.5px}.y26s-badges b{font-size:15px}
+ .y26s-nura img{width:46px}.y26s-nura span{font-size:13px}
+ .y26s-faces img{width:66px;height:66px}
+ .y26s-hint{bottom:2%}
+}
+@media (prefers-reduced-motion:reduce){.y26s *{animation:none!important}}
+</style>"""
+
+Y26S_JS = """
+<script type="module">
+const stage = document.querySelector('.y26s');
+const slides = [...stage.querySelectorAll('.y26s-slide')];
+const barsBox = stage.querySelector('.y26s-bars');
+barsBox.innerHTML = slides.map(() => '<i><b></b></i>').join('');
+const bars = [...barsBox.children];
+const canvas = stage.querySelector('.y26s-canvas');
+const DUR = 9000;
+let at = -1, spent = 0, last = 0, held = false, paused = false, inView = true, stay = false;
+
+function count(el){
+  const n = parseInt(el.dataset.n, 10), suf = el.dataset.suf || '', t0 = performance.now();
+  (function step(t){ const p = Math.min(1, (t - t0) / 1300), e = 1 - Math.pow(1 - p, 3);
+    el.textContent = Math.round(n * e).toLocaleString() + suf; if (p < 1) requestAnimationFrame(step); })(t0);
+}
+function show(n){
+  n = Math.max(0, Math.min(slides.length - 1, n));
+  if (n === at) return;
+  at = n; spent = 0; stay = false;
+  slides.forEach((s, k) => s.classList.toggle('y26s-now', k === n));
+  bars.forEach((b, k) => { b.classList.toggle('y26s-done', k < n); b.firstChild.style.width = k < n ? '100%' : '0'; });
+  const s = slides[n];
+  s.querySelectorAll('[data-n]').forEach(count);
+  const m = s.dataset.model;
+  canvas.classList.toggle('y26s-on', !!m);
+  if (m) view(m, s.dataset.cam || '');
+  stage.querySelector('.y26s-tap').textContent = n === slides.length - 1 ? 'Scroll down for the whole year' : 'Tap to continue';
+  if (window.tx) tx('year_2026/story/' + (s.dataset.key || n));
+}
+function tick(t){
+  const dt = last ? t - last : 0; last = t;
+  if (!held && !paused && !stay && inView && !document.hidden && at < slides.length - 1) {
+    spent += dt;
+    bars[at].firstChild.style.width = Math.min(100, spent / DUR * 100) + '%';
+    if (spent >= DUR) show(at + 1);
+  }
+  requestAnimationFrame(tick);
+}
+new IntersectionObserver(es => { inView = es[0].isIntersecting; }, {threshold: .6}).observe(stage);
+
+// taps and swipes: the right side goes on, the left side goes back, a drag on the object turns it
+let px = 0, py = 0, moved = false, onCanvas = false;
+stage.addEventListener('pointerdown', e => { px = e.clientX; py = e.clientY; moved = false; held = true; onCanvas = e.target === canvas; });
+stage.addEventListener('pointermove', e => { if (Math.abs(e.clientX - px) + Math.abs(e.clientY - py) > 10) { moved = true; if (held && onCanvas) stay = true; } });
+// once someone turns or zooms an object the card waits for them
+canvas.addEventListener('wheel', () => { stay = true; }, {passive: true});
+stage.querySelectorAll('.y26s-zoom button').forEach(b => b.addEventListener('click', () => {
+  if (!G) return; stay = true;
+  const f = b.dataset.z === 'in' ? .62 : 1.6, c = G.cam, t = G.ctl.target, d0 = c.position.distanceTo(t);
+  const d1 = Math.max(G.ctl.minDistance, Math.min(G.ctl.maxDistance, d0 * f)), t0 = performance.now();
+  (function go(now){ const p = Math.min(1, (now - t0) / 260), d = d0 + (d1 - d0) * p;
+    c.position.sub(t).setLength(d).add(t); if (p < 1) requestAnimationFrame(go); })(t0);
+}));
+addEventListener('pointerup', e => {
+  if (!held) return; held = false;
+  const dx = e.clientX - px, dy = e.clientY - py;
+  if (!onCanvas && Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.4) show(at + (dx < 0 ? 1 : -1));
+});
+addEventListener('pointercancel', () => { held = false; });
+stage.addEventListener('click', e => {
+  if (moved || e.target.closest('a,button')) return;
+  const r = stage.getBoundingClientRect();
+  show(at + ((e.clientX - r.left) < r.width * .28 ? -1 : 1));
+});
+addEventListener('keydown', e => {
+  if (!inView) return;
+  if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); show(at + 1); }
+  if (e.key === 'ArrowLeft') show(at - 1);
+});
+stage.querySelector('.y26s-pause').addEventListener('click', e => { paused = !paused; e.currentTarget.textContent = paused ? '\\u25B6' : '\\u275A\\u275A'; });
+stage.querySelector('.y26s-prev').addEventListener('click', () => show(at - 1));
+stage.querySelector('.y26s-next').addEventListener('click', () => show(at + 1));
+stage.querySelectorAll('.y26s-replay').forEach(b => b.addEventListener('click', () => show(0)));
+stage.querySelectorAll('.y26s-share').forEach(b => b.addEventListener('click', async () => {
+  const url = location.href.split('#')[0], title = 'Tanit XR: our 2026';
+  try {
+    if (navigator.share) { await navigator.share({title, url}); return; }
+    await navigator.clipboard.writeText(url); b.textContent = 'Link copied';
+  } catch (e) { if (e && e.name !== 'AbortError') b.textContent = url.replace(/^https?:\/\//, ''); }
+  setTimeout(() => { b.textContent = 'Share this'; }, 4000);
+}));
+stage.querySelectorAll('.y26s-chips button').forEach(b => b.addEventListener('click', () => {
+  b.parentNode.querySelectorAll('button').forEach(x => x.classList.toggle('y26s-sel', x === b));
+  const s = b.closest('.y26s-slide'); s.dataset.model = b.dataset.model;
+  const c = s.querySelector('.y26s-credit'); if (c) c.textContent = b.dataset.credit;
+  spent = 0; view(b.dataset.model, '');
+}));
+
+// ---- the object on stage: one renderer, whichever model the card asks for
+let G = null, wanted = '';
+const cache = {};
+async function boot(){
+  if (G) return G;
+  const THREE = await import('three');
+  const { GLTFLoader } = await import('three/addons/loaders/GLTFLoader.js');
+  const { MeshoptDecoder } = await import('three/addons/libs/meshopt_decoder.module.js');
+  const { OrbitControls } = await import('three/addons/controls/OrbitControls.js');
+  const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  const scene = new THREE.Scene();
+  scene.add(new THREE.AmbientLight(0xf3ece0, 1.5));
+  const key = new THREE.DirectionalLight(0xfff3e0, 2.2); key.position.set(-4, 5, 6); scene.add(key);
+  const fill = new THREE.DirectionalLight(0xe8f0f6, 1); fill.position.set(5, 1, -3); scene.add(fill);
+  const cam = new THREE.PerspectiveCamera(32, 1, .01, 100);
+  const ctl = new OrbitControls(cam, canvas);
+  ctl.enableZoom = true; ctl.zoomSpeed = .9; ctl.minDistance = .2; ctl.maxDistance = 9; ctl.enablePan = false; ctl.enableDamping = true; ctl.autoRotate = true; ctl.autoRotateSpeed = 2.4;
+  const holder = new THREE.Group(); scene.add(holder);
+  const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+  function size(){ const w = canvas.clientWidth, h = canvas.clientHeight;
+    if (canvas.width !== Math.round(w * renderer.getPixelRatio()) || canvas.height !== Math.round(h * renderer.getPixelRatio())) {
+      renderer.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); } }
+  (function loop(){ requestAnimationFrame(loop);
+    if (!canvas.classList.contains('y26s-on') || !inView) return;
+    size(); ctl.update(); renderer.render(scene, cam); })();
+  G = { THREE, holder, cam, ctl, loader };
+  return G;
+}
+// older exports keep their colour in KHR_materials_pbrSpecularGlossiness, which three no longer reads
+async function specGloss(gltf, THREE) {
+  const defs = gltf.parser.json.materials || [], jobs = [];
+  gltf.scene.traverse(o => {
+    for (const m of [].concat(o.material || [])) {
+      const a = gltf.parser.associations.get(m), d = a && defs[a.materials];
+      const e = d && d.extensions && d.extensions.KHR_materials_pbrSpecularGlossiness;
+      if (!e || m.userData.y26sg) continue;
+      m.userData.y26sg = 1;
+      if (e.diffuseFactor) { m.color.fromArray(e.diffuseFactor); m.opacity = e.diffuseFactor[3]; }
+      m.metalness = 0; m.roughness = 1 - (e.glossinessFactor == null ? 1 : e.glossinessFactor) * .6;
+      if (e.diffuseTexture) jobs.push(gltf.parser.getDependency('texture', e.diffuseTexture.index).then(t => {
+        t.colorSpace = THREE.SRGBColorSpace; m.map = t; m.needsUpdate = true; }));
+    }
+  });
+  await Promise.all(jobs);
+}
+
+async function view(url, camHint){
+  wanted = url;
+  let g; try { g = await boot(); } catch (err) { canvas.classList.remove('y26s-on'); return; }
+  cache[url] = cache[url] || new Promise((ok, fail) => g.loader.load(url, x => specGloss(x, g.THREE).then(() => ok(x.scene)), undefined, fail));
+  let o; try { o = await cache[url]; } catch (err) { return; }
+  if (wanted !== url) return;
+  const T = g.THREE;
+  g.holder.clear(); o.position.set(0, 0, 0); o.scale.setScalar(1); o.updateMatrixWorld(true);
+  const bb = new T.Box3().setFromObject(o), sz = bb.getSize(new T.Vector3()), mid = bb.getCenter(new T.Vector3());
+  const k = 2 / Math.max(sz.x, sz.y, sz.z, .0001);
+  o.scale.setScalar(k); o.position.set(-mid.x * k, -mid.y * k, -mid.z * k);
+  g.holder.add(o);
+  const high = camHint === 'high';
+  g.cam.position.set(high ? 2.6 : 0, high ? 2.4 : .5, high ? 3.2 : 4.6);
+  g.ctl.target.set(0, 0, 0); g.ctl.update();
+}
+show(0);
+requestAnimationFrame(tick);
+</script>"""
+
+
+def build_year_2026():
+    """Our 2026: the year in review, in our own photos and our volunteers' work.
+
+    Every number has a source, listed at the foot of the page:
+      models            ref/stats.json (public models on sketchfab.com/TanitXR, checked 2026-12-18)
+      volunteers        ref/stats.json (Slack members, Ines, 2026-09-12)
+      gatherings        15 (the 13 below, plus Miami XR on 12-13 Feb and the Tanit party on 30 Dec), 2026 only, from PRESS, ref/news.json and the 2026 inbox: two speaker
+                        series sessions with FCI (25 Feb, 25 Mar), ImmerseGT, El Jem, AWE, CityCamp,
+                        the Embassy evening, Washington and Lee, Oudhna, the Elissa talk, EMERGE,
+                        and the two six-week courses (Photogrammetry with Phones from 14 Jan,
+                        Splats With Phones from 26 Aug)
+      editions          ref/newsletter-stats.md, editions 10 to 21, all dated 2026
+      board             ref/board.json
+      website           tools/analytics_report.py --grant, 1 Sep to 28 Dec 2026 (GoatCounter)
+      LinkedIn          Ines's creator analytics, 29 Dec 2025 to 28 Dec 2026, read 2026-12-28
+    Not called from main() until Ines says the page can go live.
+    """
+    n_models = _stats["artifacts"]
+    n_vol = _stats["volunteers"]
+    n_board = len(json.load(open(os.path.join(HERE, "ref", "board.json")))["items"])
+    n_made = len(MADE_ALL)
+    n_signups = 49      # rows dated 2026 in the volunteer interest form (76 in all), read 2026-12-28
+
+    def pic(name, cap="", px=1400, tall=False, alt=""):
+        c = f"<figcaption>{cap}</figcaption>" if cap else ""
+        return (f'<figure class="y26-pic{" y26-tall" if tall else ""}">'
+                f'<img src="{img(name, px)}" alt="{esc(alt or cap)}" loading="lazy">{c}</figure>')
+
+    def month(when, key, title, text, picture, flip=False):
+        return (f'<div class="y26-month y26-rise{" y26-flip" if flip else ""}" data-y26="{key}">{picture}'
+                f'<div><div class="y26-when">{when}</div><h3>{title}</h3>{text}</div></div>')
+
+    def num(n, label, small, suf=""):
+        return (f'<div class="y26-num"><b data-n="{n}" data-suf="{suf}">{n:,}{suf}</b>'
+                f'<span>{label}</span><small>{small}</small></div>')
+
+    nums = "".join([
+        num(n_models, "3D models, free to download", "Scanned and modelled by volunteers, one object at a time"),
+        num(n_vol, "people in our community", "Members of our Slack, in Tunisia, the United States, Europe, Nigeria and beyond", "+"),
+        num(17, "times we gathered", "Talks, workshops, hackathons, two courses, an embassy evening and a party, plus a call every Thursday"),
+        num(10, "cities, two continents", "Boston, Miami, Atlanta, El Jem, San Antonio, Long Beach, Gainesville, Washington, Lexington, Oudhna"),
+        num(12, "newsletter editions", "Art, XR &amp; Impact Opportunities, sent to 2,239 subscribers"),
+        num(n_board, "opportunities shared on the board", "Grants, residencies, awards and fellowships, free to browse"),
+    ])
+
+    # ---- what volunteers made by hand this year, each with its maker
+    made = ""
+    for v in VOLUNTEER_MADE:
+        name, href = creator_credit(v.get("by"))
+        name = name or v.get("by") or "A Tanit XR volunteer"
+        made += (f'<a class="y26-piece" href="{explore_href(v.get("uid")) or "galleries.html"}">'
+                 f'<img src="{img(v["thumb"], 600) if v.get("thumb") else ""}" alt="{esc(v["title"])}" loading="lazy">'
+                 f'<div><b>{esc(v["title"])}</b><span>{esc(name)}</span></div></a>')
+
+    months = [
+        month("Jan", "january", "A storm uncovered Neapolis. Two volunteers were there within days.",
+              "<p>The year began with Storm Harry stripping the sand off the coast at Nabeul and exposing parts of "
+              "ancient Neapolis. <b>Youssef Lakdhar</b> and <b>Melek Said</b> went out with their phones and recorded the newly revealed "
+              "ruins in 3D before the sea could take them back.</p>"
+              "<p><b>Margarita Johnson</b> wrote the story of that week for our news page. The same month, 17 people "
+              "started <b>Photogrammetry with Phones</b>, six Wednesdays with <b>Mark Jeffcock</b>, and <b>Ines Said</b> "
+              "took Tanit XR to <b>Reality Hack at MIT</b> in Boston.</p>"
+              '<p><a href="news/storm-harry-neapolis-and-a-digital-moment-of-preservation.html">Read the story</a></p>',
+              pic("youssef-lakdhar.jpg", "Youssef Lakdhar, who scanned Neapolis with Melek Said after the storm", tall=True)),
+        month("Mar", "march", "Guests on the call, and Nura in a museum",
+              "<p>With Florida Community Innovation we opened a <b>speaker series</b>: <b>Paige Dansinger</b> in "
+              "February, <b>Evo Heyning</b> in March. <b>Dr. Caroline Nickerson</b> gave a lightning talk at "
+              "<b>Miami XR</b> at the University of Miami.</p>"
+              "<p>On 25 March our models and Nura, our guide, went on show in <i>Vibrancy as Praxis</i> at the "
+              "<b>XR Women Museum</b>. In August a second gallery followed, <i>Garden: In Full Bloom</i>.</p>",
+              pic("museum-statue-niche.jpg", "Inside our own virtual museum, still being built")),
+        month("Apr", "april", "A hackathon in Atlanta, a paper in El Jem",
+              "<p>At <b>ImmerseGT</b>, Georgia Tech's 36-hour XR hackathon, we sponsored a heritage track. Teams built "
+              "with our scans, and <b>Dr. Caroline Nickerson</b> led a workshop on citizen science and XR.</p>"
+              "<p>The same month our paper on community-driven 3D digitization was presented at the "
+              "<b>El Jem Conference</b> on 17 and 18 April, in English, French and Tunisian Arabic. "
+              "Ines also spoke about Tanit XR at <b>ETS</b> in San Antonio.</p>"
+              '<p><a href="immersegt-2026.html">ImmerseGT</a> &nbsp;·&nbsp; <a href="el-jem-conference.html">The El Jem paper</a></p>',
+              '<div class="y26-pair">' + pic("IMG_6912.jpg", "The winning team of our track at ImmerseGT", 900)
+              + pic("el-jem.jpg", "El Jem", 900) + "</div>"),
+        month("Jun", "june", "Long Beach: a talk, a finalist medal and a podcast",
+              "<p>Tanit XR was a <b>finalist for Best Societal Impact</b> at the Auggie Awards, the XR industry's main "
+              "awards.</p><p><b>Ines Said</b> and <b>Margarita Johnson</b> presented <i>From Scans to XR: A Practical "
+              "Pipeline for Cultural Heritage</i> at AWE USA 2026, and Kent Bye recorded "
+              "<b>Voices of VR #1728</b> with Ines the day before.</p>"
+              '<span class="y26-tag">Auggie Awards finalist</span><span class="y26-tag">AWE USA speaker</span>'
+              '<span class="y26-tag">Voices of VR #1728</span>'
+              '<p style="margin-top:16px"><a href="press.html">All press and talks</a></p>',
+              pic("ines-byrsa-column.jpg", "Ines Said at Byrsa Hill, Carthage", tall=True)),
+        month("Aug", "august", "A summer in Tunisia",
+              "<p><b>Dr. Laura Harrison</b>, our Chief Scientist, and <b>Dr. Caroline Nickerson</b> spent the summer "
+              "in Tunisia with the team: Carthage, Cape Bon, the medina, and a morning scanning "
+              "<b>Sejnane pottery</b>, shaped by hand by women in the north and still made today.</p>"
+              "<p>Laura wrote about Kerkouane, the Punic town on Cape Bon. <b>Bety Vega</b> filmed the pottery "
+              "session and cut it into a short video.</p>"
+              '<p><a href="news/a-2-000-year-old-ghost-town-on-cape-bon.html">A 2,000-year-old ghost town on Cape Bon</a>'
+              ' &nbsp;·&nbsp; <a href="news/scanning-sejnane-pottery-with-a-phone.html">Scanning Sejnane pottery</a></p>',
+              '<div class="y26-pair">' + pic("aug-PXL_0814_112926.jpg", "Caroline, Ines and Laura", 900)
+              + pic("sejnane-pottery.jpg", "Sejnane pottery, ready to scan", 900) + "</div>"),
+        month("Sep", "september", "A new home online, and a course that went around the world",
+              "<p>We rebuilt tanitxr.org from scratch in English, French and Arabic, and opened <b>Explore in 3D</b>: "
+              "every object, one at a time, with Nura as the guide. Since then visitors have looked at objects "
+              "<b>3,000 times</b> and earned <b>271 badges</b>.</p>"
+              "<p><b>Mark Jeffcock</b> taught <b>Splats With Phones</b>, six weeks of capturing places with nothing but a "
+              "phone. People scanned a chapel, a courtyard, a house in Khartoum, a street in Lagos.</p>"
+              '<blockquote class="y26-quote">30 separate 3D scans. One house. 30 mins. Special thanks to Tanit XR and '
+              "Mark Jeffcock who pushed me to go bigger with my scans."
+              "<cite>Salma Ramadan, Splats With Phones participant</cite></blockquote>"
+              '<p style="margin-top:18px">Also in September: our heritage challenge at <b>CityCamp Gainesville Hack Day</b>, '
+              "and a full episode of <b>Spatial Creator Spotlight</b>.</p>",
+              pic("splats-course-sinnari-house.jpg", "A scan from the Splats With Phones course")),
+        month("Oct", "october", "An embassy, a classroom and Al Jazeera",
+              "<p>On 23 October the <b>Embassy of Tunisia</b> in Washington opened its doors for <i>Tunisia &amp; America, "
+              "Learning Together</i>, hosted with Tanit XR and TAYP. Then the headsets came out, and guests stood "
+              "inside the collection.</p>"
+              "<p>Four days later Ines was the guest in Professor Soo Yon Ryu's class at <b>Washington and Lee "
+              "University</b>. Students scanned objects in class and saw them in VR minutes later. Their scans, by "
+              "Chloe, Libbie and their classmates, now have a room of their own on Explore.</p>"
+              "<p><b>Al Jazeera</b> quoted Ines and Laura on why we keep missing parts missing.</p>"
+              '<p><a href="news/an-evening-at-the-embassy-of-tunisia.html">The embassy evening</a> &nbsp;·&nbsp; '
+              '<a href="news/tanit-xr-in-a-washington-and-lee-classroom.html">The class</a></p>',
+              '<div class="y26-pair">' + pic("dc-evening-ines-talk.jpg", "At the Embassy of Tunisia", 900)
+              + pic("wl-class-student-vr.jpg", "A student sees her own scan in VR", 900) + "</div>"),
+        month("Nov", "november", "Phones out among the ruins of Oudhna",
+              "<p>During the 12th Forum International des DSI, <b>Melek Said</b> and <b>Youssef Lakdhar</b> led a "
+              "scanning workshop in the Roman city of Uthina. People who run information systems for a living "
+              "learned that the phone in their pocket can record Roman stonework. Then Melek and Youssef spoke "
+              "with the Tunisian press.</p>"
+              '<p><a href="news/a-phone-scanning-workshop-in-the-ruins-of-oudhna.html">Read about the workshop</a></p>',
+              pic("oudhna-dsi-team.jpg", "Youssef Lakdhar and Melek Said at Oudhna", tall=True)),
+        month("Dec", "december", "A queen, a talk and a first grant in Washington",
+              "<p><b>Julia Moreno-Molen</b> asked <i>Was Queen Elissa real?</i> in an online talk, and Ines spoke at the "
+              "<b>EMERGE</b> lunch and learn, a University of Florida citizen science project.</p>"
+              "<p>Then a gift to end the year: the <b>Awesome Foundation</b> in Washington, DC funded <i>Scan What "
+              "Matters</i>, where families will bring their own treasures to scan in 3D.</p>"
+              "<p>Every Thursday at 12 pm Eastern the volunteer call went on as it has all year, and on 30 December "
+              "we end with a party at 2 am Eastern, 8 am in Tunis and 4 pm in Tokyo, so everyone can come.</p>"
+              '<p><a href="volunteer.html">Join the Thursday call</a></p>',
+              pic("sv-IMG_4213.jpg", "One object at a time, with a phone")),
+    ]
+    months = "".join(m.replace('class="y26-month y26-rise"', 'class="y26-month y26-rise y26-flip"') if i % 2 else m
+                     for i, m in enumerate(months))
+
+    # ---- in their own words: volunteers' reflections once Ines has them (approved only),
+    # with the public course testimonials until then
+    _rf = os.path.join(HERE, "ref", "year-2026-reflections.json")
+    said = [r for r in (json.load(open(_rf))["items"] if os.path.exists(_rf) else []) if r.get("approved")]
+    if not said:
+        said = [{"name": t["name"], "role": t.get("role", ""), "quote": t["quote"]}
+                for t in json.load(open(os.path.join(HERE, "ref", "testimonials.json"))).get("items", [])]
+    words = "".join(f'<blockquote class="y26-say"><p>{esc(r["quote"])}</p>'
+                    f'<cite><b>{esc(r["name"])}</b>{", " + esc(r["role"]) if r.get("role") else ""}</cite></blockquote>'
+                    for r in said)
+
+    def face(p):
+        ph = f'<img src="{img(p["photo"], 300)}" alt="{esc(p["name"])}" loading="lazy">' if p.get("photo") else ""
+        return f'<a class="y26-face" href="{p["href"]}">{ph}<b>{esc(p["name"])}</b><span>{esc(p["role"])}</span></a>'
+    wall = "".join(face(p) for p in TEAM + COMMUNITY)
+
+    # ---- the story: one card at a time, tap or swipe, with objects you can turn and Nura as guide
+    M = "/assets/models/"
+    nura_png = img("nura-companion.png", 258, as_jpeg=False)
+
+    def nura(line):
+        return f'<div class="y26s-nura"><img src="{nura_png}" alt="Nura"><span>{line}</span></div>'
+
+    def card(key, text, media="", model="", cam="", wide=False):
+        attrs = (f' data-model="{M}{model}"' if model else "") + (f' data-cam="{cam}"' if cam else "")
+        if wide:
+            return f'<div class="y26s-slide y26s-wide" data-key="{key}"{attrs}><div class="y26s-text">{text}</div></div>'
+        hint = '<span class="y26s-hint">Drag to turn, pinch or scroll to zoom</span>' if model else ""
+        return (f'<div class="y26s-slide" data-key="{key}"{attrs}><div class="y26s-text">{text}</div>'
+                f'<div class="y26s-media">{media}{hint}</div></div>')
+
+    def shot(name, alt, land=False):
+        return f'<img class="y26s-photo{" y26s-land" if land else ""}" src="{img(name, 1100)}" alt="{esc(alt)}">'
+
+    def stack(*names):
+        return '<div class="y26s-stack">' + "".join(f'<img src="{img(n, 800)}" alt="">' for n in names) + "</div>"
+
+    faces = "".join(f'<img src="{img(p["photo"], 300)}" alt="{esc(p["name"])}">' for p in TEAM + COMMUNITY if p.get("photo"))
+    cities = "".join((f'<li><img src="{img(ph, 600)}" alt="">' if ph else '<li class="y26s-plain">')
+                     + f"<span><b>{c}</b>{w}</span></li>" for c, w, ph in [
+        ("Boston", "Reality Hack at MIT", None),
+        ("Miami", "Miami XR, a lightning talk", "sv-IMG_8547.jpg"),
+        ("Atlanta", "ImmerseGT at Georgia Tech", "IMG_6912.jpg"),
+        ("El Jem", "Our paper, in three languages", "el-jem.jpg"),
+        ("San Antonio", "A word about us at ETS", None),
+        ("Long Beach", "AWE USA and the Auggies", "ines-byrsa-column.jpg"),
+        ("Gainesville", "CityCamp Hack Day", "img_4606-copy.jpg"),
+        ("Washington", "The Embassy of Tunisia", "dc-evening-ines-talk.jpg"),
+        ("Lexington", "Washington and Lee", "wl-class-student-vr.jpg"),
+        ("Oudhna", "Phones out in the ruins", "oudhna-dsi-team.jpg")])
+    badges = "".join(f"<span><b>{a}</b>{b}</span>" for a, b in [
+        ("Auggie Awards", "Finalist, Best Societal Impact"),
+        ("AWE USA 2026", "On stage in Long Beach"),
+        ("Voices of VR", "Episode #1728 with Kent Bye"),
+        ("Al Jazeera", "Quoted on AI and antiquities"),
+        ("XR Women Museum", "Vibrancy as Praxis, in March"),
+        ("XR Women Museum", "Garden: In Full Bloom, in August"),
+        ("Spatial Creator Spotlight", "A full episode"),
+        ("A new tanitxr.org", "Rebuilt in English, French and Arabic"),
+        ])
+    # the courses card already quotes Salma Ramadan, so the story's quote card takes the next voice
+    say = next((r for r in said if "Salma" not in r["name"]), said[0] if said else None)
+
+    cards = [
+        card("cover",
+             '<div class="y26s-kick">Tanit XR · the year in 3D</div>'
+             '<h1 class="y26s-h" style="font-size:clamp(54px,9vw,128px)">Our <em>2026</em></h1>'
+             '<p class="y26s-p">A storm, a stage, an embassy, a classroom, and a hundred people with phones. '
+             "Tap to step inside the year.</p>"
+             + nura("I am Nura. I will walk you through it. Tap anywhere, and turn anything that looks solid."),
+             model="tanit-stela-tophet-of-salammbo-carthage.glb"),
+        card("storm",
+             '<div class="y26s-kick">January</div><h2 class="y26s-h">It started with a <em>storm</em></h2>'
+             '<p class="y26s-p">Storm Harry stripped the sand off the coast at Nabeul and uncovered parts of ancient '
+             "Neapolis. <b>Youssef Lakdhar</b> and <b>Melek Said</b> walked out with their phones and scanned them within days.</p>"
+             + nura("This is their scan. Drag it. The sea has covered some of this again."),
+             model="neapolis-site-revealed-by-floods-in-tunisia.glb", cam="high"),
+        card("models",
+             f'<div class="y26s-kick">One object at a time</div><div class="y26s-big" data-n="{n_models}">{n_models}</div>'
+             '<h2 class="y26s-h">3D models, free for anyone</h2>'
+             '<p class="y26s-p">Statues, stelae, mosaics, capitals. Each one scanned by a volunteer with a phone.</p>'
+             '<span class="y26s-credit">Corinthian capital, Byrsa Hill, Carthage</span>',
+             model="corinthian-capital-byrsa-hill-carthage.glb"),
+        card("people",
+             f'<div class="y26s-kick">The community</div><div class="y26s-big" data-n="{n_vol}" data-suf="+">{n_vol}+</div>'
+             '<h2 class="y26s-h">people in the Tanit XR community</h2>'
+             f'<p class="y26s-p">{n_signups} of them raised their hand through our volunteer form this year, '
+             "from Tunis to Tokyo.</p>"
+             '<div class="y26s-go" style="margin-top:18px"><a class="btn btn-gold" href="volunteer.html">Join us</a></div>'
+             f'<div class="y26s-faces"><div>{faces}{faces}</div></div>', wide=True),
+        card("thursdays",
+             '<div class="y26s-kick">Every single week</div><h2 class="y26s-h">Every <em>Thursday</em>, without fail</h2>'
+             '<p class="y26s-p">12 pm Eastern, 5 pm in Tunisia. We share ideas, give updates on what we made that week, '
+             "work on scans and models together, give each other feedback, and make sure nobody is stuck alone.</p>"
+             '<div class="y26s-pills"><span>Ideas</span><span>Updates</span><span>Working together</span>'
+             "<span>Feedback</span><span>Support</span></div>"
+             '<p class="y26s-p">With the weekly leadership call, that is <b>100+ calls</b> in one year.</p>'
+             + nura("I have never missed one. I live on the website."),
+             shot("sv-IMG_1315.jpg", "The team in Tunisia")),
+        card("made",
+             '<div class="y26s-kick">Made by hand</div><h2 class="y26s-h">They modelled a country they have <em>never visited</em></h2>'
+             f'<p class="y26s-p">{n_made} pieces researched, modelled and given away by volunteers. Pick one.</p>'
+             '<div class="y26s-chips">'
+             f'<button class="y26s-sel" data-model="{M}modern-tagine.glb" data-credit="Modern Tagine, by Rachel West">Tagine</button>'
+             f'<button data-model="{M}ornate-tunisian-hanging-lamp.glb" data-credit="Ornate Tunisian Hanging Lamp, by Claire Natanek">Lamp</button>'
+             f'<button data-model="{M}murex-shell-murex-brandaris.glb" data-credit="Murex Shell, by Rachel West">Murex shell</button>'
+             f'<button data-model="{M}ceramic-plate.glb" data-credit="Ceramic Plate, by Alyssa George">Plate</button></div>'
+             '<span class="y26s-credit">Modern Tagine, by Rachel West</span>',
+             model="modern-tagine.glb"),
+        card("museum",
+             '<div class="y26s-kick">The virtual museum</div><h2 class="y26s-h">A museum built by people who met on a <em>call</em></h2>'
+             '<p class="y26s-p"><b>Patrick Molen</b> built this hall and 17 more pieces. <b>Kristina Reyes</b> furnished '
+             "a room down to the rug.</p>" + nura("One day the scans will hang here. Turn it, then zoom in and step inside."),
+             model="patrick-museum-main-hall.glb", cam="high"),
+        card("road",
+             '<div class="y26s-kick">Where we went</div><h2 class="y26s-h"><em>10</em> cities, 2 continents</h2>'
+             f'<ul class="y26s-cities">{cities}</ul>', wide=True),
+        card("online",
+             '<div class="y26s-kick">And everywhere else</div><h2 class="y26s-h">Countless rooms <em>online</em></h2>'
+             '<p class="y26s-p">Most of Tanit XR happens on a screen, across a dozen time zones.</p>'
+             '<div class="y26s-badges">' + "".join(f"<span><b>{a}</b>{b}</span>" for a, b in [
+                 ("NASA-funded EMERGE", "Ines on building citizen science sites with AI"),
+                 ("XR Women", "A panel in February"),
+                 ("XR Women Museum", "Two gallery openings in virtual reality"),
+                 ("Speaker series", "Paige Dansinger and Evo Heyning on our call"),
+                 ("Two courses", "Twelve weeks of scanning with phones"),
+                 ("Voices of VR", "A podcast heard around the world"),
+                 ("Was Queen Elissa real?", "Julia Moreno-Molen's talk"),
+                 ("State of the Map Nigeria", "Caroline Nickerson's keynote"),
+                 ("Every Thursday", "The volunteer call")]) + "</div>"
+             + nura("This is where I live, so I was at all of them."), wide=True),
+        card("stage",
+             '<div class="y26s-kick">The world noticed</div><h2 class="y26s-h">A year of <em>firsts</em></h2>'
+             f'<div class="y26s-badges">{badges}</div>', wide=True),
+        card("october",
+             '<div class="y26s-kick">October</div><h2 class="y26s-h">An <em>embassy</em> and a classroom</h2>'
+             '<p class="y26s-p">At the Embassy of Tunisia in Washington, guests put on headsets and stood inside the '
+             "collection. Four days later, students at Washington and Lee scanned their campus and stood inside their "
+             "own scans before the hour was over.</p>"
+             '<div class="y26s-go" style="justify-content:flex-start"><a class="btn btn-line-light" href="explore.html">See their scans</a></div>',
+             stack("dc-evening-ines-talk.jpg", "wl-class-scanning.jpg", "wl-class-student-vr.jpg")),
+        card("tunisia",
+             '<div class="y26s-kick">Summer and autumn, Tunisia</div><h2 class="y26s-h">Sejnane pottery, Kerkouane, <em>Oudhna</em></h2>'
+             '<p class="y26s-p"><b>Dr. Laura Harrison</b> and <b>Caroline</b> scanned pottery still shaped by hand in the '
+             "north. In November <b>Melek Said</b> and <b>Youssef</b> taught a forum of technology leaders to scan "
+             "Roman stone.</p>",
+             stack("aug-PXL_0814_112926.jpg", "oudhna-dsi-team.jpg", "sejnane-pottery.jpg")),
+        card("courses",
+             '<div class="y26s-kick">We taught</div><h2 class="y26s-h"><em>2</em> courses, 12 weeks, phones only</h2>'
+             '<p class="y26s-p"><b>Mark Jeffcock</b> taught Photogrammetry with Phones in winter and Splats With Phones '
+             "in autumn. People scanned a chapel in Malta, a street in Lagos, a house in Khartoum.</p>"
+             + nura("&ldquo;30 separate 3D scans. One house. 30 mins.&rdquo; Salma Ramadan said that. I like her."),
+             shot("splats-course-sinnari-house.jpg", "A scan from the Splats With Phones course", land=True)),
+        card("beyond",
+             '<div class="y26s-kick">Beyond Tunisia</div><h2 class="y26s-h">The idea is <em>travelling</em></h2>'
+             '<p class="y26s-p">It started with one country. This year scans came in from far outside it.</p>'
+             '<div class="y26s-badges">'
+             "<span><b>Nigeria</b>The Unique Mappers, 500+ citizen scientists, scanning their own heritage</span>"
+             "<span><b>Lebanon</b>Imad scanned the cliff cells of Wadi el-Habis, following the Phoenicians home</span>"
+             "<span><b>Malta</b>A chapel, scanned in our course</span>"
+             "<span><b>Egypt</b>Scanned in our course</span>"
+             "<span><b>Mexico</b>Scanned in our course</span>"
+             "<span><b>Sudan</b>A house in Khartoum</span></div>"
+             + nura("Tanit travelled the whole Mediterranean. So do we."), wide=True),
+        card("doors",
+             # LinkedIn newsletter analytics, read 2026-12-28. Subscribers 2,239. Past 365 days: 10,886 article views
+             # (up 212.9%), 57,814 impressions, 1,037 new subscribers. 21 editions since 6 Sept 2025, 12 of them in 2026.
+             # Opportunities: 461 "Deadline:" lines across the 21 editions (263 in 2026, 198 in 2025), shown as 450+.
+             # All time, as last read per edition on 2026-11-05: 13,186 article views and 74,774 impressions.
+             '<div class="y26s-kick">Opening doors for others</div><h2 class="y26s-h"><em>2,239</em> people get our newsletter</h2>'
+             '<p class="y26s-p"><i>Art, XR &amp; Impact Opportunities</i>, written by Ines on LinkedIn since September 2025. '
+             "Every grant, residency and open call we find, checked at the source and given away.</p>"
+             '<div class="y26s-trio">'
+             '<div><b data-n="450" data-suf="+">450+</b><span>opportunities shared</span></div>'
+             '<div><b data-n="13000" data-suf="+">13,000+</b><span>times an edition was read</span></div>'
+             '<div><b data-n="75000" data-suf="+">75,000+</b><span>times it was seen</span></div></div>'
+             '<p class="y26s-p" style="margin-top:22px">This year alone: <b>12 editions</b>, <b>10,886 reads</b>, three times '
+             "as many as last year, and <b>1,037 new subscribers</b>.</p>", wide=True),
+    ]
+    if say:
+        cards.append(card("words",
+             '<div class="y26s-kick">In their own words</div>'
+             f'<h2 class="y26s-h" style="font-size:clamp(22px,3vw,38px);font-family:var(--slab);line-height:1.4">'
+             f'&ldquo;{esc(say["quote"])}&rdquo;</h2>'
+             f'<p class="y26s-p"><b>{esc(say["name"])}</b>{", " + esc(say["role"]) if say.get("role") else ""}</p>', wide=True))
+    cards.append(card("party",
+             '<div class="y26s-kick">One more before midnight</div><h2 class="y26s-h">The Tanit party starts at <em>2 am</em></h2>'
+             '<p class="y26s-p">On 30 December we close the year together. It is 2 am in Washington, 8 am in Tunis and '
+             "4 pm in Tokyo, because our people join from all over the world, Japan included.</p>"
+             '<div class="y26s-trio" style="margin-top:26px">'
+             '<div><b>2 am</b><span>Washington</span></div><div><b>8 am</b><span>Tunis</span></div>'
+             '<div><b>4 pm</b><span>Tokyo</span></div></div>'
+             + nura("Somebody is always awake at Tanit XR. That is the point."), wide=True))
+    cards.append(card("fci",
+             '<div class="y26s-kick">Thank you</div><h2 class="y26s-h">Florida Community Innovation has our <em>back</em></h2>'
+             '<p class="y26s-p">Our fiscal sponsor receives every gift for us, co-hosts our speaker series, backed the '
+             "Unique Mappers with a mini-grant, and shows up on our calls. This year the leadership team also met in "
+             "person, in Tampa.</p>"
+             + nura("They do a lot for us. I wanted that said out loud."), wide=True))
+    cards.append(card("grant",
+             '<div class="y26s-kick">December, Washington</div><div class="y26s-big">$1,000</div>'
+             '<h2 class="y26s-h">Our <em>first grant</em></h2>'
+             '<p class="y26s-p">The Awesome Foundation in Washington, DC funded <b>Scan What Matters</b>, where families '
+             "will bring their own treasures and leave with them scanned in 3D.</p>"
+             + nura("Somebody believed in us first. You could be next."), wide=True))
+    cards.append(card("end",
+             '<div class="y26s-kick">That was 2026</div><h2 class="y26s-h" style="font-size:clamp(40px,7vw,96px)">Help us make <em>2027</em></h2>'
+             '<p class="y26s-p">All of this was done by volunteers, in their evenings. We want to pay the people who do this '
+             "work, and scan what is still at risk. A gift of any size gets us there.</p>"
+             f'<div class="y26s-go"><a class="btn btn-gold" href="{DONATE_URL}">Donate to Tanit XR</a>'
+             '<a class="btn btn-line-light" href="explore.html">Explore in 3D</a>'
+             '<a class="btn btn-line-light" href="volunteer.html">Volunteer</a>'
+             '<button class="btn btn-line-light y26s-share">Share this</button></div>'
+             + nura("Thank you for staying to the end. Scroll down for the whole year, month by month."), wide=True))
+
+    story = (Y26S_CSS + '<div class="y26s" id="y26-story"><div class="y26s-glow"></div>'
+             '<canvas class="y26s-canvas" aria-label="A 3D object you can turn"></canvas>'
+             '<div class="y26s-zoom"><button data-z="in" aria-label="Zoom in">+</button>'
+             '<button data-z="out" aria-label="Zoom out">&minus;</button></div>'
+             '<div class="y26s-top"><div class="y26s-bars"></div><div class="y26s-ctl">'
+             f'<a class="y26s-logo" href="index.html"><img src="{img("tanitxr-logo_red_vertical.png", 258, as_jpeg=False)}" alt="Tanit XR"></a>'
+             f'<div class="y26s-btns"><a class="y26s-give" href="{DONATE_URL}">Donate</a>'
+             '<button class="y26s-prev" aria-label="Back">&#8592;</button>'
+             '<button class="y26s-pause" aria-label="Pause">&#10074;&#10074;</button>'
+             '<button class="y26s-replay" aria-label="Replay">&#8634;</button>'
+             '<button class="y26s-next" aria-label="Next">&#8594;</button></div></div></div>'
+             + "".join(cards) + '<div class="y26s-tap">Tap to continue</div></div>' + Y26S_JS)
+
+    body = story + Y26_CSS + f"""
+<div class="y26">
+<section class="y26-sec" id="y26-numbers"><div class="wrap">
+<div class="y26-kick">2026 in numbers</div>
+<h2 class="y26-h">One year, a hundred volunteers, one phone at a time</h2>
+<div class="y26-nums y26-rise" data-y26="numbers">{nums}</div>
+</div></section>
+
+<section class="y26-sec" style="padding-top:20px"><div class="wrap">
+<div class="y26-kick">Month by month</div>
+<h2 class="y26-h">The year, as we lived it</h2>
+{months}
+</div></section>
+
+<section class="y26-sec y26-light"><div class="wrap">
+<div class="y26-kick">Made by hand</div>
+<h2 class="y26-h">Volunteers who have never been to Tunisia modelled it</h2>
+<p class="y26-lead">Lamps, a tagine, a ceramic plate, succulents, the murex shell that gave Carthage its purple.
+Each one was researched, modelled and given away by a volunteer, for the virtual museum. {n_made} volunteer-made
+pieces so far.</p>
+<div class="y26-made y26-rise" data-y26="made">{made}</div>
+</div></section>
+
+<section class="y26-sec"><div class="wrap"><div class="y26-split y26-rise" data-y26="museum">
+<div><div class="y26-kick">The virtual museum</div>
+<h2 class="y26-h">A museum built by people who met on a Thursday call</h2>
+<p class="y26-lead"><b style="color:#fff">Patrick Molen</b> built the main hall and its kit of arches, fountains,
+pots and palms, 18 pieces in all. <b style="color:#fff">Kristina Reyes</b> furnished a room, down to the rug and
+the stained glass lamp. It is still being built, and you can already walk through it.</p>
+<p style="margin-top:22px"><a class="btn btn-gold" href="museum.html">Visit the museum</a></p></div>
+<img src="{img("museum-courtyard-pool.jpg", 1400)}" alt="The courtyard of the virtual museum, built by Patrick Molen" loading="lazy">
+</div></div></section>
+
+<section class="y26-sec y26-light"><div class="wrap"><div class="y26-split y26-rise" data-y26="opportunities">
+<img src="{img("alyssa-illustration-3.png", 900)}" alt="Illustration by Alyssa George: two hands holding a phone that shows a statue">
+<div><div class="y26-kick">Opening doors for others</div>
+<h2 class="y26-h">We shared every opportunity we found</h2>
+<p class="y26-lead">Every week or two, Ines sends Art, XR &amp; Impact Opportunities: grants, residencies and calls for
+artists and XR creators, with who can apply and what it pays.</p>
+<ul class="y26-list">
+<li><b data-n="10886">10,886</b><span>times the newsletter was read this year, three times as many as last year, across 12 editions</span></li>
+<li><b data-n="2239">2,239</b><span>subscribers, 1,037 of them new in 2026</span></li>
+<li><b data-n="450" data-suf="+">450+</b><span>opportunities shared in the newsletter since it began in September 2025</span></li>
+<li><b data-n="{n_board}">{n_board}</b><span>grants, residencies and calls on the opportunities board, checked every day</span></li>
+</ul>
+<p style="margin-top:22px"><a class="btn btn-line" href="opportunities.html">Open the board</a></p></div>
+</div></div></section>
+
+<section class="y26-sec"><div class="wrap"><div class="y26-split y26-rise" data-y26="reach">
+<div><div class="y26-kick">Who was watching</div>
+<h2 class="y26-h">Tunisia's heritage reached people in 25 countries</h2>
+<ul class="y26-list">
+<li><b data-n="126768">126,768</b><span>times Ines's posts about this work were seen on LinkedIn</span></li>
+<li><b data-n="3231">3,231</b><span>new people followed along this year</span></li>
+<li><b data-n="25" data-suf="+">25+</b><span>countries visited the new website, led by the United States, Tunisia, India, France and the United Kingdom</span></li>
+</ul></div>
+<img src="{img("alyssa-illustration-2.png", 900)}" alt="Illustration by Alyssa George: a globe with people scanning heritage on every continent">
+</div></div></section>
+
+<section class="y26-sec y26-light"><div class="wrap">
+<div class="y26-kick">In their own words</div>
+<h2 class="y26-h">What this year meant to the people in it</h2>
+<div class="y26-says y26-rise" data-y26="words">{words}</div>
+</div></section>
+
+<section class="y26-sec"><div class="wrap">
+<div class="y26-kick">Thank you</div>
+<h2 class="y26-h">The people who made 2026</h2>
+<p class="y26-lead">Tanit XR is these people, and many more on the Thursday call, which met every single week of
+the year, alongside a weekly leadership call. Tap a face to see what each one made.</p>
+<div class="y26-wall y26-rise" data-y26="people">{wall}</div>
+<p class="y26-also">And thank you to <b>Youssef Lakdhar</b> and <b>Melek Said</b> for Neapolis and Oudhna, <b>Mark Jeffcock</b> for teaching Splats
+With Phones, <b>Claire Natanek</b>, <b>Eunjeong Yu</b> and <b>Daniel Gómez</b> for their models, <b>Professor Soo Yon Ryu</b>
+and her students at Washington and Lee, <b>Ahmed Gara</b> and the Forum International des DSI, the <b>Embassy of
+Tunisia</b> and <b>TAYP</b>, the <b>Unique Mappers Network</b>, who are bringing this model to Nigeria, and
+<b>Florida Community Innovation</b>, our fiscal sponsor.</p>
+</div></section>
+
+<section class="y26-end"><div class="wrap y26-rise" data-y26="end">
+<img src="{img("alyssa-illustration-1.png", 800)}" alt="Illustration by Alyssa George: a Carthaginian amphora wearing a graduation cap">
+<div class="y26-kick">That was 2026</div>
+<h2>See you in 2027</h2>
+<div class="y26-recap">
+<div><b>{n_models}</b>models</div><div><b>{n_vol}+</b>people</div><div><b>17</b>gatherings</div>
+<div><b>10</b>cities</div><div><b>12</b>editions</div><div><b>{n_board}</b>opportunities shared</div></div>
+<p>All of this was done by volunteers, in their evenings. We want to pay the people who do this work. A gift of
+any size helps, and there is a place for you here too, whether you scan, model, write, draw or translate.</p>
+<a class="btn btn-gold" href="{DONATE_URL}">Donate to Tanit XR</a> &nbsp;
+<a class="btn btn-line-light" href="volunteer.html">Volunteer with us</a> &nbsp;
+<a class="btn btn-line-light" href="explore.html">Explore in 3D</a>
+<p class="y26-src">Illustrations by Alyssa George. Photographs by Tanit XR volunteers. Where the numbers come from:
+models are the public models on our Sketchfab profile; community is the 108 member accounts in our Slack workspace on 28 December 2026;
+website figures are from GoatCounter, 1 September to 28 December 2026, with no cookies and no personal data;
+LinkedIn figures are the founder's content analytics for the 365 days to 28 December 2026.
+<a href="impact.html">Impact in numbers</a></p>
+</div></section>
+</div>""" + Y26_JS
+    if LANG != "en":
+        # not translated yet: the word-by-word table turns these sentences into a mix of two languages and
+        # the story layout is not mirrored for Arabic, so the French and Arabic sites show the English page
+        body = '<!--notr--><div dir="ltr" lang="en">' + body + "</div><!--/notr-->"
+    page("year-2026.html", "Our 2026", body, active="about.html", transparent=True, trending=False,
+         share_img="sv-IMG_1315.jpg",
+         desc="Tanit XR's 2026 in review: a storm that uncovered Neapolis, an Auggie Awards final, an evening at the "
+              "Embassy of Tunisia, workshops from Oudhna to Washington and Lee, and what 85+ volunteers made.")
 
 
 def build_drop():
@@ -9604,6 +10478,7 @@ def main():
         build_about()
         build_contact()
         build_drop()
+        build_year_2026()
         build_support()
         build_partners()
         build_misc()

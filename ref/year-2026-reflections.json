@@ -1,0 +1,11 @@
+{
+ "_what": "Volunteer reflections for the Our 2026 page (build_year_2026). One entry per person: name, role (optional), quote, approved. Nothing is shown until approved is true, which means the person said yes to being quoted and Ines chose it. Until there are entries here the page shows the public testimonials from ref/testimonials.json instead.",
+ "items": [
+  {
+   "name": "Cam Kania",
+   "role": "Creative Director and Experiential Designer",
+   "quote": "This year I learned a lot about Carthage and how its history still shapes Tunisia today. I also really enjoyed getting to work with all the volunteers that make Tanit XR happen!",
+   "approved": true
+  }
+ ]
+}
