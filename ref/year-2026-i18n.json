@@ -201,6 +201,10 @@
 "ar": "مدينة مهجورة عمرها 2,000 عام في الوطن القبلي",
 "fr": "Une ville fantôme de 2&nbsp;000 ans au cap Bon"
 },
+"A Thursday call": {
+"ar": "مكالمة الخميس",
+"fr": "Un appel du jeudi"
+},
 "A chapel, scanned in our course": {
 "ar": "كنيسة صغيرة، مُسحت في دورتنا",
 "fr": "Une chapelle, scannée pendant notre cours"
@@ -276,6 +280,10 @@
 "A scan from the Splats With Phones course": {
 "ar": "مسح من دورة Splats With Phones",
 "fr": "Un scan du cours Splats With Phones"
+},
+"A scanning workshop, October": {
+"ar": "ورشة مسح، أكتوبر",
+"fr": "Un atelier de scan, en octobre"
 },
 "A storm uncovered Neapolis. Two volunteers were there within days.": {
 "ar": "عاصفة كشفت نيابوليس. ومتطوعان كانا هناك خلال أيام.",
@@ -1371,6 +1379,10 @@
 "ar": "واشنطن، أكتوبر",
 "fr": "Washington, octobre"
 },
+"Washington, where it was won": {
+"ar": "واشنطن، حيث نلنا المنحة",
+"fr": "Washington, où elle a été obtenue"
+},
 "We rebuilt tanitxr.org from scratch in English, French and Arabic, and opened": {
 "ar": "أعدنا بناء tanitxr.org من الصفر بالإنجليزية والفرنسية والعربية، وافتتحنا",
 "fr": "Nous avons refait tanitxr.org de zéro en anglais, en français et en arabe, et ouvert"
@@ -1438,6 +1450,10 @@
 "Youssef Lakdhar, who scanned Neapolis with Melek Said after the storm": {
 "ar": "Youssef Lakdhar، الذي مسح نيابوليس مع Melek Said بعد العاصفة",
 "fr": "Youssef Lakdhar, qui a scanné Neapolis avec Melek Said après la tempête"
+},
+"Youssef Lakdhar, who scanned it": {
+"ar": "Youssef Lakdhar، الذي مسحه",
+"fr": "Youssef Lakdhar, qui l'a scanné"
 },
 "and": {
 "ar": "و",

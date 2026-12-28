@@ -404,7 +404,7 @@ header.site.solid #nav-toggle span,header.site.scrolled #nav-toggle span{backgro
     --scrim:linear-gradient(rgba(11,14,17,.8),rgba(11,14,17,.62) 55%,rgba(11,14,17,.86))}
 }
 .hm-herovid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hm-heroscrim{position:absolute;inset:0;background:linear-gradient(rgba(11,14,17,.72),rgba(11,14,17,.5) 50%,rgba(11,14,17,.82))}
+.hm-heroscrim{position:absolute;inset:0;background:linear-gradient(rgba(11,14,17,.6),rgba(11,14,17,.3) 45%,rgba(11,14,17,.74))}.hm-hero h1,.hm-hero p{text-shadow:0 2px 18px rgba(0,0,0,.55)}
 .hm-herocredit{display:block;margin-top:22px;font-size:12.5px;letter-spacing:.04em;color:rgba(255,255,255,.7)}
 .hero h1{font-size:clamp(44px,7.5vw,84px);margin-bottom:26px}
 .hero p{font-size:17px;color:rgba(255,255,255,.88);max-width:720px;margin:0 auto 34px}
@@ -4748,8 +4748,10 @@ schools, museums and future generations.</p>
 by ruins. Today, we are a global community of volunteers in Tunisia, the U.S., Europe and Africa who meet every week
 to scan, optimize, teach and learn history, mentor students, and publish and present research. We are building a free,
 open archive of Tunisia’s heritage, which we hope will be a model for other underrepresented regions.</p>
-</div></section>
+</div>{people_strip()}</section>
 
+{field_life_block(cloud=True)}
+{pano_block()}
 {weekly_card()}
 <section class="band photo statsband"><div class="bg" style="background-image:url({img('sv-IMG_0511.jpg', 1800)})"></div>
 <div class="wrap">
@@ -4781,7 +4783,6 @@ open archive of Tunisia’s heritage, which we hope will be a model for other un
 <p style="margin-top:34px"><a class="btn btn-line" href="news.html">{term("All news and stories")}</a></p>
 </div></section>
 
-{field_life_block(cloud=True)}
 {reels_block()}
 <section class="band pad"><div class="wrap center" style="max-width:760px">
 <div class="eyebrow">Year in review</div>
@@ -5262,6 +5263,48 @@ def field_life_block(cloud=False):
 .fl-text p{{margin:0 0 20px}}
 @media(max-width:900px){{.fl-grid{{grid-template-columns:1.6fr 1fr}}.fl-text{{grid-column:1/3}}.fl-wide{{aspect-ratio:auto;height:100%}}}}
 </style>"""
+
+
+def people_strip():
+    """The volunteers themselves, straight under the first words of the home page."""
+    shots = [("IMG_1232.jpg", "Walking into El Jem"), ("field-scanning-lion.jpg", "A volunteer, a phone, a statue"),
+             ("aug-PXL_0814_112926.jpg", "Summer in Tunisia"), ("IMG_8391-rotated.jpg", "On the road to a site"),
+             ("y26-thursday-call.jpg", "Every Thursday, on a call"), ("oudhna-dsi-team.jpg", "Phones out at Oudhna")]
+    figs = "".join(f'<figure><img src="{img(n, 800)}" alt="{esc(c)}" loading="lazy"><figcaption>{c}</figcaption></figure>'
+                   for n, c in shots)
+    return f"""<div class="pp-strip">{figs}</div>
+<style>.pp-strip{{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;max-width:1500px;margin:34px auto 0;padding:0 18px}}
+.pp-strip figure{{margin:0;position:relative;border-radius:12px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 10px 26px rgba(0,0,0,.16)}}
+.pp-strip figure:nth-child(even){{transform:translateY(16px)}}
+.pp-strip img{{width:100%;height:100%;object-fit:cover;display:block}}
+.pp-strip figcaption{{position:absolute;left:0;right:0;bottom:0;padding:26px 10px 9px;font-size:13px;font-weight:600;color:#fff;text-align:start;background:linear-gradient(transparent,rgba(0,0,0,.72))}}
+@media(max-width:900px){{.pp-strip{{grid-template-columns:repeat(3,1fr);gap:8px;padding:0 10px}}.pp-strip figure:nth-child(even){{transform:none}}.pp-strip figcaption{{font-size:11.5px;padding:20px 7px 6px}}}}
+</style>"""
+
+
+def pano_block():
+    """Ines's panorama of Dougga at golden hour: it drifts slowly, and a drag or a swipe looks around."""
+    return f"""<section class="pn-sec" aria-label="A panorama of Dougga">
+<div class="pn-view"><img src="{img("dougga-panorama.jpg", 2000)}" alt="The Roman city of Dougga at golden hour, from the Capitol across the forum to the hills" draggable="false"></div>
+<div class="pn-cap"><b>Dougga, golden hour</b><span>Drag to look around</span><i>Photo by Ines Said</i></div></section>
+<style>.pn-sec{{position:relative;background:#161b20}}
+.pn-view{{overflow-x:auto;overflow-y:hidden;cursor:grab;scrollbar-width:none;-webkit-overflow-scrolling:touch}}
+.pn-view::-webkit-scrollbar{{display:none}}.pn-view.pn-drag{{cursor:grabbing}}
+.pn-view img{{display:block;height:min(62vh,520px);width:auto;max-width:none;user-select:none}}
+.pn-cap{{position:absolute;inset-inline-start:22px;bottom:18px;color:#fff;display:flex;flex-direction:column;gap:2px;pointer-events:none;text-shadow:0 2px 12px rgba(0,0,0,.7)}}
+.pn-cap b{{font-family:var(--serif);font-size:24px}}.pn-cap span{{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}}.pn-cap i{{font-size:12.5px;font-style:normal;opacity:.85}}
+@media(max-width:700px){{.pn-view img{{height:46vh}}.pn-cap b{{font-size:19px}}}}
+</style>
+<script>(function(){{document.querySelectorAll('.pn-view').forEach(function(v){{
+var dir=1,hold=false,x0=0,s0=0,seen=false;
+new IntersectionObserver(function(e){{seen=e[0].isIntersecting}}).observe(v);
+function step(){{if(seen&&!hold){{v.scrollLeft+=dir*.4;if(v.scrollLeft<=0)dir=1;if(v.scrollLeft>=v.scrollWidth-v.clientWidth-1)dir=-1}}requestAnimationFrame(step)}}
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)requestAnimationFrame(step);
+v.addEventListener('pointerdown',function(e){{hold=true;x0=e.clientX;s0=v.scrollLeft;v.classList.add('pn-drag')}});
+addEventListener('pointermove',function(e){{if(hold&&e.pointerType==='mouse')v.scrollLeft=s0-(e.clientX-x0)}});
+addEventListener('pointerup',function(){{if(hold){{v.classList.remove('pn-drag');setTimeout(function(){{hold=false}},2500)}}}});
+v.addEventListener('touchstart',function(){{hold=true}},{{passive:true}});v.addEventListener('touchend',function(){{setTimeout(function(){{hold=false}},2500)}},{{passive:true}});
+}})}})();</script>"""
 
 
 REELS = [
@@ -9248,7 +9291,7 @@ header.site{display:none}
 @media(max-width:820px){.y26s-fp{gap:8px;margin-bottom:14px}.y26s-fp img{height:84px;max-width:29vw}.y26s-fp figcaption{font-size:9.5px}.y26s-fp figure{padding:4px 4px 2px}}
 .y26s-bgvid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;z-index:0;pointer-events:none}
 .y26s-slide[data-key=end]::after{content:"";position:absolute;inset:0;background:rgba(10,13,16,.64);z-index:0;pointer-events:none}
-.y26s-slide[data-key=beyond] .y26s-fp img{height:clamp(84px,14vh,120px)}.y26s-slide[data-key=beyond] .y26s-fp{margin-bottom:12px}
+.y26s-slide[data-key=beyond] .y26s-fp img,.y26s-slide[data-key=online] .y26s-fp img,.y26s-slide[data-key=grant] .y26s-fp img,.y26s-slide[data-key=storm] .y26s-fp img{height:clamp(84px,14vh,120px)}.y26s-slide[data-key=storm] .y26s-fp{justify-content:flex-start}@media(max-width:820px){.y26s-slide[data-key=online] .y26s-fp img,.y26s-slide[data-key=grant] .y26s-fp img,.y26s-slide[data-key=storm] .y26s-fp img{height:62px}.y26s-slide[data-key=storm] .y26s-fp,.y26s-slide[data-key=online] .y26s-fp{margin-bottom:6px}.y26s-slide[data-key=storm] .y26s-nura,.y26s-slide[data-key=online] .y26s-nura{display:none}}.y26s-slide[data-key=beyond] .y26s-fp{margin-bottom:12px}
 @media(max-width:820px){.y26s-slide[data-key=beyond] .y26s-fp img{height:54px}.y26s-slide[data-key=beyond] .y26s-fp{margin-bottom:4px}.y26s-slide[data-key=beyond] .y26s-nura{display:none}}
 .y26s-slide .y26s-bgvid~.y26s-text{position:relative;z-index:1}
 .y26s-collage{position:relative;width:min(94%,640px);aspect-ratio:1}
@@ -9825,6 +9868,7 @@ def build_year_2026():
              f'<img class="y26s-cut y26s-cut3" src="{img("y26-sticker-scan-torso.png", 900)}" alt="A volunteer crouching to scan a marble torso with his phone">'
              '</div>'),
         card("storm",
+             fp(("youssef-lakdhar.jpg", "Youssef Lakdhar, who scanned it")) +
              '<div class="y26s-kick">January</div><h2 class="y26s-h">It started with a <em>storm</em></h2>'
              '<p class="y26s-p">Storm Harry stripped the sand off the coast at Nabeul and uncovered parts of ancient '
              "Neapolis. <b>Youssef Lakdhar</b> and <b>Melek Said</b> walked out with their phones and scanned them within days.</p>"
@@ -9887,6 +9931,7 @@ def build_year_2026():
              '<div class="y26s-kick">Where we went</div><h2 class="y26s-h"><em>10</em> cities, 2 continents</h2>'
              f'<ul class="y26s-cities">{cities}</ul>', wide=True),
         card("online",
+             fp(("spotlight-episode.jpg", "Spatial Creator Spotlight"), ("y26-thursday-call.jpg", "A Thursday call")) +
              '<div class="y26s-kick">And everywhere else</div><h2 class="y26s-h">Countless rooms <em>online</em></h2>'
              '<p class="y26s-p">Most of Tanit XR happens on a screen, across a dozen time zones.</p>'
              '<div class="y26s-badges">' + "".join(f"<span><b>{a}</b>{b}</span>" for a, b in [
@@ -10013,6 +10058,7 @@ def build_year_2026():
              '<div class="y26s-go"><a class="btn btn-gold" href="partners.html">Partner with us</a>'
              f'<a class="btn btn-line-light" href="mailto:{EMAIL}">Write to us</a></div>', wide=True))
     cards.append(card("grant",
+             fp(("wl-class-scanning.jpg", "A scanning workshop, October"), ("dc-evening-ines-talk.jpg", "Washington, where it was won")) +
              '<div class="y26s-kick">December, Washington</div><div class="y26s-big">$1,000</div>'
              '<h2 class="y26s-h">Our <em>first grant</em></h2>'
              '<p class="y26s-p">The Awesome Foundation in Washington, DC funded <b>Scan What Matters</b>, where families '

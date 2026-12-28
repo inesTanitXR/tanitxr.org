@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&family=Roboto+Slab:wght@400;500&display=swap" rel="stylesheet">
 <link rel="apple-touch-icon" href="assets/img/cropped-tanitxr-logo-red-vertical-180.png">
-<link rel="stylesheet" href="assets/style.css?v=7b17ed58">
+<link rel="stylesheet" href="assets/style.css?v=ab8b60bd">
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"}}</script>
 </head>
 <body>
@@ -72,8 +72,50 @@ schools, museums and future generations.</p>
 by ruins. Today, we are a global community of volunteers in Tunisia, the U.S., Europe and Africa who meet every week
 to scan, optimize, teach and learn history, mentor students, and publish and present research. We are building a free,
 open archive of Tunisia’s heritage, which we hope will be a model for other underrepresented regions.</p>
-</div></section>
+</div><div class="pp-strip"><figure><img src="assets/img/img-1232-800.webp" alt="Walking into El Jem" loading="lazy"><figcaption>Walking into El Jem</figcaption></figure><figure><img src="assets/img/field-scanning-lion-800.webp" alt="A volunteer, a phone, a statue" loading="lazy"><figcaption>A volunteer, a phone, a statue</figcaption></figure><figure><img src="assets/img/aug-pxl-0814-112926-800.webp" alt="Summer in Tunisia" loading="lazy"><figcaption>Summer in Tunisia</figcaption></figure><figure><img src="assets/img/img-8391-rotated-800.webp" alt="On the road to a site" loading="lazy"><figcaption>On the road to a site</figcaption></figure><figure><img src="assets/img/y26-thursday-call-800.webp" alt="Every Thursday, on a call" loading="lazy"><figcaption>Every Thursday, on a call</figcaption></figure><figure><img src="assets/img/oudhna-dsi-team-800.webp" alt="Phones out at Oudhna" loading="lazy"><figcaption>Phones out at Oudhna</figcaption></figure></div>
+<style>.pp-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;max-width:1500px;margin:34px auto 0;padding:0 18px}
+.pp-strip figure{margin:0;position:relative;border-radius:12px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 10px 26px rgba(0,0,0,.16)}
+.pp-strip figure:nth-child(even){transform:translateY(16px)}
+.pp-strip img{width:100%;height:100%;object-fit:cover;display:block}
+.pp-strip figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 10px 9px;font-size:13px;font-weight:600;color:#fff;text-align:start;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+@media(max-width:900px){.pp-strip{grid-template-columns:repeat(3,1fr);gap:8px;padding:0 10px}.pp-strip figure:nth-child(even){transform:none}.pp-strip figcaption{font-size:11.5px;padding:20px 7px 6px}}
+</style></section>
 
+<section class="pad fl-sec" style="background:var(--cloud)"><div class="wrap"><div class="fl-grid">
+<div class="fl-text"><div class="eyebrow">People first</div>
+<h2 class="sec-title">The places we scan are alive</h2>
+<p>A shepherd walks his flock past the Roman Capitol of Dougga. People still live, work and walk among the stones we scan, and that is who the work is for.</p>
+<p><a class="btn btn-gold" href="volunteer/">Join us in the field</a></p></div>
+<video class="fl-wide" src="assets/video/dougga-shepherd.mp4" poster="assets/img/dougga-shepherd-poster-1400.webp" autoplay muted loop playsinline preload="metadata" aria-label="A shepherd and his sheep walking past the ruins of Dougga"></video>
+<video class="fl-tall" src="assets/video/dougga-walk.mp4" poster="assets/img/dougga-walk-poster-800.webp" autoplay muted loop playsinline preload="metadata" aria-label="Walking through Dougga at golden hour"></video>
+</div></div></section>
+<style>.fl-grid{display:grid;grid-template-columns:1fr 1.45fr .62fr;gap:22px;align-items:center}
+.fl-grid video{width:100%;display:block;border-radius:14px;object-fit:cover;box-shadow:0 14px 34px rgba(0,0,0,.18);background:#161b20}
+.fl-wide{aspect-ratio:16/10}.fl-tall{aspect-ratio:9/16}
+.fl-text p{margin:0 0 20px}
+@media(max-width:900px){.fl-grid{grid-template-columns:1.6fr 1fr}.fl-text{grid-column:1/3}.fl-wide{aspect-ratio:auto;height:100%}}
+</style>
+<section class="pn-sec" aria-label="A panorama of Dougga">
+<div class="pn-view"><img src="assets/img/dougga-panorama-2000.webp" alt="The Roman city of Dougga at golden hour, from the Capitol across the forum to the hills" draggable="false"></div>
+<div class="pn-cap"><b>Dougga, golden hour</b><span>Drag to look around</span><i>Photo by Ines Said</i></div></section>
+<style>.pn-sec{position:relative;background:#161b20}
+.pn-view{overflow-x:auto;overflow-y:hidden;cursor:grab;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.pn-view::-webkit-scrollbar{display:none}.pn-view.pn-drag{cursor:grabbing}
+.pn-view img{display:block;height:min(62vh,520px);width:auto;max-width:none;user-select:none}
+.pn-cap{position:absolute;inset-inline-start:22px;bottom:18px;color:#fff;display:flex;flex-direction:column;gap:2px;pointer-events:none;text-shadow:0 2px 12px rgba(0,0,0,.7)}
+.pn-cap b{font-family:var(--serif);font-size:24px}.pn-cap span{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}.pn-cap i{font-size:12.5px;font-style:normal;opacity:.85}
+@media(max-width:700px){.pn-view img{height:46vh}.pn-cap b{font-size:19px}}
+</style>
+<script>(function(){document.querySelectorAll('.pn-view').forEach(function(v){
+var dir=1,hold=false,x0=0,s0=0,seen=false;
+new IntersectionObserver(function(e){seen=e[0].isIntersecting}).observe(v);
+function step(){if(seen&&!hold){v.scrollLeft+=dir*.4;if(v.scrollLeft<=0)dir=1;if(v.scrollLeft>=v.scrollWidth-v.clientWidth-1)dir=-1}requestAnimationFrame(step)}
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)requestAnimationFrame(step);
+v.addEventListener('pointerdown',function(e){hold=true;x0=e.clientX;s0=v.scrollLeft;v.classList.add('pn-drag')});
+addEventListener('pointermove',function(e){if(hold&&e.pointerType==='mouse')v.scrollLeft=s0-(e.clientX-x0)});
+addEventListener('pointerup',function(){if(hold){v.classList.remove('pn-drag');setTimeout(function(){hold=false},2500)}});
+v.addEventListener('touchstart',function(){hold=true},{passive:true});v.addEventListener('touchend',function(){setTimeout(function(){hold=false},2500)},{passive:true});
+})})();</script>
 <section class="pad weekly"><div class="wrap weekly-wrap"><img src="/assets/img/f976103805dd491c961f707964f12c53-260.webp" alt="" loading="lazy"><div><div class="eyebrow">Object of the week</div><h2 class="sec-title" style="margin:6px 0">Wall Lamp</h2><p class="sec-sub" style="margin:0 0 14px">Made by volunteers. You would walk past a lamp like this without a second look; give it one now.</p><a class="btn btn-gold" href="/explore/#wall-lamp">Explore in 3D</a></div></div></section>
 <section class="band photo statsband"><div class="bg" style="background-image:url(assets/img/sv-img-0511-1800.webp)"></div>
 <div class="wrap">
@@ -105,20 +147,6 @@ open archive of Tunisia’s heritage, which we hope will be a model for other un
 <p style="margin-top:34px"><a class="btn btn-line" href="news/">All news and stories</a></p>
 </div></section>
 
-<section class="pad fl-sec" style="background:var(--cloud)"><div class="wrap"><div class="fl-grid">
-<div class="fl-text"><div class="eyebrow">People first</div>
-<h2 class="sec-title">The places we scan are alive</h2>
-<p>A shepherd walks his flock past the Roman Capitol of Dougga. People still live, work and walk among the stones we scan, and that is who the work is for.</p>
-<p><a class="btn btn-gold" href="volunteer/">Join us in the field</a></p></div>
-<video class="fl-wide" src="assets/video/dougga-shepherd.mp4" poster="assets/img/dougga-shepherd-poster-1400.webp" autoplay muted loop playsinline preload="metadata" aria-label="A shepherd and his sheep walking past the ruins of Dougga"></video>
-<video class="fl-tall" src="assets/video/dougga-walk.mp4" poster="assets/img/dougga-walk-poster-800.webp" autoplay muted loop playsinline preload="metadata" aria-label="Walking through Dougga at golden hour"></video>
-</div></div></section>
-<style>.fl-grid{display:grid;grid-template-columns:1fr 1.45fr .62fr;gap:22px;align-items:center}
-.fl-grid video{width:100%;display:block;border-radius:14px;object-fit:cover;box-shadow:0 14px 34px rgba(0,0,0,.18);background:#161b20}
-.fl-wide{aspect-ratio:16/10}.fl-tall{aspect-ratio:9/16}
-.fl-text p{margin:0 0 20px}
-@media(max-width:900px){.fl-grid{grid-template-columns:1.6fr 1fr}.fl-text{grid-column:1/3}.fl-wide{aspect-ratio:auto;height:100%}}
-</style>
 <section class="pad rl-sec"><div class="wrap center">
 <div class="eyebrow">Watch us in the field</div>
 <h2 class="sec-title">Come scan with us</h2>
@@ -234,7 +262,7 @@ public everywhere.</p>
 <span>© 2026 Tanit XR. All rights reserved.</span>
 <span><a href="privacy/">Privacy Policy</a></span>
 </div></div></footer>
-<script src="assets/site.js?v=7b17ed58"></script>
+<script src="assets/site.js?v=ab8b60bd"></script>
 <script data-goatcounter="https://tanitxr.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
