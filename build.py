@@ -9141,6 +9141,11 @@ header.site{display:none}
 @keyframes y26s-float{50%{transform:translateY(-7px)}}
 .y26s-nura span{background:#fff;color:var(--ink);border-radius:16px 16px 16px 4px;padding:10px 15px;font-size:14.5px;line-height:1.45;max-width:340px;text-align:start}
 .y26s-wide .y26s-nura{justify-content:center}
+.y26s-crew{display:flex;align-items:center;margin:22px 0 4px}
+.y26s-crew img,.y26s-crew span{width:54px;height:54px;border-radius:50%;border:2px solid #0d1216;margin-inline-start:-12px;object-fit:cover;flex:0 0 auto}
+.y26s-crew img:first-child{margin-inline-start:0}
+.y26s-crew span{display:flex;align-items:center;justify-content:center;background:var(--gold);color:#111518;font-weight:700;font-size:14px}
+@media(max-width:820px){.y26s-crew img,.y26s-crew span{width:44px;height:44px}}
 .y26s-faces{overflow:hidden;width:100vw;margin:30px calc(50% - 50vw) 0;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 .y26s-faces div{display:flex;gap:18px;width:max-content;animation:y26s-roll 38s linear infinite}
 .y26s-faces img{width:92px;height:92px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,205,5,.7)}
@@ -9620,6 +9625,9 @@ def build_year_2026():
     def stack(*names):
         return '<div class="y26s-stack">' + "".join(f'<img src="{img(n, 800)}" alt="">' for n in names) + "</div>"
 
+    # a few faces on the very first card: people read faces before they read stone
+    crew = "".join(f'<img src="{img(p["photo"], 300)}" alt="{esc(p["name"])}">'
+                   for p in [q for q in TEAM + COMMUNITY if q.get("photo")][:7])
     faces = "".join(f'<img src="{img(p["photo"], 300)}" alt="{esc(p["name"])}">' for p in TEAM + COMMUNITY if p.get("photo"))
     cities = "".join((f'<li><img src="{img(ph, 600)}" alt="">' if ph else '<li class="y26s-plain">')
                      + f"<span><b>{c}</b>{w}</span></li>" for c, w, ph in [
@@ -9652,6 +9660,7 @@ def build_year_2026():
              '<h1 class="y26s-h" style="font-size:clamp(54px,9vw,128px)">Our <em>2026</em></h1>'
              '<p class="y26s-p">A storm, a stage, an embassy, a classroom, and a hundred people with phones. '
              "Tap to step inside the year.</p>"
+             + f'<div class="y26s-crew">{crew}<span>{n_vol}+</span></div>'
              + nura("I am Nura. I will walk you through it. Tap anywhere, and turn anything that looks solid."),
              model="tanit-stela-tophet-of-salammbo-carthage.glb"),
         card("storm",
