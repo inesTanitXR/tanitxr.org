@@ -10106,7 +10106,7 @@ def build_year_2026():
              '<p class="y26s-p">Every one of these was earned by volunteers.</p>'
              f'<div class="y26s-badges">{badges}</div>', wide=True),
         card("auggie",
-             '<div class="y26s-kick">June, Long Beach</div>'
+             '<div class="y26s-kick">And then, Long Beach</div>'
              '<div class="y26s-aug"><span>Auggie Awards 2026</span><b>Finalist</b><i>Best Societal Impact</i></div>'
              '<p class="y26s-p">The Auggies are the XR industry\'s main awards. This year a community of volunteers '
              "with phones was on the list.</p>"
@@ -10260,9 +10260,10 @@ def build_year_2026():
         # our volunteers in Carthage, filmed by Melek
         bg=f'<video class="y26s-bgvid" src="{vid("tunisia-carthage-bay.mp4")}" poster="{img("tunisia-carthage-bay-poster.jpg", 1400)}" '
            'autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>'))
-    _order = ["cover", "storm", "people", "thursdays", "models", "made", "auggie", "tunisia", "film", "october",
-              "courses", "road", "online", "beyond", "stage", "doors", "words", "party", "fci", "partners",
-              "grant", "gift", "end"]
+    # Ordered as one story, not by date: each card answers the question the one before it leaves.
+    _order = ["cover", "storm", "people", "thursdays", "tunisia", "film", "models", "made", "courses",
+              "beyond", "road", "online", "october", "auggie", "stage", "doors", "words", "party", "fci",
+              "partners", "grant", "gift", "end"]
     cards = [c for c in cards if re.search(r'data-key="(\w+)"', c).group(1) not in ("museum",)]
     _key = lambda c: re.search(r'data-key="(\w+)"', c).group(1)
     _ring = ",".join(M + f for f in ["ornate-tunisian-hanging-lamp.glb", "murex-shell-murex-brandaris.glb", "ceramic-plate.glb",
