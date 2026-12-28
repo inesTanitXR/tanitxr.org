@@ -9234,7 +9234,7 @@ header.site{display:none}
 .y26s-duo img{position:static}.y26s-duo1{height:120px;transform:rotate(-3deg)}.y26s-duo2{width:auto;height:120px;padding:4px;transform:rotate(3deg)}}
 .y26s-use{margin-top:10px;font-size:15px;color:rgba(255,255,255,.72)}
 .y26s-p a{color:var(--gold);text-decoration:underline;text-underline-offset:3px;pointer-events:auto}
-.y26s-q2{margin-top:26px;font-style:italic;max-width:640px;margin-left:auto;margin-right:auto}.y26s-q2n{margin-top:6px;font-size:14px}
+.y26s-qs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:1040px;margin:30px auto 0;text-align:left}.y26s-qs blockquote{margin:0;padding:16px 18px;border:1px solid rgba(255,255,255,.18);border-left:3px solid var(--gold);border-radius:10px;background:rgba(255,255,255,.05);font-size:15px;line-height:1.5;font-style:italic;color:rgba(255,255,255,.9)}.y26s-qs cite{display:block;margin-top:10px;font-style:normal;font-size:12.5px;color:rgba(255,255,255,.7)}.y26s-qs cite b{display:block;color:var(--gold);font-size:13.5px}@media(max-width:820px){.y26s-qs{grid-template-columns:1fr;gap:8px;margin-top:14px}.y26s-qs blockquote{padding:9px 12px;font-size:12.5px;line-height:1.4}.y26s-qs cite{margin-top:4px;font-size:11px}.y26s-qs cite b{display:inline;font-size:11.5px;margin-inline-end:6px}.y26s-slide[data-key=words] .y26s-h{font-size:19px!important}}
 .y26s-tiers b{font-size:24px}.y26s-tiers span{min-width:200px;flex:1 1 220px;max-width:280px}
 @media(max-width:820px){.y26s-tiers span{flex:1 1 100%;max-width:none;display:grid;grid-template-columns:74px 1fr;align-items:center;gap:8px}.y26s-tiers b{font-size:19px}
 .y26s-slide[data-key=partners] .y26s-badges span{font-size:0;padding:7px 11px}.y26s-slide[data-key=partners] .y26s-badges b{font-size:14px}
@@ -9349,7 +9349,7 @@ function show(n){
   s.querySelectorAll('[data-n]').forEach(count);
   const m = s.dataset.model;
   canvas.classList.toggle('y26s-on', !!m);
-  if (m) view(m, s.dataset.cam || '');
+  if (m) view(m, s.dataset.cam || '', s.dataset.around || '');
   stage.querySelector('.y26s-tap').textContent = n === slides.length - 1 ? 'Scroll down for the whole year' : 'Tap to continue';
   if (window.tx) tx('year_2026/story/' + (s.dataset.key || n));
 }
@@ -9409,7 +9409,8 @@ stage.querySelectorAll('.y26s-chips button').forEach(b => b.addEventListener('cl
   b.parentNode.querySelectorAll('button').forEach(x => x.classList.toggle('y26s-sel', x === b));
   const s = b.closest('.y26s-slide'); s.dataset.model = b.dataset.model;
   const c = s.querySelector('.y26s-credit'); if (c) c.textContent = b.dataset.credit;
-  spent = 0; view(b.dataset.model, b.dataset.cam || '');
+  s.dataset.around = b.dataset.cam ? '' : [...b.parentNode.querySelectorAll('button')].filter(x => x !== b && !x.dataset.cam).map(x => x.dataset.model).join(',');
+  spent = 0; view(b.dataset.model, b.dataset.cam || '', s.dataset.around);
 }));
 
 // ---- the object on stage: one renderer, whichever model the card asks for
@@ -9460,7 +9461,7 @@ async function specGloss(gltf, THREE) {
   await Promise.all(jobs);
 }
 
-async function view(url, camHint){
+async function view(url, camHint, around){
   wanted = url;
   let g; try { g = await boot(); } catch (err) { canvas.classList.remove('y26s-on'); return; }
   cache[url] = cache[url] || new Promise((ok, fail) => g.loader.load(url, x => specGloss(x, g.THREE).then(() => ok(x.scene)), undefined, fail));
@@ -9469,12 +9470,25 @@ async function view(url, camHint){
   const T = g.THREE;
   g.holder.clear(); o.position.set(0, 0, 0); o.scale.setScalar(1); o.updateMatrixWorld(true);
   const bb = new T.Box3().setFromObject(o), sz = bb.getSize(new T.Vector3()), mid = bb.getCenter(new T.Vector3());
-  const k = 2 / Math.max(sz.x, sz.y, sz.z, .0001);
+  const ring = (around || '').split(',').filter(Boolean);
+  const k = (ring.length ? 1.5 : 2) / Math.max(sz.x, sz.y, sz.z, .0001);
   o.scale.setScalar(k); o.position.set(-mid.x * k, -mid.y * k, -mid.z * k);
   g.holder.add(o);
   const high = camHint === 'high';
-  g.cam.position.set(high ? 2.6 : 0, high ? 2.4 : .5, high ? 3.2 : 4.6);
+  g.cam.position.set(high ? 2.6 : 0, high ? 2.4 : ring.length ? 2.9 : .5, high ? 3.2 : ring.length ? 8.2 : 4.6);
   g.ctl.target.set(0, 0, 0); g.ctl.update();
+  // the rest of the collection stands in a circle around the piece in the middle
+  ring.forEach((u, i) => {
+    cache[u] = cache[u] || new Promise((ok, fail) => g.loader.load(u, x => specGloss(x, g.THREE).then(() => ok(x.scene)), undefined, fail));
+    cache[u].then(p => {
+      if (wanted !== url || p.parent === g.holder) return;
+      p.position.set(0, 0, 0); p.scale.setScalar(1); p.updateMatrixWorld(true);
+      const b = new T.Box3().setFromObject(p), z = b.getSize(new T.Vector3()), c = b.getCenter(new T.Vector3());
+      const q = .72 / Math.max(z.x, z.y, z.z, .0001), a = i / ring.length * Math.PI * 2 + .45;
+      p.scale.setScalar(q); p.position.set(Math.cos(a) * 1.7 - c.x * q, -.4 - c.y * q, Math.sin(a) * 1.7 - c.z * q);
+      g.holder.add(p);
+    }).catch(() => {});
+  });
 }
 show(0);
 requestAnimationFrame(tick);
@@ -9799,8 +9813,8 @@ def build_year_2026():
         card("cover",
              '<div class="y26s-kick">Tanit XR · our year together</div>'
              '<h1 class="y26s-h" style="font-size:clamp(54px,9vw,128px)">Our <em>2026</em></h1>'
-             '<p class="y26s-p">We are a hundred volunteers who scan Tunisia\'s heritage with our phones and give it '
-             "away free. This was our year: a storm, a stage, an embassy and a classroom. Tap to step inside.</p>"
+             '<p class="y26s-p">This year a hundred of us scanned Tunisia\'s heritage with our phones and gave it '
+             "away free. A storm, a stage, an embassy and a classroom: tap to step inside the year.</p>"
              + nura("I am Nura. I will walk you through it. Tap anywhere, and turn anything that looks solid."),
              # people first: the year opens on the volunteers in the field, the objects come after
              '<div class="y26s-collage">'
@@ -9814,12 +9828,11 @@ def build_year_2026():
              '<div class="y26s-kick">January</div><h2 class="y26s-h">It started with a <em>storm</em></h2>'
              '<p class="y26s-p">Storm Harry stripped the sand off the coast at Nabeul and uncovered parts of ancient '
              "Neapolis. <b>Youssef Lakdhar</b> and <b>Melek Said</b> walked out with their phones and scanned them within days.</p>"
-             '<p class="y26s-p y26s-use">Heritage does not wait. That is why we exist.</p>'
              + nura("This is their scan. Drag it. The sea has covered some of this again."),
              model="neapolis-site-revealed-by-floods-in-tunisia.glb", cam="high"),
         card("models",
              fp(("field-scanning-lion.jpg", "A volunteer, a phone"), ("field-scanning-torso.jpg", "and a statue")) +
-             f'<div class="y26s-kick">What we made, one object at a time</div><div class="y26s-big" data-n="{n_models}">{n_models}</div>'
+             f'<div class="y26s-kick">One object at a time</div><div class="y26s-big" data-n="{n_models}">{n_models}</div>'
              '<h2 class="y26s-h">3D models, free for anyone</h2>'
              '<p class="y26s-p">Statues, stelae, mosaics, capitals. Each one scanned by a volunteer with a phone.</p>'
              '<p class="y26s-p y26s-use">Since September, visitors have looked at them 3,000 times in <a href="explore.html">Explore in 3D</a>.</p>'
@@ -9830,19 +9843,20 @@ def build_year_2026():
              f'<img class="y26s-duo1" src="{img("y26-sticker-carthage.png", 900)}" alt="A volunteer at Byrsa Hill in Carthage">'
              f'<img class="y26s-duo2" src="{img("aug-tunis-lunch.jpg", 800)}" alt="Caroline at a table full of Tunisian dishes in Tunis, in a shirt that says Best Day Ever">'
              '</div>'
-             f'<div class="y26s-kick">Who we are</div><div class="y26s-big" data-n="{n_vol}" data-suf="+">{n_vol}+</div>'
+             f'<div class="y26s-kick">The community</div><div class="y26s-big" data-n="{n_vol}" data-suf="+">{n_vol}+</div>'
              '<h2 class="y26s-h">people in the Tanit XR community</h2>'
              f'<p class="y26s-p">{n_signups} of them raised their hand through our volunteer form this year, '
-             "from Tunis to Tokyo. Some scan, some model, some write, draw or translate. Nobody is paid. "
+             "from Tunis to Tokyo. Some scan, some model, some write, draw or translate. "
              "Everybody chose to be here.</p>"
              '<div class="y26s-go" style="margin-top:18px"><a class="btn btn-gold" href="volunteer.html">Join us</a></div>'
              f'<div class="y26s-faces"><div>{faces}{faces}</div></div>', wide=True),
         card("thursdays",
              '<div class="y26s-kick">Every single week</div><h2 class="y26s-h">Every <em>Thursday</em>, without fail</h2>'
-             '<p class="y26s-p">12 pm Eastern, 5 pm in Tunisia. We share ideas, show what we made that week, '
-             "work on scans together, give each other feedback, and make sure nobody is stuck alone.</p>"
-             '<p class="y26s-p">With the weekly leadership call, that is <b>100+ calls</b> in one year. On 30 December we '
-             "close it with a party: 2 am in Washington, 8 am in Tunis, 4 pm in Tokyo, so everyone can come.</p>"
+             '<p class="y26s-p">12 pm Eastern, 5 pm in Tunisia. We share ideas, give updates on what we made that week, '
+             "work on scans and models together, give each other feedback, and make sure nobody is stuck alone.</p>"
+             '<div class="y26s-pills"><span>Ideas</span><span>Updates</span><span>Working together</span>'
+             "<span>Feedback</span><span>Support</span></div>"
+             '<p class="y26s-p">With the weekly leadership call, that is <b>100+ calls</b> in one year.</p>'
              '<div class="y26s-go" style="justify-content:flex-start;margin-top:14px"><a class="btn btn-line-light" href="volunteer.html">Come to a Thursday call</a></div>'
              + nura("I have never missed one. I live on the website."),
              f'<img class="y26s-callpic" src="{img("y26-thursday-call.jpg", 1400)}" alt="Six of us on a Thursday call in September">'),
@@ -9870,7 +9884,7 @@ def build_year_2026():
              "a room down to the rug.</p>" + nura("One day the scans will hang here. Turn it, then zoom in and step inside."),
              model="patrick-museum-main-hall.glb", cam="high"),
         card("road",
-             '<div class="y26s-kick">Where we showed up</div><h2 class="y26s-h"><em>10</em> cities, 2 continents</h2>'
+             '<div class="y26s-kick">Where we went</div><h2 class="y26s-h"><em>10</em> cities, 2 continents</h2>'
              f'<ul class="y26s-cities">{cities}</ul>', wide=True),
         card("online",
              '<div class="y26s-kick">And everywhere else</div><h2 class="y26s-h">Countless rooms <em>online</em></h2>'
@@ -9940,7 +9954,7 @@ def build_year_2026():
              # Opportunities: 461 "Deadline:" lines across the 21 editions (263 in 2026, 198 in 2025), shown as 450+.
              # All time, as last read per edition on 2026-11-05: 13,186 article views and 74,774 impressions.
              fp(("wl-class-talk.jpg", "Ines, teaching"), ("dc-evening-ines-talk.jpg", "and sharing what she finds")) +
-             '<div class="y26s-kick">We give away more than scans</div><h2 class="y26s-h"><em>2,239</em> people get our newsletter</h2>'
+             '<div class="y26s-kick">Opening doors for others</div><h2 class="y26s-h"><em>2,239</em> people get our newsletter</h2>'
              '<p class="y26s-p"><i>Art, XR &amp; Impact Opportunities</i>, written by Ines on LinkedIn since September 2025. '
              "Every grant, residency and open call we find, checked at the source and given away.</p>"
              '<div class="y26s-trio">'
@@ -9957,9 +9971,15 @@ def build_year_2026():
              f'<h2 class="y26s-h" style="font-size:clamp(22px,3vw,38px);font-family:var(--slab);line-height:1.4">'
              f'&ldquo;{esc(say["quote"])}&rdquo;</h2>'
              f'<p class="y26s-p"><b>{esc(say["name"])}</b>{", " + esc(say["role"]) if say.get("role") else ""}</p>'
-             '<p class="y26s-p y26s-q2">&ldquo;It has been an amazing 6 weeks, and I have very much enjoyed scanning the local '
-             'landscape and heritage and seeing the group\'s own offerings from around the world!&rdquo;</p>'
-             '<p class="y26s-p y26s-q2n"><b>Dee Dee Chainey-Jones</b>, Splats With Phones participant</p>', wide=True))
+             '<div class="y26s-qs">' + "".join(
+                 f'<blockquote>&ldquo;{q}&rdquo;<cite><b>{n}</b>{r}</cite></blockquote>' for q, n, r in [
+                 ("I joined Tanit XR because I didn&rsquo;t want to see our history disappear. Every scan I help with "
+                  "feels like I&rsquo;m protecting a piece of Tunisia for future generations.", "Melek Said", "Regional Manager"),
+                 ("I joined Tanit XR because of the community. I love the people involved.", "Caroline Nickerson, PhD",
+                  "Partnerships &amp; Community"),
+                 ("It&rsquo;s been an amazing 6 weeks, and I&rsquo;ve very much enjoyed scanning the local landscape and "
+                  "heritage and seeing the group&rsquo;s own offerings from around the world!", "Dee Dee Chainey-Jones",
+                  "Splats With Phones participant")]) + "</div>", wide=True))
     cards.append(card("party",
              fp(("y26-thursday-call.jpg", "This is what it looks like")) +
              '<div class="y26s-kick">One more before midnight</div><h2 class="y26s-h">The Tanit party starts at <em>2 am</em></h2>'
@@ -9997,12 +10017,12 @@ def build_year_2026():
              '<h2 class="y26s-h">Our <em>first grant</em></h2>'
              '<p class="y26s-p">The Awesome Foundation in Washington, DC funded <b>Scan What Matters</b>, where families '
              "will bring their own treasures and leave with them scanned in 3D.</p>"
-             '<p class="y26s-p y26s-use">Until then nobody was paid, and the trips, the tools and the hosting came out of '
+             '<p class="y26s-p y26s-use">Until then, the trips, the tools and the hosting came out of '
              "our founders' own pockets.</p>"
              + nura("Somebody believed in us first. You could be next."), wide=True))
     cards.append(card("gift",
              '<div class="y26s-kick">Next year</div><h2 class="y26s-h">What your gift does in <em>2027</em></h2>'
-             '<p class="y26s-p">This is what the work costs, and what a gift makes possible.</p>'
+             ''
              '<div class="y26s-badges y26s-tiers">' + "".join(f"<span><b>{a}</b>{b}</span>" for a, b in [
                  ("$25", "A day of scanning: transport, mobile data and storage"),
                  ("$50", "A month of hosting and software for the free archive"),
@@ -10027,10 +10047,13 @@ def build_year_2026():
         bg=f'<video class="y26s-bgvid" src="{vid("tunisia-carthage-bay.mp4")}" poster="{img("tunisia-carthage-bay-poster.jpg", 1400)}" '
            'autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>'))
     _order = ["cover", "storm", "people", "thursdays", "models", "made", "tunisia", "film", "october",
-              "courses", "road", "online", "beyond", "stage", "doors", "words", "fci", "partners",
+              "courses", "road", "online", "beyond", "stage", "doors", "words", "party", "fci", "partners",
               "grant", "gift", "end"]
-    cards = [c for c in cards if re.search(r'data-key="(\w+)"', c).group(1) not in ("museum", "party")]
+    cards = [c for c in cards if re.search(r'data-key="(\w+)"', c).group(1) not in ("museum",)]
     _key = lambda c: re.search(r'data-key="(\w+)"', c).group(1)
+    _ring = ",".join(M + f for f in ["ornate-tunisian-hanging-lamp.glb", "murex-shell-murex-brandaris.glb", "ceramic-plate.glb",
+        "tunisian-wooden-woven-table-lamp.glb", "lamps-lit.glb", "small-azure-stonecrop-succulent-in-pot.glb", "assorted-succulent-pot.glb"])
+    cards = [c.replace('data-key="made"', f'data-key="made" data-around="{_ring}"', 1) for c in cards]
     _ordered = sorted(cards, key=lambda c: _order.index(_key(c)) if _key(c) in _order else 99)
 
     story = (Y26S_CSS + '<div class="y26s" id="y26-story"><div class="y26s-glow"></div>'

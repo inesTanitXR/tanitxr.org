@@ -3,7 +3,19 @@
 "ar": "&ldquo;30 مسحًا ثلاثي الأبعاد منفصلًا. بيت واحد. 30 دقيقة.&rdquo; هذا ما قالته Salma Ramadan. إنها تعجبني.",
 "fr": "«&nbsp;30 scans 3D distincts. Une maison. 30 minutes.&nbsp;» C'est Salma Ramadan qui l'a dit. Je l'aime bien."
 },
+"&ldquo;I joined Tanit XR because I didn&rsquo;t want to see our history disappear. Every scan I help with feels like I&rsquo;m protecting a piece of Tunisia for future generations.&rdquo;": {
+"ar": "«انضممت إلى Tanit XR لأنني لم أرد أن أرى تاريخنا يختفي. كل مسح أساهم فيه يُشعرني بأنني أحمي قطعة من تونس للأجيال القادمة.»",
+"fr": "« J'ai rejoint Tanit XR parce que je ne voulais pas voir notre histoire disparaître. Chaque scan auquel je participe me donne le sentiment de protéger un morceau de Tunisie pour les générations futures. »"
+},
+"&ldquo;I joined Tanit XR because of the community. I love the people involved.&rdquo;": {
+"ar": "«انضممت إلى Tanit XR من أجل المجتمع. أحب الناس المشاركين فيه.»",
+"fr": "« J'ai rejoint Tanit XR pour la communauté. J'adore les personnes qui en font partie. »"
+},
 "&ldquo;It has been an amazing 6 weeks, and I have very much enjoyed scanning the local landscape and heritage and seeing the group's own offerings from around the world!&rdquo;": {
+"ar": "«كانت 6 أسابيع رائعة، واستمتعت كثيرًا بمسح المشهد والتراث المحليين وبرؤية ما قدّمه أفراد المجموعة من أنحاء العالم!»",
+"fr": "« Ce furent 6 semaines formidables, et j’ai beaucoup aimé scanner le paysage et le patrimoine locaux et découvrir ce que le groupe proposait depuis le monde entier ! »"
+},
+"&ldquo;It&rsquo;s been an amazing 6 weeks, and I&rsquo;ve very much enjoyed scanning the local landscape and heritage and seeing the group&rsquo;s own offerings from around the world!&rdquo;": {
 "ar": "«كانت 6 أسابيع رائعة، واستمتعت كثيرًا بمسح المشهد والتراث المحليين وبرؤية ما قدّمه أفراد المجموعة من أنحاء العالم!»",
 "fr": "« Ce furent 6 semaines formidables, et j’ai beaucoup aimé scanner le paysage et le patrimoine locaux et découvrir ce que le groupe proposait depuis le monde entier ! »"
 },
@@ -114,10 +126,6 @@
 "ar": "12 ظهرًا بتوقيت شرق أمريكا، 5 مساءً في تونس. نتبادل الأفكار، ونعرض ما أنجزناه خلال الأسبوع، ونعمل معًا على المسوح والنماذج، ونتبادل الملاحظات، ونحرص على ألّا يبقى أحد عالقًا وحده.",
 "fr": "Midi, heure de l'Est, 17 h en Tunisie. Nous partageons des idées, racontons ce que nous avons fait dans la semaine, travaillons ensemble sur les scans et les modèles, échangeons des retours, et veillons à ce que personne ne reste bloqué seul."
 },
-"12 pm Eastern, 5 pm in Tunisia. We share ideas, show what we made that week, work on scans together, give each other feedback, and make sure nobody is stuck alone.": {
-"ar": "12 ظهرًا بتوقيت شرق أمريكا، 5 مساءً في تونس. نتبادل الأفكار، ونعرض ما أنجزناه خلال الأسبوع، ونعمل معًا على المسوح، ونتبادل الملاحظات، ونحرص على ألّا يبقى أحد عالقًا وحده.",
-"fr": "Midi, heure de l'Est, 17 h en Tunisie. Nous partageons des idées, montrons ce que nous avons fait dans la semaine, travaillons ensemble sur les scans, échangeons des retours, et veillons à ce que personne ne reste bloqué seul."
-},
 "2 am": {
 "ar": "2 صباحًا",
 "fr": "2 h du matin"
@@ -173,9 +181,9 @@
 "ar": "49 منهم رفعوا أيديهم هذا العام عبر استمارة التطوع، من تونس العاصمة إلى طوكيو.",
 "fr": "49 d'entre elles ont levé la main cette année via notre formulaire de bénévolat, de Tunis à Tokyo."
 },
-"49 of them raised their hand through our volunteer form this year, from Tunis to Tokyo. Some scan, some model, some write, draw or translate. Nobody is paid. Everybody chose to be here.": {
-"ar": "49 منهم رفعوا أيديهم هذا العام عبر استمارة التطوع، من تونس العاصمة إلى طوكيو. منهم من يمسح، ومنهم من يصمّم أو يكتب أو يرسم أو يترجم. لا أحد يتقاضى أجرًا. والجميع هنا باختياره.",
-"fr": "49 d'entre elles ont levé la main cette année via notre formulaire de bénévolat, de Tunis à Tokyo. Certaines scannent, d'autres modélisent, écrivent, dessinent ou traduisent. Personne n'est payé. Tout le monde a choisi d'être là."
+"49 of them raised their hand through our volunteer form this year, from Tunis to Tokyo. Some scan, some model, some write, draw or translate. Everybody chose to be here.": {
+"ar": "49 منهم رفعوا أيديهم هذا العام عبر استمارة التطوع، من تونس العاصمة إلى طوكيو. منهم من يمسح، ومنهم من يصمّم أو يكتب أو يرسم أو يترجم. والجميع هنا باختياره.",
+"fr": "49 d'entre elles ont levé la main cette année via notre formulaire de bénévolat, de Tunis à Tokyo. Certaines scannent, d'autres modélisent, écrivent, dessinent ou traduisent. Tout le monde a choisi d'être là."
 },
 "500+ citizen scientists in Nigeria": {
 "ar": "أكثر من 500 عالم مواطن في نيجيريا",
@@ -587,10 +595,6 @@
 "ar": "ساعدنا لنصنع",
 "fr": "Aidez-nous à construire"
 },
-"Heritage does not wait. That is why we exist.": {
-"ar": "التراث لا ينتظر. ولهذا نحن موجودون.",
-"fr": "Le patrimoine n'attend pas. C'est pour cela que nous existons."
-},
 "I am Nura. I will walk you through it. Tap anywhere, and turn anything that looks solid.": {
 "ar": "أنا نورة. سأرافقك في هذه الجولة. اضغط في أي مكان، وأدِر كل ما يبدو مجسّمًا.",
 "fr": "Je suis Nura. Je vous servirai de guide. Touchez n'importe où, et faites tourner tout ce qui a l'air solide."
@@ -899,7 +903,7 @@
 },
 "Partnerships &amp; Community": {
 "ar": "الشراكات والمجتمع",
-"fr": "Partenariats &amp; communauté"
+"fr": "Partenariats et communauté"
 },
 "Phones out among the ruins of Oudhna": {
 "ar": "الهواتف مرفوعة بين آثار أوذنة",
@@ -951,7 +955,7 @@
 },
 "Regional Manager": {
 "ar": "الإدارة الإقليمية",
-"fr": "Responsable de région"
+"fr": "Responsable régional"
 },
 "Research and Writing": {
 "ar": "البحث والكتابة",
@@ -1251,10 +1255,6 @@
 "ar": "هكذا تبدو لقاءاتنا",
 "fr": "Voilà à quoi ça ressemble"
 },
-"This is what the work costs, and what a gift makes possible.": {
-"ar": "هذه تكلفة العمل، وهذا ما يجعله تبرعك ممكنًا.",
-"fr": "Voici ce que coûte le travail, et ce qu'un don rend possible."
-},
 "This is where I live, so I was at all of them.": {
 "ar": "هنا أسكن أنا، لذلك حضرتها كلها.",
 "fr": "C'est ici que j'habite, alors j'étais à tous."
@@ -1262,6 +1262,10 @@
 "This year I learned a lot about Carthage and how its history still shapes Tunisia today. I also really enjoyed getting to work with all the volunteers that make Tanit XR happen!": {
 "ar": "هذا العام تعلّمت الكثير عن قرطاج وكيف ما زال تاريخها يشكّل تونس اليوم. واستمتعت كثيرًا بالعمل مع كل المتطوعين الذين يجعلون Tanit XR ممكنًا!",
 "fr": "Cette année, j'ai beaucoup appris sur Carthage et sur la façon dont son histoire façonne encore la Tunisie d'aujourd'hui. J'ai aussi beaucoup aimé travailler avec tous les bénévoles qui font vivre Tanit XR&nbsp;!"
+},
+"This year a hundred of us scanned Tunisia's heritage with our phones and gave it away free. A storm, a stage, an embassy and a classroom: tap to step inside the year.": {
+"ar": "هذا العام كنّا نحو مئة شخص نمسح تراث تونس بهواتفنا ونقدّمه مجانًا. عاصفة، ومنصة، وسفارة، وقاعة درس: انقر لتدخل إلى العام.",
+"fr": "Cette année, nous avons été une centaine à scanner le patrimoine tunisien avec nos téléphones et à l'offrir gratuitement. Une tempête, une scène, une ambassade et une salle de classe : touchez pour entrer dans l'année."
 },
 "This year alone:": {
 "ar": "هذا العام وحده:",
@@ -1315,6 +1319,10 @@
 "ar": "حتى ذلك الحين لم يتقاضَ أحد أجرًا، وكانت الرحلات والأدوات والاستضافة من جيوب مؤسسينا.",
 "fr": "Jusque-là, personne n’était payé, et les voyages, les outils et l’hébergement sortaient de la poche de nos fondateurs."
 },
+"Until then, the trips, the tools and the hosting came out of our founders' own pockets.": {
+"ar": "وحتى ذلك الحين، كانت الرحلات والأدوات والاستضافة من جيوب مؤسسينا.",
+"fr": "Jusque-là, les voyages, les outils et l'hébergement étaient payés de la poche de nos fondateurs."
+},
 "Updates": {
 "ar": "مستجدات",
 "fr": "Nouvelles"
@@ -1363,14 +1371,6 @@
 "ar": "واشنطن، أكتوبر",
 "fr": "Washington, octobre"
 },
-"We are a hundred volunteers who scan Tunisia's heritage with our phones and give it away free. This was our year: a storm, a stage, an embassy and a classroom. Tap to step inside.": {
-"ar": "نحن نحو مئة متطوع نمسح تراث تونس بهواتفنا ونقدّمه مجانًا. هذه كانت سنتنا: عاصفة، ومنصة، وسفارة، وقاعة درس. انقر لتدخل.",
-"fr": "Nous sommes une centaine de bénévoles qui scannons le patrimoine tunisien avec nos téléphones et l'offrons gratuitement. Voici notre année : une tempête, une scène, une ambassade et une salle de classe. Touchez pour entrer."
-},
-"We give away more than scans": {
-"ar": "نقدّم أكثر من المسوح",
-"fr": "Nous offrons plus que des scans"
-},
 "We rebuilt tanitxr.org from scratch in English, French and Arabic, and opened": {
 "ar": "أعدنا بناء tanitxr.org من الصفر بالإنجليزية والفرنسية والعربية، وافتتحنا",
 "fr": "Nous avons refait tanitxr.org de zéro en anglais, en français et en arabe, et ouvert"
@@ -1387,17 +1387,9 @@
 "ar": "ماذا عنى هذا العام لمن عاشوه",
 "fr": "Ce que cette année a représenté pour celles et ceux qui l'ont vécue"
 },
-"What we made, one object at a time": {
-"ar": "ما صنعناه، قطعة بعد قطعة",
-"fr": "Ce que nous avons fait, un objet à la fois"
-},
 "What your gift does in": {
 "ar": "ماذا يفعل تبرعك في",
 "fr": "Ce que fait votre don en"
-},
-"Where we showed up": {
-"ar": "أين حضرنا",
-"fr": "Là où nous étions"
 },
 "Where we went": {
 "ar": "أين ذهبنا",
@@ -1406,10 +1398,6 @@
 "Who was watching": {
 "ar": "من كان يتابع",
 "fr": "Qui nous a suivis"
-},
-"Who we are": {
-"ar": "من نحن",
-"fr": "Qui nous sommes"
 },
 "With Florida Community Innovation we opened a": {
 "ar": "مع Florida Community Innovation أطلقنا",
@@ -1634,10 +1622,6 @@
 "in one year.": {
 "ar": "في عام واحد.",
 "fr": "en un an."
-},
-"in one year. On 30 December we close it with a party: 2 am in Washington, 8 am in Tunis, 4 pm in Tokyo, so everyone can come.": {
-"ar": "في عام واحد. وفي 30 ديسمبر نختمه بحفل: 2 صباحًا في واشنطن، 8 صباحًا في تونس العاصمة، 4 مساءً في طوكيو، ليتمكن الجميع من الحضور.",
-"fr": "en un an. Le 30 décembre, nous clôturons l'année par une fête : 2 h du matin à Washington, 8 h à Tunis, 16 h à Tokyo, pour que tout le monde puisse venir."
 },
 "led a scanning workshop in the Roman city of Uthina. People who run information systems for a living learned that the phone in their pocket can record Roman stonework. Then Melek and Youssef spoke with the Tunisian press.": {
 "ar": "قادا ورشة مسح في المدينة الرومانية أوثينا. أشخاص مهنتهم إدارة نظم المعلومات تعلّموا أن الهاتف الذي في جيوبهم قادر على تسجيل الحجارة الرومانية المنحوتة. ثم تحدث Melek و Youssef إلى الصحافة التونسية.",
