@@ -340,6 +340,10 @@
 "ar": "Caroline و Ines و Laura",
 "fr": "Caroline, Ines et Laura"
 },
+"Caroline, Ines and Laura in Tunisia": {
+"ar": "كارولين وإيناس ولورا في تونس",
+"fr": "Caroline, Ines et Laura en Tunisie"
+},
 "Ceramic Plate": {
 "ar": "صحن خزفي"
 },
@@ -683,6 +687,10 @@
 "ar": "في 30 ديسمبر نختم العام معًا. تكون الساعة 2 صباحًا في واشنطن، 8 صباحًا في تونس العاصمة و4 مساءً في طوكيو، لأن أهلنا ينضمون من كل أنحاء العالم، ومنها اليابان.",
 "fr": "Le 30 décembre, nous clôturons l'année ensemble. Il sera 2 h du matin à Washington, 8 h à Tunis et 16 h à Tokyo, car notre communauté se connecte du monde entier, Japon compris."
 },
+"On stage at ETS": {
+"ar": "على المسرح في ETS",
+"fr": "Sur scène à ETS"
+},
 "On stage in Long Beach": {
 "ar": "على المنصّة في لونغ بيتش",
 "fr": "Sur scène à Long Beach"
@@ -721,9 +729,17 @@
 "Oudhna": {
 "ar": "أوذنة"
 },
+"Oudhna, November": {
+"ar": "أوذنة، نوفمبر",
+"fr": "Oudhna, novembre"
+},
 "Our": {
 "ar": "حكاية",
 "fr": "Notre"
+},
+"Our evening at the Embassy of Tunisia": {
+"ar": "أمسيتنا في سفارة تونس",
+"fr": "Notre soirée à l'ambassade de Tunisie"
 },
 "Our fiscal sponsor receives every gift for us, co-hosts our speaker series, backed the Unique Mappers with a mini-grant, and shows up on our calls. This year the leadership team also met in person, in Tampa.": {
 "ar": "راعينا المالي يستلم كل تبرع باسمنا، ويشاركنا تنظيم سلسلة المتحدثين، ودعم Unique Mappers بمنحة صغيرة، ويحضر مكالماتنا. وهذا العام التقى فريق القيادة وجهًا لوجه أيضًا، في تامبا.",
@@ -756,6 +772,10 @@
 "Plate": {
 "ar": "صحن",
 "fr": "Assiette"
+},
+"Pottery shaped by hand, scanned by phone": {
+"ar": "فخار يُشكَّل باليد ويُمسح بالهاتف",
+"fr": "Poterie façonnée à la main, scannée au téléphone"
 },
 "Professor Soo Yon Ryu": {
 "ar": "الأستاذة Soo Yon Ryu",
@@ -828,6 +848,10 @@
 "ar": "نلتقي في 2027",
 "fr": "Rendez-vous en 2027"
 },
+"Sejnane": {
+"ar": "سجنان",
+"fr": "Sejnane"
+},
 "Sejnane pottery": {
 "ar": "فخار سجنان",
 "fr": "des poteries de Sejnane"
@@ -863,6 +887,10 @@
 "ar": "سلسلة المتحدثين",
 "fr": "Cycle de conférences"
 },
+"Standing inside their own scans": {
+"ar": "واقفون داخل مسوحاتهم",
+"fr": "Debout dans leurs propres scans"
+},
 "Statues, stelae, mosaics, capitals. Each one scanned by a volunteer with a phone.": {
 "ar": "تماثيل، ونُصُب، وفسيفساء، وتيجان أعمدة. كل قطعة مسحها متطوع بهاتفه.",
 "fr": "Statues, stèles, mosaïques, chapiteaux. Chacun scanné par un bénévole avec un téléphone."
@@ -875,9 +903,17 @@
 "ar": "الاستراتيجية والدعم الإبداعي",
 "fr": "Stratégie &amp; soutien créatif"
 },
+"Students scan their campus": {
+"ar": "الطلبة يمسحون حرمهم الجامعي",
+"fr": "Les étudiants scannent leur campus"
+},
 "Sudan": {
 "ar": "السودان",
 "fr": "Soudan"
+},
+"Summer": {
+"ar": "الصيف",
+"fr": "Été"
 },
 "Summer and autumn, Tunisia": {
 "ar": "الصيف والخريف، تونس",
@@ -914,6 +950,10 @@
 "Tap to continue": {
 "ar": "اضغط للمتابعة",
 "fr": "Touchez pour continuer"
+},
+"Technology leaders learn to scan Roman stone": {
+"ar": "قادة التكنولوجيا يتعلمون مسح الحجر الروماني",
+"fr": "Des responsables de la tech apprennent à scanner la pierre romaine"
 },
 "Thank you": {
 "ar": "شكرًا",
@@ -966,6 +1006,10 @@
 "The people who made 2026": {
 "ar": "من صنعوا 2026",
 "fr": "Les personnes qui ont fait 2026"
+},
+"The same hour": {
+"ar": "في الساعة نفسها",
+"fr": "La même heure"
 },
 "The same month our paper on community-driven 3D digitization was presented at the": {
 "ar": "وفي الشهر نفسه قُدّمت ورقتنا عن الرقمنة ثلاثية الأبعاد التي يقودها المجتمع في",
@@ -1022,6 +1066,10 @@
 "This year alone:": {
 "ar": "هذا العام وحده:",
 "fr": "Rien que cette année&nbsp;:"
+},
+"Three trips into the": {
+"ar": "ثلاث رحلات إلى",
+"fr": "Trois sorties sur le"
 },
 "Thursday": {
 "ar": "خميس",
@@ -1094,6 +1142,10 @@
 },
 "Washington and Lee University": {
 "ar": "جامعة Washington and Lee"
+},
+"Washington, October": {
+"ar": "واشنطن، أكتوبر",
+"fr": "Washington, octobre"
 },
 "We rebuilt tanitxr.org from scratch in English, French and Arabic, and opened": {
 "ar": "أعدنا بناء tanitxr.org من الصفر بالإنجليزية والفرنسية والعربية، وافتتحنا",
@@ -1234,6 +1286,10 @@
 "embassy": {
 "ar": "سفارة",
 "fr": "ambassade"
+},
+"field": {
+"ar": "الميدان",
+"fr": "terrain"
 },
 "filmed the pottery session and cut it into a short video.": {
 "ar": "صوّرت جلسة الفخار وحوّلتها إلى فيديو قصير.",

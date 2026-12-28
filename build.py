@@ -9145,6 +9145,20 @@ header.site{display:none}
 .y26s-qr:hover{border-color:var(--gold)}
 .y26s-qr svg{width:92px;height:92px;background:#fff;border-radius:6px;display:block}
 @media(max-width:820px){.y26s-qr svg{width:72px;height:72px}.y26s-qr{margin-top:16px}.y26s-slide[data-key=end] .y26s-nura{display:none}}
+.y26s-callpic{width:min(94%,640px);border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.5);transform:rotate(-1.5deg)}
+.y26s-now .y26s-callpic{animation:y26s-pop .8s cubic-bezier(.2,.9,.3,1.2) both}
+@media(max-width:820px){.y26s-callpic{width:100%;max-height:100%;object-fit:contain}}
+.y26s-cap3{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:min(90%,600px)}
+.y26s-cap3 figure{margin:0;position:relative;border-radius:10px;overflow:hidden;background:#1b2126;box-shadow:0 22px 50px rgba(0,0,0,.5);min-height:0}
+.y26s-cap3 figure:first-child{grid-column:1/3}
+.y26s-cap3 img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.y26s-cap3 figure:first-child img{aspect-ratio:16/9}
+.y26s-cap3 figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.9));color:#fff;font-size:13.5px;line-height:1.3;text-align:start}
+.y26s-cap3 figcaption b{display:block;font-family:var(--serif);font-weight:400;font-size:18px;color:var(--gold)}
+.y26s-now .y26s-cap3 figure{animation:y26s-pop .8s cubic-bezier(.2,.9,.3,1.2) both}
+.y26s-now .y26s-cap3 figure:nth-child(2){animation-delay:.18s}.y26s-now .y26s-cap3 figure:nth-child(3){animation-delay:.36s}
+@media(max-width:820px){.y26s-cap3{width:100%;height:100%;gap:6px;grid-template-rows:1.1fr 1fr}.y26s-cap3 img,.y26s-cap3 figure:first-child img{aspect-ratio:auto}
+.y26s-cap3 figcaption{font-size:11px;padding:18px 8px 6px}.y26s-cap3 figcaption b{font-size:14px}}
 .y26s-collage{position:relative;width:min(94%,640px);aspect-ratio:1}
 .y26s-collage img{position:absolute;display:block}
 .y26s-pol{width:47%;aspect-ratio:4/3;object-fit:cover;border:8px solid #fff;border-bottom-width:26px;border-radius:3px;box-shadow:0 22px 50px rgba(0,0,0,.55)}
@@ -9451,7 +9465,7 @@ def _y26_localize(body, lang):
         # the stage keeps its left-to-right mechanics (bars, arrows, the object you turn); the words
         # read right to left, and Arabic letters must never be spaced apart
         out = ("<style>.y26s{direction:ltr}.y26s-text{direction:rtl}"
-               ".y26s-slide:not(.y26s-wide) .y26s-text{text-align:right}"
+               ".y26s-slide:not(.y26s-wide) .y26s-text{text-align:right}.y26s-cap3 figcaption{direction:rtl}"
                ".y26s-slide:not(.y26s-wide) .y26s-go{justify-content:flex-start}"
                ".y26s *,.y26 *{letter-spacing:0 !important}.y26s-faces,.y26s-faces>div{direction:ltr}</style>" + out)
     return out
@@ -9637,6 +9651,13 @@ def build_year_2026():
     def shot(name, alt, land=False):
         return f'<img class="y26s-photo{" y26s-land" if land else ""}" src="{img(name, 1100)}" alt="{esc(alt)}">'
 
+    def trio(*items):
+        # three photos shown whole, each saying where it is and what is happening: the stacked
+        # version overlapped so much that nobody could tell what the photos were of
+        return '<div class="y26s-cap3">' + "".join(
+            f'<figure><img src="{img(n, 1000)}" alt="{esc(a + ": " + b)}"><figcaption><b>{a}</b>{b}</figcaption></figure>'
+            for n, a, b in items) + "</div>"
+
     def stack(*names):
         return '<div class="y26s-stack">' + "".join(f'<img src="{img(n, 800)}" alt="">' for n in names) + "</div>"
 
@@ -9651,7 +9672,7 @@ def build_year_2026():
         ("Miami", "Miami XR, a lightning talk", "sv-IMG_8547.jpg"),
         ("Atlanta", "ImmerseGT at Georgia Tech", "IMG_6912.jpg"),
         ("El Jem", "Our paper, in three languages", "el-jem.jpg"),
-        ("San Antonio", "A word about us at ETS", None),
+        ("San Antonio", "On stage at ETS", "ets-2026-ines-stage.jpg"),
         ("Long Beach", "AWE USA and the Auggies", "ines-byrsa-column.jpg"),
         ("Gainesville", "CityCamp Hack Day", "img_4606-copy.jpg"),
         ("Washington", "The Embassy of Tunisia", "dc-evening-ines-talk.jpg"),
@@ -9711,7 +9732,7 @@ def build_year_2026():
              "<span>Feedback</span><span>Support</span></div>"
              '<p class="y26s-p">With the weekly leadership call, that is <b>100+ calls</b> in one year.</p>'
              + nura("I have never missed one. I live on the website."),
-             shot("sv-IMG_1315.jpg", "The team in Tunisia")),
+             f'<img class="y26s-callpic" src="{img("y26-thursday-call.jpg", 1400)}" alt="Six of us on a Thursday call in September">'),
         card("made",
              '<div class="y26s-kick">Made by hand</div><h2 class="y26s-h">They modelled a country they have <em>never visited</em></h2>'
              f'<p class="y26s-p">{n_made} pieces researched, modelled and given away by volunteers. Pick one.</p>'
@@ -9753,13 +9774,17 @@ def build_year_2026():
              "collection. Four days later, students at Washington and Lee scanned their campus and stood inside their "
              "own scans before the hour was over.</p>"
              '<div class="y26s-go" style="justify-content:flex-start"><a class="btn btn-line-light" href="explore.html">See their scans</a></div>',
-             stack("dc-evening-ines-talk.jpg", "wl-class-scanning.jpg", "wl-class-student-vr.jpg")),
+             trio(("dc-evening-group.png", "Washington, October", "Our evening at the Embassy of Tunisia"),
+                  ("wl-class-scanning.jpg", "Washington and Lee", "Students scan their campus"),
+                  ("wl-class-student-vr.jpg", "The same hour", "Standing inside their own scans"))),
         card("tunisia",
-             '<div class="y26s-kick">Summer and autumn, Tunisia</div><h2 class="y26s-h">Sejnane pottery, Kerkouane, <em>Oudhna</em></h2>'
+             '<div class="y26s-kick">Summer and autumn, Tunisia</div><h2 class="y26s-h">Three trips into the <em>field</em></h2>'
              '<p class="y26s-p"><b>Dr. Laura Harrison</b> and <b>Caroline</b> scanned pottery still shaped by hand in the '
              "north. In November <b>Melek Said</b> and <b>Youssef</b> taught a forum of technology leaders to scan "
              "Roman stone.</p>",
-             stack("aug-PXL_0814_112926.jpg", "oudhna-dsi-team.jpg", "sejnane-pottery.jpg")),
+             trio(("oudhna-dsi-amphitheatre.jpg", "Oudhna, November", "Technology leaders learn to scan Roman stone"),
+                  ("aug-PXL_0814_112926.jpg", "Summer", "Caroline, Ines and Laura in Tunisia"),
+                  ("sejnane-pottery.jpg", "Sejnane", "Pottery shaped by hand, scanned by phone"))),
         card("courses",
              '<div class="y26s-kick">We taught</div><h2 class="y26s-h"><em>2</em> courses, 12 weeks, phones only</h2>'
              '<p class="y26s-p"><b>Mark Jeffcock</b> taught Photogrammetry with Phones in winter and Splats With Phones '
