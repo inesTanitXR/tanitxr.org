@@ -213,6 +213,10 @@
 "ar": "مكالمة الخميس",
 "fr": "Un appel du jeudi"
 },
+"A break in the shade": {
+"ar": "استراحة في الظل",
+"fr": "Une pause à l'ombre"
+},
 "A chapel, scanned in our course": {
 "ar": "كنيسة صغيرة، مُسحت في دورتنا",
 "fr": "Une chapelle, scannée pendant notre cours"
@@ -465,6 +469,10 @@
 "Boston": {
 "ar": "بوسطن"
 },
+"Boston, January": {
+"ar": "بوسطن، يناير",
+"fr": "Boston, janvier"
+},
 "Boston, Miami, Atlanta, El Jem, San Antonio, Long Beach, Gainesville, Washington, Lexington, Oudhna": {
 "ar": "بوسطن، ميامي، أتلانتا، الجم، سان أنطونيو، لونغ بيتش، غينزفيل، واشنطن، ليكسينغتون، أوذنة"
 },
@@ -667,6 +675,10 @@
 "ar": "أنا نورة. سأرافقك في هذه الجولة. اضغط في أي مكان، وأدِر كل ما يبدو مجسّمًا.",
 "fr": "Je suis Nura. Je vous servirai de guide. Touchez n'importe où, et faites tourner tout ce qui a l'air solide."
 },
+"I do not feel the weather. I respect the ones who do.": {
+"ar": "أنا لا أشعر بالطقس. أحترم من يشعرون به.",
+"fr": "Je ne sens pas la météo. Je respecte ceux qui la sentent."
+},
 "I have never missed one. I live on the website.": {
 "ar": "لم أتغيّب عن أي واحدة منها. فأنا أسكن في الموقع.",
 "fr": "Je n'en ai jamais manqué un seul. J'habite sur le site."
@@ -698,6 +710,10 @@
 "Impact in numbers": {
 "ar": "الأثر بالأرقام",
 "fr": "L'impact en chiffres"
+},
+"In January, Dr. Caroline Nickerson pulled a suitcase through the Boston snow to get to Reality Hack. In summer in Tunisia it got so hot that the only sensible thing left was to sit down in the shade.": {
+"ar": "في يناير، Dr. Caroline Nickerson وحقيبة سفر وسط ثلوج بوسطن، في الطريق إلى Reality Hack. وفي صيف تونس اشتد الحر حتى لم يبق شيء معقول سوى الجلوس في الظل.",
+"fr": "En janvier, Dr. Caroline Nickerson a tiré une valise dans la neige de Boston pour rejoindre Reality Hack. En été en Tunisie, il a fait si chaud que la seule chose raisonnable était de s'asseoir à l'ombre."
 },
 "In their own words": {
 "ar": "بكلماتهم",
@@ -915,6 +931,10 @@
 "ar": "على المنصّة في لونغ بيتش",
 "fr": "Sur scène à Long Beach"
 },
+"On the way to Reality Hack": {
+"ar": "في الطريق إلى Reality Hack",
+"fr": "En route pour Reality Hack"
+},
 "One day the scans will hang here. Turn it, then zoom in and step inside.": {
 "ar": "يومًا ما ستُعرض المسوح هنا. أدِره، ثم قرّب وادخل.",
 "fr": "Un jour, les scans seront exposés ici. Faites-le tourner, puis zoomez et entrez."
@@ -1126,6 +1146,10 @@
 },
 "Small Azure Stonecrop Succulent in Pot": {
 "ar": "نبتة عصارية صغيرة من السيدوم الأزرق في أصيص"
+},
+"Snow or heat,": {
+"ar": "ثلج أو حر،",
+"fr": "Neige ou chaleur,"
 },
 "Somebody believed in us first. You could be next.": {
 "ar": "هناك من آمن بنا أولًا. قد تكون أنت التالي.",
@@ -1343,6 +1367,10 @@
 "ar": "ثم هدية تختم العام:",
 "fr": "Puis un cadeau pour finir l'année&nbsp;: la fondation"
 },
+"Then we got up and carried on.": {
+"ar": "ثم نهضنا وواصلنا.",
+"fr": "Puis nous nous sommes relevés et nous avons continué."
+},
 "They do a lot for us. I wanted that said out loud.": {
 "ar": "يفعلون الكثير من أجلنا. أردتُ أن يُقال ذلك بصوت عالٍ.",
 "fr": "Ils font beaucoup pour nous. Je tenais à le dire tout haut."
@@ -1399,6 +1427,10 @@
 "Tunisia's heritage reached people in 25 countries": {
 "ar": "تراث تونس وصل إلى أشخاص في 25 بلدًا",
 "fr": "Le patrimoine tunisien a touché des personnes dans 25 pays"
+},
+"Tunisia, summer": {
+"ar": "تونس، الصيف",
+"fr": "Tunisie, été"
 },
 "Tunisian Wooden Woven Table Lamp": {
 "ar": "مصباح طاولة تونسي من الخشب المنسوج"
@@ -1498,6 +1530,10 @@
 "What your gift does in": {
 "ar": "ماذا يفعل تبرعك في",
 "fr": "Ce que fait votre don en"
+},
+"Whatever the weather": {
+"ar": "مهما كان الطقس",
+"fr": "Par tous les temps"
 },
 "Where we went": {
 "ar": "أين ذهبنا",
@@ -1894,6 +1930,10 @@
 "walked out with their phones and scanned them within days.": {
 "ar": "خرجا بهاتفيهما ومسحاها خلال أيام.",
 "fr": "ont pris leurs téléphones et les ont scannées en quelques jours."
+},
+"we show up": {
+"ar": "نحن حاضرون",
+"fr": "nous sommes là"
 },
 "went out with their phones and recorded the newly revealed ruins in 3D before the sea could take them back.": {
 "ar": "خرجا بهاتفيهما وسجّلا الآثار المكشوفة حديثًا بتقنية 3D قبل أن يستعيدها البحر.",

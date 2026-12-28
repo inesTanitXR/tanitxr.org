@@ -9380,6 +9380,8 @@ header.site{display:none}
 .y26s-cap3{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:min(90%,600px)}
 .y26s-cap3 figure{margin:0;position:relative;border-radius:10px;overflow:hidden;background:#1b2126;box-shadow:0 22px 50px rgba(0,0,0,.5);min-height:0}
 .y26s-cap3 figure:first-child{grid-column:1/3}
+.y26s-wx{width:min(92%,560px)!important}.y26s-wx figure:first-child{grid-column:auto}.y26s-wx figure img{aspect-ratio:auto!important;height:min(58vh,480px)!important}.y26s-wx figure:last-child img{object-position:50% 62%}
+@media(max-width:820px){.y26s-wx{width:100%!important;grid-template-rows:1fr!important}.y26s-wx figure img{height:100%!important}.y26s-wx figure:first-child img{object-position:50% 60%}.y26s-wx figure:last-child img{object-position:50% 66%}}
 .y26s-cap3 img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
 .y26s-cap3 figure:first-child img{aspect-ratio:16/9}
 .y26s-cap3 figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.9));color:#fff;font-size:13.5px;line-height:1.3;text-align:start}
@@ -10062,6 +10064,14 @@ def build_year_2026():
              '<div class="y26s-go" style="justify-content:flex-start;margin-top:14px"><a class="btn btn-line-light" href="volunteer.html">Come to a Thursday call</a></div>'
              + nura("I have never missed one. I live on the website."),
              f'<img class="y26s-callpic" src="{img("y26-thursday-call.jpg", 1400)}" alt="Six of us on a Thursday call in September">'),
+        card("weather",
+             '<div class="y26s-kick">Whatever the weather</div><h2 class="y26s-h">Snow or heat, <em>we show up</em></h2>'
+             '<p class="y26s-p">In January, Dr. Caroline Nickerson pulled a suitcase through the Boston snow to get to Reality Hack. '
+             "In summer in Tunisia it got so hot that the only sensible thing left was to sit down in the shade.</p>"
+             '<p class="y26s-p y26s-use">Then we got up and carried on.</p>'
+             + nura("I do not feel the weather. I respect the ones who do."),
+             trio(("reality-hack-boston-snow-walk.jpg", "Boston, January", "On the way to Reality Hack"),
+                  ("tunisia-summer-heat-break.jpg", "Tunisia, summer", "A break in the shade")).replace("y26s-cap3", "y26s-cap3 y26s-wx", 1)),
         card("made",
              '<div class="y26s-kick">Made by hand</div><h2 class="y26s-h">They modelled a country they have <em>never visited</em></h2>'
              f'<p class="y26s-p">{n_made} pieces researched, modelled and given away by volunteers, for a virtual museum '
@@ -10263,7 +10273,7 @@ def build_year_2026():
            'autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>'))
     # Ordered as one story, not by date: each card answers the question the one before it leaves.
     _order = ["cover", "storm", "people", "thursdays", "tunisia", "film", "models", "made", "courses",
-              "beyond", "road", "online", "october", "auggie", "stage", "doors", "words", "party", "fci",
+              "beyond", "road", "weather", "online", "october", "auggie", "stage", "doors", "words", "party", "fci",
               "partners", "grant", "gift", "end"]
     cards = [c for c in cards if re.search(r'data-key="(\w+)"', c).group(1) not in ("museum",)]
     _key = lambda c: re.search(r'data-key="(\w+)"', c).group(1)
