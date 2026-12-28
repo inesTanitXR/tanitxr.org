@@ -5989,6 +5989,7 @@ def build_walk():
             cg.sort(key=lambda g: g.get("date", ""))
             rooms.append((sh.get("label") or "Workshop scans",
                           sh.get("sub") or "Scanned by the people in the room", cg, None))
+    rooms += late_rooms
     for label, sub, preset, artist in rooms:
         group = preset if preset is not None else by_room.get(label)
         if not group:
@@ -9336,6 +9337,7 @@ header.site{display:none}
 .y26s-slide[data-key=partners] .y26s-badges span{font-size:0;padding:7px 11px}.y26s-slide[data-key=partners] .y26s-badges b{font-size:14px}
 .y26s-slide[data-key=partners] .y26s-go .btn-line-light,.y26s-slide[data-key=thursdays] .y26s-go{display:none}.y26s-slide[data-key=made] .y26s-chips{gap:6px;margin-top:12px}.y26s-slide[data-key=made] .y26s-chips button{padding:6px 11px;font-size:12.5px}.y26s-slide[data-key=made] .y26s-credit{margin-top:8px}.y26s-slide[data-key=partners] .y26s-badges{margin-top:14px;gap:7px}.y26s-slide[data-key=models] .y26s-fp img{height:46px}.y26s-slide[data-key=models] .y26s-fp figcaption,.y26s-slide[data-key=models] .y26s-credit,.y26s-slide[data-key=courses] .y26s-use{display:none}.y26s-slide[data-key=models] .y26s-fp{margin-bottom:6px}.y26s-use{font-size:13.5px;margin-top:6px}.y26s-q2{font-size:14px;margin-top:16px}}
 .y26s-film{width:100%;max-height:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.55);background:#161b20}
+.y26s-bgaug{object-position:50% 60%;filter:brightness(.42)}
 .y26s-aug{display:flex;flex-direction:column;align-items:center;gap:6px;margin:14px 0 18px}.y26s-aug span{font-size:clamp(15px,2vw,22px);letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.85)}.y26s-aug b{font-family:var(--serif);font-weight:400;font-size:clamp(60px,min(15vw,18vh),200px);line-height:.95;color:var(--gold)}.y26s-aug i{font-family:var(--serif);font-size:clamp(22px,3.4vw,46px);color:#fff;border-top:1px solid rgba(255,206,0,.5);border-bottom:1px solid rgba(255,206,0,.5);padding:8px 26px;margin-top:8px}
 .y26s-fp{display:flex;justify-content:center;align-items:flex-start;gap:18px;margin:0 0 22px}
 .y26s-fp figure{margin:0;background:#fff;padding:6px 6px 4px;border-radius:3px;box-shadow:0 14px 26px rgba(0,0,0,.5);transform:rotate(-2.5deg)}
@@ -9420,6 +9422,8 @@ header.site{display:none}
  .y26s-slide[data-key=models] .y26s-fp{margin-bottom:8px}.y26s-slide[data-key=models] .y26s-fp img{height:64px}
 }
 .y26s.y26s-lock{touch-action:none}
+.y26s-tap.y26s-tap-end{pointer-events:auto;cursor:pointer;left:50%;right:auto;transform:translateX(-50%);background:var(--gold);color:#111518;font-weight:700;padding:11px 20px;border-radius:999px;bottom:12px;white-space:nowrap;box-shadow:0 8px 22px rgba(0,0,0,.5)}
+.y26s-tap.y26s-tap-end::after{content:" \\2193"}
 @media (prefers-reduced-motion:reduce){.y26s *{animation:none!important}}
 </style>"""
 
@@ -9455,7 +9459,8 @@ function show(n){
   stage.classList.toggle('y26s-lock', n < slides.length - 1);
   // The tap line steps aside when a card's words reach down to it.
   setTimeout(() => { const tx_ = s.querySelector('.y26s-text'), tap = stage.querySelector('.y26s-tap');
-    if (tx_ && tap) tap.style.opacity = tx_.getBoundingClientRect().bottom > tap.getBoundingClientRect().top - 6 ? 0 : ''; }, 700);
+    const end = n === slides.length - 1; tap.classList.toggle('y26s-tap-end', end);
+    if (tx_ && tap) tap.style.opacity = !end && tx_.getBoundingClientRect().bottom > tap.getBoundingClientRect().top - 6 ? 0 : ''; }, 700);
   if (window.tx) tx('year_2026/story/' + (s.dataset.key || n));
 }
 function tick(t){
@@ -9503,6 +9508,7 @@ addEventListener('keydown', e => {
 stage.querySelector('.y26s-pause').addEventListener('click', e => { paused = !paused; e.currentTarget.textContent = paused ? '\\u25B6' : '\\u275A\\u275A'; });
 stage.querySelector('.y26s-prev').addEventListener('click', () => show(at - 1));
 stage.querySelector('.y26s-next').addEventListener('click', () => show(at + 1));
+stage.querySelector('.y26s-tap').addEventListener('click', e => { e.stopPropagation(); scrollTo({top: stage.getBoundingClientRect().bottom + scrollY, behavior: 'smooth'}); });
 stage.querySelectorAll('.y26s-replay').forEach(b => b.addEventListener('click', () => show(0)));
 // What we learn for next year: which button on which card gets pressed, who finishes, who replays,
 // and how long people stay. Each is one counted event, with no personal data.
@@ -10040,7 +10046,8 @@ def build_year_2026():
              "with phones was on the list.</p>"
              '<p class="y26s-p y26s-use">The same week at AWE USA, <b>Ines Said</b> and <b>Margarita Johnson</b> gave the talk '
              "<i>From Scans to XR</i>, and Kent Bye recorded <b>Voices of VR #1728</b> with Ines.</p>"
-             f'<div class="y26s-go"><a class="btn btn-line-light" href="{PRESS[0]["u"]}">See the finalists</a></div>', wide=True),
+             f'<div class="y26s-go"><a class="btn btn-line-light" href="{PRESS[0]["u"]}">See the finalists</a></div>', wide=True,
+             bg=f'<img class="y26s-bgvid y26s-bgaug" src="{img("auggie-awards-2026-room.jpg", 1800)}" alt="Ines Said in the audience at the Auggie Awards, the stage screens behind her">'),
         card("october",
              '<div class="y26s-kick">October</div><h2 class="y26s-h">An <em>embassy</em> and a classroom</h2>'
              '<p class="y26s-p">At the Embassy of Tunisia in Washington, guests put on headsets and stood inside the '
