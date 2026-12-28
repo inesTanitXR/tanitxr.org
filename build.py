@@ -9145,6 +9145,17 @@ header.site{display:none}
 .y26s-qr:hover{border-color:var(--gold)}
 .y26s-qr svg{width:92px;height:92px;background:#fff;border-radius:6px;display:block}
 @media(max-width:820px){.y26s-qr svg{width:72px;height:72px}.y26s-qr{margin-top:16px}.y26s-slide[data-key=end] .y26s-nura{display:none}}
+.y26s-collage{position:relative;width:min(94%,640px);aspect-ratio:1}
+.y26s-collage img{position:absolute;display:block}
+.y26s-pol{width:47%;aspect-ratio:4/3;object-fit:cover;border:8px solid #fff;border-bottom-width:26px;border-radius:3px;box-shadow:0 22px 50px rgba(0,0,0,.55)}
+.y26s-pol1{left:0;top:3%;transform:rotate(-6deg)}
+.y26s-pol2{right:1%;top:0;transform:rotate(5deg);aspect-ratio:1}
+.y26s-cut{filter:drop-shadow(0 18px 26px rgba(0,0,0,.55))}
+.y26s-cut1{left:2%;bottom:0;height:64%}
+.y26s-cut2{right:6%;bottom:0;height:64%}
+.y26s-now .y26s-collage img{animation:y26s-pop .8s cubic-bezier(.2,.9,.3,1.2) both}
+.y26s-now .y26s-pol2{animation-delay:.15s}.y26s-now .y26s-cut1{animation-delay:.3s}.y26s-now .y26s-cut2{animation-delay:.45s}
+@media(max-width:820px){.y26s-collage{height:100%;width:auto;max-width:100%}.y26s-pol{border-width:5px;border-bottom-width:16px}}
 .y26s-crew{display:flex;align-items:center;margin:22px 0 4px}
 .y26s-crew img,.y26s-crew span{width:54px;height:54px;border-radius:50%;border:2px solid #0d1216;margin-inline-start:-12px;object-fit:cover;flex:0 0 auto}
 .y26s-crew img:first-child{margin-inline-start:0}
@@ -9665,9 +9676,14 @@ def build_year_2026():
              '<h1 class="y26s-h" style="font-size:clamp(54px,9vw,128px)">Our <em>2026</em></h1>'
              '<p class="y26s-p">A storm, a stage, an embassy, a classroom, and a hundred people with phones. '
              "Tap to step inside the year.</p>"
-             + f'<div class="y26s-crew">{crew}<span>{n_vol}+</span></div>'
              + nura("I am Nura. I will walk you through it. Tap anywhere, and turn anything that looks solid."),
-             model="tanit-stela-tophet-of-salammbo-carthage.glb"),
+             # people first: the year opens on the volunteers in the field, the objects come after
+             '<div class="y26s-collage">'
+             f'<img class="y26s-pol y26s-pol1" src="{img("IMG_1232.jpg", 800)}" alt="Volunteers walking through the amphitheatre of El Jem">'
+             f'<img class="y26s-pol y26s-pol2" src="{img("IMG_8391-rotated.jpg", 800)}" alt="Volunteers in the car on the way to a site">'
+             f'<img class="y26s-cut y26s-cut1" src="{img("y26-sticker-scan-statue.png", 900)}" alt="A volunteer scanning a Roman statue with her phone">'
+             f'<img class="y26s-cut y26s-cut2" src="{img("y26-sticker-scan-columns.png", 900)}" alt="A volunteer holding up the phone she scans with">'
+             '</div>'),
         card("storm",
              '<div class="y26s-kick">January</div><h2 class="y26s-h">It started with a <em>storm</em></h2>'
              '<p class="y26s-p">Storm Harry stripped the sand off the coast at Nabeul and uncovered parts of ancient '
