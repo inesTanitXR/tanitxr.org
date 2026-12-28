@@ -4858,7 +4858,6 @@ mentor students, attend events together, and share Tunisian culture with people 
 Everything we make is free and open.</p></div>
 {community_mosaic()}
 </div></section>
-{tunisia_team_block(cloud=True)}
 {field_life_block(cloud=False)}
 
 <section class="pad" style="background:var(--cloud)"><div class="wrap">
@@ -6730,6 +6729,17 @@ MANUAL_CONTRIB = {  # work Sketchfab can't record, confirmed by Ines
     "melek-said": [
         ("spoke", "At the El Jem conference in person, April 2026", "el-jem-conference.html", None, "el-jem.jpg"),
         ("built", "Photogrammetry scans of artifacts in the collection", "archive.html", None, "sv-IMG_4213.jpg"),
+        ("scanned", "Neapolis, scanned with Youssef Lakdhar days after Storm Harry",
+         "news/storm-harry-neapolis-and-a-digital-moment-of-preservation.html", None, "oudhna-dsi-team.jpg"),
+        ("spoke", "A phone scanning workshop at Oudhna, with Youssef Lakdhar, November 2026",
+         "news/a-phone-scanning-workshop-in-the-ruins-of-oudhna.html", None, "oudhna-dsi-amphitheatre.jpg"),
+        ("built", "Films of our summer in Tunisia: Kerkouane, Carthage and the bay", "community.html", None, "tunisia-kerkouane-group.jpg"),
+    ],
+    "youssef-lakdhar": [
+        ("scanned", "Neapolis, scanned with Melek Said days after Storm Harry",
+         "news/storm-harry-neapolis-and-a-digital-moment-of-preservation.html", "69c17d81b8054f5ca7c447f582bd8634", "oudhna-dsi-team.jpg"),
+        ("spoke", "A phone scanning workshop at Oudhna, with Melek Said, November 2026",
+         "news/a-phone-scanning-workshop-in-the-ruins-of-oudhna.html", None, "oudhna-dsi-amphitheatre.jpg"),
     ],
     "julia-moreno-molen": [
         ("built", "Community lead: coordinating the volunteers", "community.html", None, "aug-PXL_0814_112926.jpg"),
@@ -9064,7 +9074,6 @@ team a real part in it. Workshops, talks and consulting for institutions are par
 <p class="sec-sub center" style="margin:0 auto 26px;max-width:640px">Pick one, or shape one with us. We build each partnership around your team and your budget.</p>
 <div class="acts">{offer_html}</div>
 </div></section>
-{tunisia_team_block(cloud=True)}
 <section class="band pad"><div class="wrap center">
 <div class="eyebrow">Start the conversation</div>
 <h2 class="sec-title">Fifteen minutes is enough to see if this fits</h2>
