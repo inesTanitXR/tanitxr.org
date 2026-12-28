@@ -3,6 +3,10 @@
 "ar": "&ldquo;30 مسحًا ثلاثي الأبعاد منفصلًا. بيت واحد. 30 دقيقة.&rdquo; هذا ما قالته Salma Ramadan. إنها تعجبني.",
 "fr": "«&nbsp;30 scans 3D distincts. Une maison. 30 minutes.&nbsp;» C'est Salma Ramadan qui l'a dit. Je l'aime bien."
 },
+"&ldquo;It has been an amazing 6 weeks, and I have very much enjoyed scanning the local landscape and heritage and seeing the group's own offerings from around the world!&rdquo;": {
+"ar": "«كانت 6 أسابيع رائعة، واستمتعت كثيرًا بمسح المشهد والتراث المحليين وبرؤية ما قدّمه أفراد المجموعة من أنحاء العالم!»",
+"fr": "« Ce furent 6 semaines formidables, et j’ai beaucoup aimé scanner le paysage et le patrimoine locaux et découvrir ce que le groupe proposait depuis le monde entier ! »"
+},
 "&ldquo;This year I learned a lot about Carthage and how its history still shapes Tunisia today. I also really enjoyed getting to work with all the volunteers that make Tanit XR happen!&rdquo;": {
 "ar": "&ldquo;هذا العام تعلّمت الكثير عن قرطاج وكيف ما زال تاريخها يشكّل تونس اليوم. واستمتعت كثيرًا بالعمل مع كل المتطوعين الذين يجعلون Tanit XR ممكنًا!&rdquo;",
 "fr": "«&nbsp;Cette année, j'ai beaucoup appris sur Carthage et sur la façon dont son histoire façonne encore la Tunisie d'aujourd'hui. J'ai aussi beaucoup aimé travailler avec tous les bénévoles qui font vivre Tanit XR&nbsp;!&nbsp;»"
@@ -110,6 +114,10 @@
 "ar": "12 ظهرًا بتوقيت شرق أمريكا، 5 مساءً في تونس. نتبادل الأفكار، ونعرض ما أنجزناه خلال الأسبوع، ونعمل معًا على المسوح والنماذج، ونتبادل الملاحظات، ونحرص على ألّا يبقى أحد عالقًا وحده.",
 "fr": "Midi, heure de l'Est, 17 h en Tunisie. Nous partageons des idées, racontons ce que nous avons fait dans la semaine, travaillons ensemble sur les scans et les modèles, échangeons des retours, et veillons à ce que personne ne reste bloqué seul."
 },
+"12 pm Eastern, 5 pm in Tunisia. We share ideas, show what we made that week, work on scans together, give each other feedback, and make sure nobody is stuck alone.": {
+"ar": "12 ظهرًا بتوقيت شرق أمريكا، 5 مساءً في تونس. نتبادل الأفكار، ونعرض ما أنجزناه خلال الأسبوع، ونعمل معًا على المسوح، ونتبادل الملاحظات، ونحرص على ألّا يبقى أحد عالقًا وحده.",
+"fr": "Midi, heure de l'Est, 17 h en Tunisie. Nous partageons des idées, montrons ce que nous avons fait dans la semaine, travaillons ensemble sur les scans, échangeons des retours, et veillons à ce que personne ne reste bloqué seul."
+},
 "2 am": {
 "ar": "2 صباحًا",
 "fr": "2 h du matin"
@@ -132,6 +140,10 @@
 "30 separate 3D scans. One house. 30 mins. Special thanks to Tanit XR and Mark Jeffcock who pushed me to go bigger with my scans.": {
 "ar": "30 مسحًا ثلاثي الأبعاد منفصلًا. بيت واحد. 30 دقيقة. شكر خاص لـ Tanit XR و Mark Jeffcock اللذين دفعاني إلى أن أكون أكثر طموحًا في مسوحي.",
 "fr": "30 scans 3D distincts. Une maison. 30 minutes. Un grand merci à Tanit XR et à Mark Jeffcock, qui m'ont poussée à voir plus grand avec mes scans."
+},
+"34 pieces researched, modelled and given away by volunteers, for a virtual museum built by people who met on a call. Pick one.": {
+"ar": "34 قطعة بحث عنها المتطوعون وصمّموها وقدّموها مجانًا، لمتحف افتراضي بناه أشخاص تعارفوا في مكالمة. اختر واحدة.",
+"fr": "34 pièces documentées, modélisées et offertes par des bénévoles, pour un musée virtuel construit par des gens qui se sont rencontrés lors d'un appel. Choisissez-en une."
 },
 "34 pieces researched, modelled and given away by volunteers. Pick one.": {
 "ar": "34 قطعة بحث عنها المتطوعون وصمّموها وقدّموها مجانًا. اختر واحدة.",
@@ -160,6 +172,10 @@
 "49 of them raised their hand through our volunteer form this year, from Tunis to Tokyo.": {
 "ar": "49 منهم رفعوا أيديهم هذا العام عبر استمارة التطوع، من تونس العاصمة إلى طوكيو.",
 "fr": "49 d'entre elles ont levé la main cette année via notre formulaire de bénévolat, de Tunis à Tokyo."
+},
+"49 of them raised their hand through our volunteer form this year, from Tunis to Tokyo. Some scan, some model, some write, draw or translate. Nobody is paid. Everybody chose to be here.": {
+"ar": "49 منهم رفعوا أيديهم هذا العام عبر استمارة التطوع، من تونس العاصمة إلى طوكيو. منهم من يمسح، ومنهم من يصمّم أو يكتب أو يرسم أو يترجم. لا أحد يتقاضى أجرًا. والجميع هنا باختياره.",
+"fr": "49 d'entre elles ont levé la main cette année via notre formulaire de bénévolat, de Tunis à Tokyo. Certaines scannent, d'autres modélisent, écrivent, dessinent ou traduisent. Personne n'est payé. Tout le monde a choisi d'être là."
 },
 "500+ citizen scientists in Nigeria": {
 "ar": "أكثر من 500 عالم مواطن في نيجيريا",
@@ -388,6 +404,10 @@
 "Boston, Miami, Atlanta, El Jem, San Antonio, Long Beach, Gainesville, Washington, Lexington, Oudhna": {
 "ar": "بوسطن، ميامي، أتلانتا، الجم، سان أنطونيو، لونغ بيتش، غينزفيل، واشنطن، ليكسينغتون، أوذنة"
 },
+"Bring it to your region": {
+"ar": "انقلوه إلى منطقتكم",
+"fr": "Lancez-le dans votre région"
+},
 "Bring this to": {
 "ar": "انقلوا هذا إلى",
 "fr": "Apportez cela à"
@@ -410,6 +430,10 @@
 "Chief Scientist": {
 "ar": "كبيرة العلماء",
 "fr": "Responsable scientifique"
+},
+"Come to a Thursday call": {
+"ar": "احضروا مكالمة الخميس",
+"fr": "Venez à un appel du jeudi"
 },
 "Community Liaison": {
 "ar": "التواصل مع المجتمع",
@@ -492,6 +516,10 @@
 "ar": "كل خميس عند 12 ظهرًا بتوقيت شرق أمريكا استمرت مكالمة المتطوعين كما كانت طوال العام، وفي 30 ديسمبر نختم بحفل عند 2 صباحًا بتوقيت شرق أمريكا، 8 صباحًا في تونس العاصمة و4 مساءً في طوكيو، ليتمكن الجميع من الحضور.",
 "fr": "Chaque jeudi à midi, heure de l'Est, l'appel des bénévoles a continué comme toute l'année, et le 30 décembre nous terminons par une fête à 2 h du matin, heure de l'Est, 8 h à Tunis et 16 h à Tokyo, pour que tout le monde puisse venir."
 },
+"Every one of these was earned by volunteers.": {
+"ar": "كل واحدة من هذه نالها متطوعون.",
+"fr": "Chacune de ces distinctions a été obtenue par des bénévoles."
+},
 "Every single week": {
 "ar": "كل أسبوع بلا استثناء",
 "fr": "Chaque semaine, sans exception"
@@ -539,6 +567,10 @@
 "ar": "Garden: In Full Bloom، في أوت",
 "fr": "Garden: In Full Bloom, en août"
 },
+"Get the newsletter": {
+"ar": "اشترك في النشرة",
+"fr": "Recevoir la newsletter"
+},
 "Give now": {
 "ar": "تبرّع الآن",
 "fr": "Donner maintenant"
@@ -554,6 +586,10 @@
 "Help us make": {
 "ar": "ساعدنا لنصنع",
 "fr": "Aidez-nous à construire"
+},
+"Heritage does not wait. That is why we exist.": {
+"ar": "التراث لا ينتظر. ولهذا نحن موجودون.",
+"fr": "Le patrimoine n'attend pas. C'est pour cela que nous existons."
 },
 "I am Nura. I will walk you through it. Tap anywhere, and turn anything that looks solid.": {
 "ar": "أنا نورة. سأرافقك في هذه الجولة. اضغط في أي مكان، وأدِر كل ما يبدو مجسّمًا.",
@@ -742,6 +778,10 @@
 "Murex shell": {
 "ar": "صدفة الموريكس",
 "fr": "Coquille de murex"
+},
+"Museum hall": {
+"ar": "قاعة المتحف",
+"fr": "Salle du musée"
 },
 "NASA-funded EMERGE": {
 "ar": "EMERGE بتمويل من NASA",
@@ -972,6 +1012,10 @@
 "ar": "سبتمبر",
 "fr": "sept."
 },
+"Seventeen people started the first course.": {
+"ar": "بدأ سبعة عشر شخصًا الدورة الأولى.",
+"fr": "Dix-sept personnes ont commencé le premier cours."
+},
 "Seventeen people started the first course. Both were free.": {
 "ar": "بدأ سبعة عشر شخصًا الدورة الأولى. وكانت الدورتان مجانيتين.",
 "fr": "Dix-sept personnes ont commencé le premier cours. Les deux étaient gratuits."
@@ -979,6 +1023,10 @@
 "Share this": {
 "ar": "شارك",
 "fr": "Partager"
+},
+"Since September, visitors have looked at them 3,000 times in": {
+"ar": "منذ سبتمبر، شاهدها الزوار 3000 مرة في",
+"fr": "Depuis septembre, les visiteurs les ont regardés 3 000 fois dans"
 },
 "Since September, visitors have looked at them 3,000 times in Explore in 3D.": {
 "ar": "منذ سبتمبر، شاهدها الزوار 3000 مرة في «استكشف بالأبعاد الثلاثة».",
@@ -1066,6 +1114,10 @@
 "Tanit XR was a": {
 "ar": "كان Tanit XR",
 "fr": "Tanit XR a été"
+},
+"Tanit XR · our year together": {
+"ar": "Tanit XR · عامنا معًا",
+"fr": "Tanit XR · notre année ensemble"
 },
 "Tanit XR · the year in 3D": {
 "ar": "Tanit XR · العام بالأبعاد الثلاثية",
@@ -1199,6 +1251,10 @@
 "ar": "هكذا تبدو لقاءاتنا",
 "fr": "Voilà à quoi ça ressemble"
 },
+"This is what the work costs, and what a gift makes possible.": {
+"ar": "هذه تكلفة العمل، وهذا ما يجعله تبرعك ممكنًا.",
+"fr": "Voici ce que coûte le travail, et ce qu'un don rend possible."
+},
 "This is where I live, so I was at all of them.": {
 "ar": "هنا أسكن أنا، لذلك حضرتها كلها.",
 "fr": "C'est ici que j'habite, alors j'étais à tous."
@@ -1307,6 +1363,14 @@
 "ar": "واشنطن، أكتوبر",
 "fr": "Washington, octobre"
 },
+"We are a hundred volunteers who scan Tunisia's heritage with our phones and give it away free. This was our year: a storm, a stage, an embassy and a classroom. Tap to step inside.": {
+"ar": "نحن نحو مئة متطوع نمسح تراث تونس بهواتفنا ونقدّمه مجانًا. هذه كانت سنتنا: عاصفة، ومنصة، وسفارة، وقاعة درس. انقر لتدخل.",
+"fr": "Nous sommes une centaine de bénévoles qui scannons le patrimoine tunisien avec nos téléphones et l'offrons gratuitement. Voici notre année : une tempête, une scène, une ambassade et une salle de classe. Touchez pour entrer."
+},
+"We give away more than scans": {
+"ar": "نقدّم أكثر من المسوح",
+"fr": "Nous offrons plus que des scans"
+},
 "We rebuilt tanitxr.org from scratch in English, French and Arabic, and opened": {
 "ar": "أعدنا بناء tanitxr.org من الصفر بالإنجليزية والفرنسية والعربية، وافتتحنا",
 "fr": "Nous avons refait tanitxr.org de zéro en anglais, en français et en arabe, et ouvert"
@@ -1323,9 +1387,17 @@
 "ar": "ماذا عنى هذا العام لمن عاشوه",
 "fr": "Ce que cette année a représenté pour celles et ceux qui l'ont vécue"
 },
+"What we made, one object at a time": {
+"ar": "ما صنعناه، قطعة بعد قطعة",
+"fr": "Ce que nous avons fait, un objet à la fois"
+},
 "What your gift does in": {
 "ar": "ماذا يفعل تبرعك في",
 "fr": "Ce que fait votre don en"
+},
+"Where we showed up": {
+"ar": "أين حضرنا",
+"fr": "Là où nous étions"
 },
 "Where we went": {
 "ar": "أين ذهبنا",
@@ -1334,6 +1406,10 @@
 "Who was watching": {
 "ar": "من كان يتابع",
 "fr": "Qui nous a suivis"
+},
+"Who we are": {
+"ar": "من نحن",
+"fr": "Qui nous sommes"
 },
 "With Florida Community Innovation we opened a": {
 "ar": "مع Florida Community Innovation أطلقنا",
@@ -1362,6 +1438,10 @@
 "XR Development": {
 "ar": "تطوير XR",
 "fr": "Développement XR"
+},
+"You can also give your time, or bring us to your people.": {
+"ar": "ويمكنك أيضًا أن تمنح من وقتك، أو أن تدعونا إلى جماعتك.",
+"fr": "Vous pouvez aussi donner de votre temps, ou nous faire venir chez vous."
 },
 "Youssef Lakdhar and Melek Said at Oudhna": {
 "ar": "Youssef Lakdhar و Melek Said في أوذنة",
@@ -1422,6 +1502,10 @@
 "back": {
 "ar": "سندنا",
 "fr": "côtés"
+},
+"built the hall and 17 more pieces.": {
+"ar": "بنى القاعة و17 قطعة أخرى.",
+"fr": "a construit la salle et 17 autres pièces."
 },
 "built the main hall and its kit of arches, fountains,\npots and palms, 18 pieces in all.": {
 "ar": "بنى القاعة الرئيسية وعناصرها من أقواس ونوافير وأصص ونخيل، 18 قطعة في المجموع.",
@@ -1495,6 +1579,10 @@
 "ar": "على نماذجهم،",
 "fr": "pour leurs modèles,"
 },
+"free courses, 12 weeks, phones only": {
+"ar": "دورات مجانية، 12 أسبوعًا، بالهواتف فقط",
+"fr": "cours gratuits, 12 semaines, rien que des téléphones"
+},
 "furnished a room down to the rug.": {
 "ar": "أثّثت غرفة كاملة حتى السجادة.",
 "fr": "a meublé une pièce, jusqu'au tapis."
@@ -1546,6 +1634,10 @@
 "in one year.": {
 "ar": "في عام واحد.",
 "fr": "en un an."
+},
+"in one year. On 30 December we close it with a party: 2 am in Washington, 8 am in Tunis, 4 pm in Tokyo, so everyone can come.": {
+"ar": "في عام واحد. وفي 30 ديسمبر نختمه بحفل: 2 صباحًا في واشنطن، 8 صباحًا في تونس العاصمة، 4 مساءً في طوكيو، ليتمكن الجميع من الحضور.",
+"fr": "en un an. Le 30 décembre, nous clôturons l'année par une fête : 2 h du matin à Washington, 8 h à Tunis, 16 h à Tokyo, pour que tout le monde puisse venir."
 },
 "led a scanning workshop in the Roman city of Uthina. People who run information systems for a living learned that the phone in their pocket can record Roman stonework. Then Melek and Youssef spoke with the Tunisian press.": {
 "ar": "قادا ورشة مسح في المدينة الرومانية أوثينا. أشخاص مهنتهم إدارة نظم المعلومات تعلّموا أن الهاتف الذي في جيوبهم قادر على تسجيل الحجارة الرومانية المنحوتة. ثم تحدث Melek و Youssef إلى الصحافة التونسية.",
