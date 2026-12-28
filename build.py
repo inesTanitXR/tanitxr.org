@@ -4777,6 +4777,7 @@ open archive of Tunisia’s heritage, which we hope will be a model for other un
 <p style="margin-top:34px"><a class="btn btn-line" href="news.html">{term("All news and stories")}</a></p>
 </div></section>
 
+{reels_block()}
 <section class="band pad"><div class="wrap center" style="max-width:760px">
 <div class="eyebrow">Year in review</div>
 <h2 class="sec-title">Our 2026</h2>
@@ -5235,6 +5236,45 @@ EVENTS = [
              "Tunisian press.",
      "links": [("Read about the workshop", "news/a-phone-scanning-workshop-in-the-ruins-of-oudhna.html")]},
 ]
+
+
+REELS = [
+    ("DQzoh8kjMxS", "reel-DQzoh8kjMxS.jpg", "A day out scanning"),
+    ("DRQHsRRjKcT", "reel-DRQHsRRjKcT.jpg", "Inside the amphitheatre of El Jem"),
+    ("DQ7TSw5jHVg", "reel-DQ7TSw5jHVg.jpg", "Zriba El Alia, the village in the hills"),
+    ("DUGe2gOEbh0", "reel-DUGe2gOEbh0.jpg", "Scanning a Roman statue"),
+]
+
+
+def reels_block():
+    """Four of our short field videos. Each card is a still until it is pressed, then the video
+    plays in place, so the page stays light and nothing loads from Instagram before a press."""
+    cards = "".join(
+        f'<a class="rl-card" href="https://www.instagram.com/reel/{rid}/" data-rl="{rid}" target="_blank" rel="noopener">'
+        f'<img src="{img(ph, 700)}" alt="{esc(t)}" loading="lazy"><span class="rl-play" aria-hidden="true"></span>'
+        f'<span class="rl-cap">{t}</span></a>' for rid, ph, t in REELS)
+    return f"""<section class="pad rl-sec"><div class="wrap center">
+<div class="eyebrow">Watch us in the field</div>
+<h2 class="sec-title">Come scan with us</h2>
+<p class="sec-sub" style="margin:0 auto 30px;max-width:640px">Short videos from our days out: the drive, the site, the phones, the people.</p>
+<div class="rl-row">{cards}</div>
+<p style="margin-top:30px"><a class="btn btn-line" href="{INSTAGRAM}" target="_blank" rel="noopener">More videos on Instagram</a></p>
+</div></section>
+<style>.rl-row{{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1080px;margin:0 auto}}
+.rl-card{{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#161b20;box-shadow:0 14px 34px rgba(0,0,0,.18)}}
+.rl-card img{{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}}
+.rl-card:hover img{{transform:scale(1.04)}}
+.rl-card iframe{{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff}}
+.rl-play{{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:rgba(0,0,0,.55);border:2px solid #fff}}
+.rl-play::after{{content:"";position:absolute;left:24px;top:18px;border-style:solid;border-width:12px 0 12px 19px;border-color:transparent transparent transparent #fff}}
+.rl-cap{{position:absolute;left:0;right:0;bottom:0;padding:34px 12px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;font-size:14.5px;line-height:1.3;text-align:start}}
+@media(max-width:820px){{.rl-row{{grid-template-columns:repeat(4,68%);overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px;-webkit-overflow-scrolling:touch}}.rl-card{{scroll-snap-align:center}}}}
+</style>
+<script>document.querySelectorAll(".rl-card").forEach(function(c){{c.addEventListener("click",function(e){{
+if(c.querySelector("iframe"))return;e.preventDefault();
+var f=document.createElement("iframe");f.src="https://www.instagram.com/reel/"+c.dataset.rl+"/embed/";
+f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.title=c.querySelector(".rl-cap").textContent;
+c.appendChild(f);}});}});</script>"""
 
 
 def past_events_block(heading="Where we have been", cloud=True):
@@ -7559,6 +7599,7 @@ def build_volunteer():
         f"<details><summary>{q}</summary><div class='a'>{a}</div></details>" for q, a in faqs)
     body = f"""
 {page_hero("Volunteer", "Volunteer", bg="sv-IMG_8547.jpg", pos="center 22%")}
+{reels_block()}
 <section class="pad"><div class="wrap" style="max-width:880px">
 <div class="center">
 {art_spot("alyssa-illustration-3.png", "Two hands holding a phone that shows the Draped Statue of Byrsa Hill in augmented reality")}
