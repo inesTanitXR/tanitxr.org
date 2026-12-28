@@ -173,6 +173,10 @@
 "ar": "كنيسة صغيرة، مُسحت في دورتنا",
 "fr": "Une chapelle, scannée pendant notre cours"
 },
+"A day at": {
+"ar": "يوم في",
+"fr": "Une journée à"
+},
 "A full episode": {
 "ar": "حلقة كاملة",
 "fr": "Un épisode entier"
@@ -232,6 +236,10 @@
 "A summer in Tunisia": {
 "ar": "صيف في تونس",
 "fr": "Un été en Tunisie"
+},
+"A volunteer, a phone": {
+"ar": "متطوعة وهاتف",
+"fr": "Une bénévole, un téléphone"
 },
 "A word about us at ETS": {
 "ar": "كلمة عنّا في ETS",
@@ -456,6 +464,10 @@
 "ar": "ملاحظات",
 "fr": "Retours"
 },
+"Filmed and edited by Melek Said": {
+"ar": "تصوير ومونتاج ملاك سعيد",
+"fr": "Filmé et monté par Melek Said"
+},
 "Finalist, Best Societal Impact": {
 "ar": "ضمن المرشحين النهائيين، أفضل أثر مجتمعي",
 "fr": "Finaliste, Meilleur impact sociétal"
@@ -539,6 +551,10 @@
 "ar": "Ines تتحدث عن بناء مواقع علم المواطن بالذكاء الاصطناعي",
 "fr": "Ines sur la création de sites de science citoyenne avec l'IA"
 },
+"Ines, teaching": {
+"ar": "إيناس تدرّس",
+"fr": "Ines, en cours"
+},
 "Inside our own virtual museum, still being built": {
 "ar": "داخل متحفنا الافتراضي، وما زال قيد البناء",
 "fr": "À l'intérieur de notre propre musée virtuel, encore en construction"
@@ -574,6 +590,10 @@
 "Jun": {
 "ar": "جوان",
 "fr": "juin"
+},
+"Kerkouane": {
+"ar": "كركوان",
+"fr": "Kerkouane"
 },
 "Lamp": {
 "ar": "مصباح",
@@ -629,6 +649,10 @@
 "Mar": {
 "ar": "مارس",
 "fr": "mars"
+},
+"Melek filmed our trips this summer: Kerkouane, Carthage and the bay. This is what a scanning day looks like: sun, hats, old stones and friends.": {
+"ar": "رحلاتنا هذا الصيف بعدسة ملاك: كركوان وقرطاج والخليج. هكذا يبدو يوم المسح: شمس وقبعات وحجارة قديمة وأصدقاء.",
+"fr": "Melek a filmé nos sorties cet été : Kerkouane, Carthage et la baie. Voilà à quoi ressemble une journée de scan : du soleil, des chapeaux, de vieilles pierres et des amis."
 },
 "Members of our Slack, in Tunisia, the United States, Europe, Nigeria and beyond": {
 "ar": "أعضاء مساحتنا على Slack، في تونس والولايات المتحدة وأوروبا ونيجيريا وغيرها",
@@ -686,6 +710,10 @@
 "October": {
 "ar": "أكتوبر",
 "fr": "Octobre"
+},
+"Oil lamps": {
+"ar": "مصابيح زيتية",
+"fr": "Lampes à huile"
 },
 "On 23 October the": {
 "ar": "في 23 أكتوبر فتحت",
@@ -919,6 +947,14 @@
 "ar": "الطلبة يمسحون حرمهم الجامعي",
 "fr": "Les étudiants scannent leur campus"
 },
+"Succulent": {
+"ar": "نبتة عصارية",
+"fr": "Plante grasse"
+},
+"Succulent pot": {
+"ar": "أصيص نباتات عصارية",
+"fr": "Pot de plantes grasses"
+},
 "Sudan": {
 "ar": "السودان",
 "fr": "Soudan"
@@ -931,9 +967,17 @@
 "ar": "الصيف والخريف، تونس",
 "fr": "Été et automne, Tunisie"
 },
+"Summer, on film": {
+"ar": "الصيف، بالكاميرا",
+"fr": "L’été, en images"
+},
 "Support": {
 "ar": "دعم",
 "fr": "Entraide"
+},
+"Table lamp": {
+"ar": "مصباح طاولة",
+"fr": "Lampe de table"
 },
 "Tagine": {
 "ar": "طاجين",
@@ -1235,6 +1279,10 @@
 "ar": "وقاعة درس",
 "fr": "et une salle de classe"
 },
+"and a statue": {
+"ar": "وتمثال",
+"fr": "et une statue"
+},
 "and earned": {
 "ar": "وحصلوا على",
 "fr": "et gagné"
@@ -1242,6 +1290,10 @@
 "and her students at Washington and Lee,": {
 "ar": "وطلابها في جامعة Washington and Lee،",
 "fr": "et ses étudiants de Washington and Lee,"
+},
+"and sharing what she finds": {
+"ar": "وتشارك ما تجده",
+"fr": "et partageant ce qu’elle trouve"
 },
 "and the Forum International des DSI, the": {
 "ar": "و Forum International des DSI، و",

@@ -403,6 +403,9 @@ header.site.solid #nav-toggle span,header.site.scrolled #nav-toggle span{backgro
   .hero .bg.hero-photo{background-position:center;
     --scrim:linear-gradient(rgba(11,14,17,.8),rgba(11,14,17,.62) 55%,rgba(11,14,17,.86))}
 }
+.hm-herovid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hm-heroscrim{position:absolute;inset:0;background:linear-gradient(rgba(11,14,17,.72),rgba(11,14,17,.5) 50%,rgba(11,14,17,.82))}
+.hm-herocredit{display:block;margin-top:22px;font-size:12.5px;letter-spacing:.04em;color:rgba(255,255,255,.7)}
 .hero h1{font-size:clamp(44px,7.5vw,84px);margin-bottom:26px}
 .hero p{font-size:17px;color:rgba(255,255,255,.88);max-width:720px;margin:0 auto 34px}
 .hero .ctas{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
@@ -4721,7 +4724,7 @@ def build_home():
                         ("Logon-logo.jpg", "Logon")])
 
     body = f"""
-<div class="hero"><div class="bg hero-photo" style="background-image:var(--scrim),url({img('hero-baths-flipped.jpg', 1920)})"></div>
+<div class="hero hm-hero"><video class="hm-herovid" src="{vid("tunisia-carthage.mp4")}" poster="{img("tunisia-carthage-bay-poster.jpg", 1600)}" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><div class="hm-heroscrim"></div>
 <div class="in">
 <h1>Heritage at Risk.<br>Technology at Hand.</h1>
 <p>The world’s archaeological sites are vanishing faster than they can be protected. Climate change brings floods,
@@ -4730,6 +4733,7 @@ scan, Tanit XR creates a permanent archive. Even if the physical site is lost, t
 schools, museums and future generations.</p>
 <div class="ctas"><a class="btn btn-gold" href="community.html">Join the Community</a>
 <a class="btn btn-dark" href="explore.html">Explore in 3D</a></div>
+<span class="hm-herocredit">Our volunteers in Carthage, summer 2026. Filmed by Melek Said.</span>
 </div></div>
 
 <section class="pad-sm cream"><div class="wrap center">
@@ -9228,13 +9232,14 @@ header.site{display:none}
 .y26s-now .y26s-duo img{animation:y26s-pop .8s cubic-bezier(.2,.9,.3,1.2) both}.y26s-now .y26s-duo2{animation-delay:.2s}
 @media(max-width:1100px){.y26s-duo{display:flex;justify-content:center;align-items:flex-end;gap:20px;height:120px;margin-bottom:12px}
 .y26s-duo img{position:static}.y26s-duo1{height:120px;transform:rotate(-3deg)}.y26s-duo2{width:auto;height:120px;padding:4px;transform:rotate(3deg)}}
+.y26s-film{width:100%;max-height:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.55);background:#161b20}
 .y26s-fp{display:flex;justify-content:center;align-items:flex-start;gap:18px;margin:0 0 22px}
 .y26s-fp figure{margin:0;background:#fff;padding:6px 6px 4px;border-radius:3px;box-shadow:0 14px 26px rgba(0,0,0,.5);transform:rotate(-2.5deg)}
 .y26s-fp figure:nth-child(2){transform:rotate(2deg) translateY(8px)}.y26s-fp figure:nth-child(3){transform:rotate(-1deg)}
 .y26s-fp img{display:block;height:clamp(96px,19vh,170px);width:auto;max-width:30vw;object-fit:cover}
 .y26s-fp figcaption{font:600 11.5px/1.5 var(--sans,inherit);color:#161b20;text-align:center;padding-top:3px}
 @media(max-width:820px){.y26s-fp{gap:8px;margin-bottom:14px}.y26s-fp img{height:84px;max-width:29vw}.y26s-fp figcaption{font-size:9.5px}.y26s-fp figure{padding:4px 4px 2px}}
-.y26s-bgvid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:28% 50%;z-index:0;pointer-events:none}
+.y26s-bgvid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;z-index:0;pointer-events:none}
 .y26s-slide[data-key=end]::after{content:"";position:absolute;inset:0;background:rgba(10,13,16,.64);z-index:0;pointer-events:none}
 .y26s-slide[data-key=beyond] .y26s-fp img{height:clamp(84px,14vh,120px)}.y26s-slide[data-key=beyond] .y26s-fp{margin-bottom:12px}
 @media(max-width:820px){.y26s-slide[data-key=beyond] .y26s-fp img{height:54px}.y26s-slide[data-key=beyond] .y26s-fp{margin-bottom:4px}.y26s-slide[data-key=beyond] .y26s-nura{display:none}}
@@ -9800,6 +9805,7 @@ def build_year_2026():
              + nura("This is their scan. Drag it. The sea has covered some of this again."),
              model="neapolis-site-revealed-by-floods-in-tunisia.glb", cam="high"),
         card("models",
+             fp(("field-scanning-lion.jpg", "A volunteer, a phone"), ("field-scanning-torso.jpg", "and a statue")) +
              f'<div class="y26s-kick">One object at a time</div><div class="y26s-big" data-n="{n_models}">{n_models}</div>'
              '<h2 class="y26s-h">3D models, free for anyone</h2>'
              '<p class="y26s-p">Statues, stelae, mosaics, capitals. Each one scanned by a volunteer with a phone.</p>'
@@ -9832,7 +9838,11 @@ def build_year_2026():
              f'<button class="y26s-sel" data-model="{M}modern-tagine.glb" data-credit="Modern Tagine, by Rachel West">Tagine</button>'
              f'<button data-model="{M}ornate-tunisian-hanging-lamp.glb" data-credit="Ornate Tunisian Hanging Lamp, by Claire Natanek">Lamp</button>'
              f'<button data-model="{M}murex-shell-murex-brandaris.glb" data-credit="Murex Shell, by Rachel West">Murex shell</button>'
-             f'<button data-model="{M}ceramic-plate.glb" data-credit="Ceramic Plate, by Alyssa George">Plate</button></div>'
+             f'<button data-model="{M}ceramic-plate.glb" data-credit="Ceramic Plate, by Alyssa George">Plate</button>'
+             f'<button data-model="{M}tunisian-wooden-woven-table-lamp.glb" data-credit="Tunisian Wooden Woven Table Lamp, by Claire Natanek">Table lamp</button>'
+             f'<button data-model="{M}lamps-lit.glb" data-credit="Oil Lamps, by Rachel West">Oil lamps</button>'
+             f'<button data-model="{M}small-azure-stonecrop-succulent-in-pot.glb" data-credit="Azure Stonecrop Succulent in Pot, by Claire Natanek">Succulent</button>'
+             f'<button data-model="{M}assorted-succulent-pot.glb" data-credit="Assorted Succulent Pot, by Rachel West">Succulent pot</button></div>'
              '<span class="y26s-credit">Modern Tagine, by Rachel West</span>',
              model="modern-tagine.glb"),
         card("museum",
@@ -9879,6 +9889,13 @@ def build_year_2026():
              trio(("oudhna-dsi-amphitheatre.jpg", "Oudhna, November", "Technology leaders learn to scan Roman stone"),
                   ("aug-PXL_0814_112926.jpg", "Summer", "Caroline, Ines and Laura in Tunisia"),
                   ("sejnane-pottery.jpg", "Sejnane", "Pottery shaped by hand, scanned by phone"))),
+        card("film",
+             '<div class="y26s-kick">Summer, on film</div><h2 class="y26s-h">A day at <em>Kerkouane</em></h2>'
+             '<p class="y26s-p">Melek filmed our trips this summer: Kerkouane, Carthage and the bay. This is what a '
+             "scanning day looks like: sun, hats, old stones and friends.</p>"
+             '<span class="y26s-credit">Filmed and edited by Melek Said</span>',
+             f'<video class="y26s-film" src="{vid("tunisia-kerkouane.mp4")}" poster="{img("tunisia-kerkouane-group.jpg", 1400)}" '
+             'autoplay muted loop playsinline preload="metadata" aria-label="Our volunteers at the Punic city of Kerkouane"></video>'),
         card("courses",
              '<div class="y26s-kick">We taught</div><h2 class="y26s-h"><em>2</em> courses, 12 weeks, phones only</h2>'
              '<p class="y26s-p"><b>Mark Jeffcock</b> taught Photogrammetry with Phones in winter and Splats With Phones '
@@ -9903,6 +9920,7 @@ def build_year_2026():
              # (up 212.9%), 57,814 impressions, 1,037 new subscribers. 21 editions since 6 Sept 2025, 12 of them in 2026.
              # Opportunities: 461 "Deadline:" lines across the 21 editions (263 in 2026, 198 in 2025), shown as 450+.
              # All time, as last read per edition on 2026-11-05: 13,186 article views and 74,774 impressions.
+             fp(("wl-class-talk.jpg", "Ines, teaching"), ("dc-evening-ines-talk.jpg", "and sharing what she finds")) +
              '<div class="y26s-kick">Opening doors for others</div><h2 class="y26s-h"><em>2,239</em> people get our newsletter</h2>'
              '<p class="y26s-p"><i>Art, XR &amp; Impact Opportunities</i>, written by Ines on LinkedIn since September 2025. '
              "Every grant, residency and open call we find, checked at the source and given away.</p>"
@@ -9951,8 +9969,8 @@ def build_year_2026():
              '<button class="btn btn-line-light y26s-share">Share this</button></div>'
              f'<a class="y26s-qr" href="{DONATE_FORM}" target="_blank" rel="noopener">{qr_svg}<span>Scan or tap to donate</span></a>'
              + nura("Thank you for staying to the end. Scroll down for the whole year, month by month."), wide=True,
-        # a shepherd and his flock passing the Capitol of Dougga: the sites are lived in
-        bg=f'<video class="y26s-bgvid" src="{vid("dougga-shepherd.mp4")}" poster="{img("dougga-shepherd-poster.jpg", 1400)}" '
+        # our volunteers in Carthage, filmed by Melek
+        bg=f'<video class="y26s-bgvid" src="{vid("tunisia-carthage-bay.mp4")}" poster="{img("tunisia-carthage-bay-poster.jpg", 1400)}" '
            'autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>'))
 
     story = (Y26S_CSS + '<div class="y26s" id="y26-story"><div class="y26s-glow"></div>'
