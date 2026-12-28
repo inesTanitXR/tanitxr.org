@@ -4492,6 +4492,9 @@ PRESS = [
     {"k": "Article", "t": "Medium / Women Write, Tanit XR: Preserving Tunisia's Heritage Through Immersive Technology",
      "d": "Ines Said on why Tanit XR exists and where it is going, published in the Women Write collection.",
      "u": "https://medium.com/women-write/tanit-xr-preserving-tunisias-heritage-through-immersive-technology-c9238dab7675", "date": "2026", "anchor": "medium", "img": "img_7367-copy.jpg", "logo": False},
+    {"k": "Event", "t": "Reality Hack at MIT 2026, five days at MIT's XR hackathon",
+     "d": "Ines Said took part in Reality Hack at MIT as a hacker in January 2026. The three lines Nura speaks on Explore were recorded that week.",
+     "u": "community.html#past-events", "date": "January 2026", "anchor": "realityhack", "img": "reality-hack-team.jpg", "logo": False},
     {"k": "Event", "t": "ImmerseGT 2026, Sponsored track at Georgia Tech's XR hackathon",
      "d": "We sponsored a heritage track and a $300 prize; Dr. Caroline Nickerson led a workshop on citizen science and XR.",
      "u": "immersegt-2026.html", "date": "April 10–12, 2026", "anchor": "immersegt", "img": "IMG_6912.jpg", "logo": False},
@@ -4509,7 +4512,7 @@ COMMUNITY_ACTS = [
     ("🏛", "History lessons", "Short sessions on the sites and objects we scan, Carthage, the Tophet, the medina of Tunis, so every model comes with its story."),
     ("📱", "Splats With Phones workshop", "A 6-week course with Mark Jeffcock on capturing 3D models and Gaussian splats with a phone."),
     ("🤝", "Mentoring & interview prep", "Portfolio reviews, mock interviews and career advice for students and early-career volunteers."),
-    ("🎤", "Events & conferences", "We speak, exhibit and sponsor: AWE, the El Jem conference, ImmerseGT at Georgia Tech, and more."),
+    ("🎤", "Events & conferences", "We speak, exhibit and sponsor: AWE, the El Jem conference, Reality Hack at MIT, ImmerseGT at Georgia Tech, and more."),
     ("🌍", "Cultural exchange", "Volunteers who have never been to Tunisia learn its history while modeling lamps, pottery and plants for our virtual museum, and we learn about theirs."),
 ]
 COMMUNITY_PHOTOS = ["sv-IMG_1315.jpg", "aug-PXL_0814_112926.jpg", "sv-IMG_4213.jpg",
@@ -5070,7 +5073,7 @@ scanning days.</p></div>
 
 
 def build_press():
-    groups = [("Awards", ["auggie"]), ("Exhibitions", ["xrwomen"]), ("Talks & events", ["emerge", "awe", "eljem", "immersegt", "citycamp"]),
+    groups = [("Awards", ["auggie"]), ("Exhibitions", ["xrwomen"]), ("Talks & events", ["emerge", "awe", "eljem", "immersegt", "realityhack", "citycamp"]),
               ("Podcasts & video", ["spotlight", "voices", "niantic"]), ("Articles", ["aljazeera-ai", "aljazeera", "carthage", "medium"]),
               ("Partnerships", ["nigeria"])]
     by = {x["anchor"]: x for x in PRESS}
@@ -5134,6 +5137,14 @@ EVENTS = [
     # past events stay on the site, under "Where we have been" on the Community page.
     # "date" is only used for sorting and for the upcoming/past split, never shown; the
     # reader sees "when", so an event we only know the month of says just the month.
+    # the exact days are not on record here, so the reader sees the month
+    {"date": "2026-01-25", "when": "January 2026",
+     "city": "Cambridge", "region": "MA", "country": "US", "img": "reality-hack-team.jpg",
+     "title": "Reality Hack at MIT",
+     "where": "MIT, Cambridge, MA",
+     "desc": "Five days at MIT's XR hackathon, in the snow. Ines Said took part as a hacker, and "
+             "the three lines Nura speaks on Explore were recorded that week.",
+     "links": [("Hear Nura on Explore", "explore.html")]},
     {"date": "2026-04-10", "when": "April 10 to 12, 2026",
      "city": "Atlanta", "region": "GA", "country": "US", "img": "sv-IMG_1315.jpg",
      "title": "ImmerseGT at Georgia Tech, sponsored heritage track",
