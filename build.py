@@ -33,7 +33,9 @@ TAGLINE = "Preserving Tunisia's endangered heritage in 3D, AR and VR"
 EMAIL = "info@tanitxr.org"
 PHONE = "+1 407-562-7793"
 DONATE_URL = "https://donors.tuesday.app/campaign/CMLPDTO"
-DONATE_URL_SUPPORT = "https://donors.tuesday.app/campaign/CMLPDTO"
+# the donation form itself, already set to the TanitXR campaign: one step shorter than the campaign page
+DONATE_FORM = "https://donors.tuesday.app/donate/TUESNPJXJA6?campaign=CMLPDTO"
+DONATE_URL_SUPPORT = DONATE_FORM
 # the Tuesday donation form itself, one click past the campaign page (it ignores any amount in the link)
 DONATE_FORM_URL = "https://donors.tuesday.app/donate/TUESNPJXJA6?campaign=CMLPDTO"
 VOLUNTEER_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSegO7smO5VyQSpSSaamKni4RPD4q_yDytd5TCK3jOH6LTML6w/viewform"
@@ -798,6 +800,12 @@ form.nice .hint{font-size:13px;color:var(--gray);margin-top:5px}
 
 /* tiers */
 .tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.sup-qr{display:flex;align-items:center;gap:22px;max-width:520px;margin:0 auto;padding:20px 24px;border:1px solid var(--mist);border-radius:12px;text-align:start}
+.sup-qr-code{flex:0 0 132px;background:#fff;border-radius:8px;line-height:0}
+.sup-qr-code svg{width:132px;height:132px;display:block}
+.sup-qr b{display:block;font-family:var(--serif);font-size:20px;font-weight:400;margin-bottom:4px}
+.sup-qr span{color:var(--gray);font-size:14.5px;line-height:1.5}
+@media(max-width:700px){.sup-qr{display:none}}
 .tier{border:1px solid var(--mist);border-radius:12px;padding:30px 26px;background:var(--cloud)}
 .tier b.amt{font-family:var(--serif);font-size:38px;display:block;color:var(--ink);font-weight:400}
 .tier p{color:var(--gray);font-size:15px;margin-top:12px}
@@ -8879,6 +8887,8 @@ each amount does.</p>
 <p class="center" style="margin:34px 0">
 <a class="btn btn-gold" style="font-size:17px;padding:16px 44px" href="{DONATE_URL_SUPPORT}"
 target="_blank" rel="noopener">DONATE HERE</a></p>
+<div class="sup-qr"><div class="sup-qr-code">{open(os.path.join(HERE, "ref", "donate-qr.svg")).read()}</div>
+<div><b>Scan to donate</b><span>On a computer? Point your phone camera at the code and give from your phone.</span></div></div>
 </div>
 <div class="tiers" style="margin-top:30px">{tier_html}</div>
 <p class="center" style="margin-top:34px;color:var(--gray);font-size:14px">Donations are tax-deductible
@@ -9783,7 +9793,7 @@ def build_year_2026():
              '<div class="y26s-kick">That was 2026</div><h2 class="y26s-h" style="font-size:clamp(40px,7vw,96px)">Help us make <em>2027</em></h2>'
              '<p class="y26s-p">All of this was done by volunteers, in their evenings. We want to pay the people who do this '
              "work, and scan what is still at risk. A gift of any size gets us there.</p>"
-             f'<div class="y26s-go"><a class="btn btn-gold" href="support.html">Donate to Tanit XR</a>'
+             f'<div class="y26s-go"><a class="btn btn-gold" href="{DONATE_FORM}" target="_blank" rel="noopener">Donate to Tanit XR</a>'
              '<a class="btn btn-line-light" href="explore.html">Explore in 3D</a>'
              '<a class="btn btn-line-light" href="volunteer.html">Volunteer</a>'
              '<button class="btn btn-line-light y26s-share">Share this</button></div>'
@@ -9795,7 +9805,7 @@ def build_year_2026():
              '<button data-z="out" aria-label="Zoom out">&minus;</button></div>'
              '<div class="y26s-top"><div class="y26s-bars"></div><div class="y26s-ctl">'
              f'<a class="y26s-logo" href="index.html"><img src="{img("tanitxr-logo_red_vertical.png", 258, as_jpeg=False)}" alt="Tanit XR"></a>'
-             f'<div class="y26s-btns"><a class="y26s-give" href="support.html">Donate</a>'
+             f'<div class="y26s-btns"><a class="y26s-give" href="{DONATE_FORM}" target="_blank" rel="noopener">Donate</a>'
              '<button class="y26s-prev" aria-label="Back">&#8592;</button>'
              '<button class="y26s-pause" aria-label="Pause">&#10074;&#10074;</button>'
              '<button class="y26s-replay" aria-label="Replay">&#8634;</button>'
@@ -9889,7 +9899,7 @@ Tunisia</b> and <b>TAYP</b>, the <b>Unique Mappers Network</b>, who are bringing
 <div><b>10</b>cities</div><div><b>12</b>editions</div><div><b>{n_board}</b>opportunities shared</div></div>
 <p>All of this was done by volunteers, in their evenings. We want to pay the people who do this work. A gift of
 any size helps, and there is a place for you here too, whether you scan, model, write, draw or translate.</p>
-<a class="btn btn-gold" href="support.html">Donate to Tanit XR</a> &nbsp;
+<a class="btn btn-gold" href="{DONATE_FORM}" target="_blank" rel="noopener">Donate to Tanit XR</a> &nbsp;
 <a class="btn btn-line-light" href="volunteer.html">Volunteer with us</a> &nbsp;
 <a class="btn btn-line-light" href="explore.html">Explore in 3D</a>
 <p class="y26-src">Illustrations by Alyssa George. Photographs by Tanit XR volunteers. Where the numbers come from:
