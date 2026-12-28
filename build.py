@@ -9722,14 +9722,15 @@ def build_year_2026():
               pic("ines-byrsa-column.jpg", "Ines Said at Byrsa Hill, Carthage", tall=True)),
         month("Aug", "august", "A summer in Tunisia",
               "<p><b>Dr. Laura Harrison</b>, our Chief Scientist, and <b>Dr. Caroline Nickerson</b> spent the summer "
-              "in Tunisia with the team: Carthage, Cape Bon, the medina, and a morning scanning "
-              "<b>Sejnane pottery</b>, shaped by hand by women in the north and still made today.</p>"
+              "in Tunisia with the team: Carthage, Cape Bon, the medina, and Nabeul, where they found "
+              "<b>Sejnane pottery</b>, shaped by hand by women in the north and still made today. They carried it home "
+              "and scanned it in Florida.</p>"
               "<p>Laura wrote about Kerkouane, the Punic town on Cape Bon. <b>Bety Vega</b> filmed the pottery "
               "session and cut it into a short video.</p>"
               '<p><a href="news/a-2-000-year-old-ghost-town-on-cape-bon.html">A 2,000-year-old ghost town on Cape Bon</a>'
               ' &nbsp;·&nbsp; <a href="news/scanning-sejnane-pottery-with-a-phone.html">Scanning Sejnane pottery</a></p>',
               '<div class="y26-pair">' + pic("aug-PXL_0814_112926.jpg", "Caroline, Ines and Laura", 900)
-              + pic("sejnane-pottery.jpg", "Sejnane pottery, ready to scan", 900) + "</div>"),
+              + pic("tunisia-kerkouane-group.jpg", "Our volunteers at Kerkouane", 900) + "</div>"),
         month("Sep", "september", "A new home online, and a course that went around the world",
               "<p>We rebuilt tanitxr.org from scratch in English, French and Arabic, and opened <b>Explore in 3D</b>: "
               "every object, one at a time, with Nura as the guide. Since then visitors have looked at objects "
@@ -9958,13 +9959,15 @@ def build_year_2026():
                   ("wl-class-scanning.jpg", "Washington and Lee", "Students scan their campus"),
                   ("wl-class-student-vr.jpg", "The same hour", "Standing inside their own scans"))),
         card("tunisia",
-             '<div class="y26s-kick">Summer and autumn, Tunisia</div><h2 class="y26s-h">Three trips into the <em>field</em></h2>'
-             '<p class="y26s-p"><b>Dr. Laura Harrison</b> and <b>Caroline</b> scanned pottery still shaped by hand in the '
-             "north. In November <b>Melek Said</b> and <b>Youssef</b> taught a forum of technology leaders to scan "
-             "Roman stone.</p>",
+             '<div class="y26s-kick">All year, Tunisia</div><h2 class="y26s-h">A year in the <em>field</em></h2>'
+             '<p class="y26s-p">Byrsa Hill and the Baths of Antoninus in Carthage. Kerkouane, the Punic town on Cape Bon. '
+             "Neapolis, and its ruins under the water. Oudhna, where in November <b>Melek Said</b> and <b>Youssef</b> "
+             "taught a forum of technology leaders to scan Roman stone.</p>"
+             '<p class="y26s-p y26s-use"><b>Dr. Laura Harrison</b> and <b>Caroline</b> carried Sejnane pottery home from '
+             "Nabeul and scanned it in Florida.</p>",
              trio(("oudhna-dsi-amphitheatre.jpg", "Oudhna, November", "Technology leaders learn to scan Roman stone"),
                   ("aug-PXL_0814_112926.jpg", "Summer", "Caroline, Ines and Laura in Tunisia"),
-                  ("sejnane-pottery.jpg", "Sejnane", "Pottery shaped by hand, scanned by phone"))),
+                  ("tunisia-kerkouane-group.jpg", "Kerkouane", "A scanning day on Cape Bon"))),
         card("film",
              '<div class="y26s-kick">Summer, on film</div><h2 class="y26s-h">A day at <em>Kerkouane</em></h2>'
              '<p class="y26s-p">Melek filmed our trips this summer: Kerkouane, Carthage and the bay. This is what a '

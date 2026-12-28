@@ -62,6 +62,10 @@
 "ar": "، الذي تشكّله نساء الشمال بأيديهن وما زال يُصنع إلى اليوم.",
 "fr": ", façonnées à la main par des femmes du nord et toujours fabriquées aujourd'hui."
 },
+", shaped by hand by women in the north and still made today. They carried it home and scanned it in Florida.": {
+"ar": "، الذي تشكّله نساء الشمال بأيديهن وما زال يُصنع إلى اليوم. حملتاه معهما ومسحتاه في فلوريدا.",
+"fr": ", façonnée à la main par des femmes du nord et toujours fabriquée aujourd'hui. Elles l'ont rapportée et scannée en Floride."
+},
 ", six Wednesdays with": {
 "ar": "، ستة أيام أربعاء مع",
 "fr": ", six mercredis avec"
@@ -281,6 +285,10 @@
 "ar": "مسح من دورة Splats With Phones",
 "fr": "Un scan du cours Splats With Phones"
 },
+"A scanning day on Cape Bon": {
+"ar": "يوم مسح في الوطن القبلي",
+"fr": "Une journée de scan au cap Bon"
+},
 "A scanning workshop, October": {
 "ar": "ورشة مسح، أكتوبر",
 "fr": "Un atelier de scan, en octobre"
@@ -312,6 +320,10 @@
 "A workshop at Oudhna": {
 "ar": "ورشة في أوذنة",
 "fr": "Un atelier à Oudhna"
+},
+"A year in the": {
+"ar": "عام في",
+"fr": "Une année sur le"
 },
 "A year of": {
 "ar": "عام من",
@@ -347,6 +359,10 @@
 "All press and talks": {
 "ar": "كل التغطيات والمحاضرات",
 "fr": "Toute la presse et les conférences"
+},
+"All year, Tunisia": {
+"ar": "طوال العام، في تونس",
+"fr": "Toute l'année, en Tunisie"
 },
 "Also in September: our heritage challenge at": {
 "ar": "وفي سبتمبر أيضًا: تحدّي التراث الذي قدّمناه في",
@@ -427,6 +443,10 @@
 "Bring this to": {
 "ar": "انقلوا هذا إلى",
 "fr": "Apportez cela à"
+},
+"Byrsa Hill and the Baths of Antoninus in Carthage. Kerkouane, the Punic town on Cape Bon. Neapolis, and its ruins under the water. Oudhna, where in November": {
+"ar": "هضبة بيرصة وحمّامات أنطونيوس في قرطاج. كركوان، المدينة البونية في الوطن القبلي. نيابوليس وآثارها تحت الماء. وأوذنة، حيث في نوفمبر",
+"fr": "La colline de Byrsa et les thermes d'Antonin à Carthage. Kerkouane, la ville punique du cap Bon. Neapolis, et ses ruines sous l'eau. Oudhna, où en novembre"
 },
 "Caroline Nickerson's keynote": {
 "ar": "الكلمة الرئيسية لـ Caroline Nickerson",
@@ -901,6 +921,10 @@
 "ar": "ورقتنا البحثية، بثلاث لغات",
 "fr": "Notre article, en trois langues"
 },
+"Our volunteers at Kerkouane": {
+"ar": "متطوعونا في كركوان",
+"fr": "Nos bénévoles à Kerkouane"
+},
 "Paige Dansinger and Evo Heyning on our call": {
 "ar": "Paige Dansinger و Evo Heyning في مكالمتنا",
 "fr": "Paige Dansinger et Evo Heyning dans notre appel"
@@ -1058,6 +1082,10 @@
 "Speaker series": {
 "ar": "سلسلة المتحدثين",
 "fr": "Cycle de conférences"
+},
+"Splats With Phones participant": {
+"ar": "من المشاركين في Splats With Phones",
+"fr": "participante à Splats With Phones"
 },
 "Standing inside their own scans": {
 "ar": "واقفون داخل مسوحاتهم",
@@ -1523,6 +1551,10 @@
 "ar": "مكالمة",
 "fr": "appel"
 },
+"carried Sejnane pottery home from Nabeul and scanned it in Florida.": {
+"ar": "حملتا فخار سجنان من نابل ومسحتاه في فلوريدا.",
+"fr": "ont rapporté de Nabeul des poteries de Sejnane et les ont scannées en Floride."
+},
 "cities": {
 "ar": "مدن",
 "fr": "villes"
@@ -1719,6 +1751,10 @@
 "ar": "سلسلة متحدثين",
 "fr": "cycle de conférences"
 },
+"spent the summer in Tunisia with the team: Carthage, Cape Bon, the medina, and Nabeul, where they found": {
+"ar": "قضتا الصيف في تونس مع الفريق: قرطاج، الوطن القبلي، المدينة العتيقة، ونابل، حيث وجدتا",
+"fr": "ont passé l'été en Tunisie avec l'équipe : Carthage, le cap Bon, la médina, et Nabeul, où elles ont trouvé"
+},
 "spent the summer in Tunisia with the team: Carthage, Cape Bon, the medina, and a morning scanning": {
 "ar": "قضتا الصيف في تونس مع الفريق: قرطاج، والوطن القبلي، والمدينة العتيقة، وصباح في مسح",
 "fr": "ont passé l'été en Tunisie avec l'équipe&nbsp;: Carthage, le cap Bon, la médina, et une matinée à scanner"
@@ -1740,8 +1776,8 @@
 "fr": "a enseigné Photogrammetry with Phones en hiver et Splats With Phones en automne. Les participants ont scanné une chapelle à Malte, une rue à Lagos, une maison à Khartoum."
 },
 "taught a forum of technology leaders to scan Roman stone.": {
-"ar": "علّما منتدى من قادة التكنولوجيا كيف يمسحون الحجارة الرومانية.",
-"fr": "ont appris à un forum de responsables des technologies à scanner la pierre romaine."
+"ar": "علّما منتدى من قادة التكنولوجيا كيف يمسحون الحجر الروماني.",
+"fr": "ont appris à un forum de responsables informatiques à scanner la pierre romaine."
 },
 "times Ines's posts about this work were seen on LinkedIn": {
 "ar": "مرة ظهرت فيها منشورات Ines عن هذا العمل على LinkedIn",
