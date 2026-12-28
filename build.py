@@ -9159,6 +9159,12 @@ header.site{display:none}
 .y26s-now .y26s-cap3 figure:nth-child(2){animation-delay:.18s}.y26s-now .y26s-cap3 figure:nth-child(3){animation-delay:.36s}
 @media(max-width:820px){.y26s-cap3{width:100%;height:100%;gap:6px;grid-template-rows:1.1fr 1fr}.y26s-cap3 img,.y26s-cap3 figure:first-child img{aspect-ratio:auto}
 .y26s-cap3 figcaption{font-size:11px;padding:18px 8px 6px}.y26s-cap3 figcaption b{font-size:14px}}
+.y26s-duo img{position:absolute;filter:drop-shadow(0 18px 26px rgba(0,0,0,.55))}
+.y26s-duo1{left:-150px;top:235px;height:44vh;transform:translateY(-50%) rotate(-3deg)}
+.y26s-duo2{right:-200px;top:200px;width:min(23vw,300px);transform:translateY(-50%) rotate(3deg)}
+.y26s-now .y26s-duo img{animation:y26s-pop .8s cubic-bezier(.2,.9,.3,1.2) both}.y26s-now .y26s-duo2{animation-delay:.2s}
+@media(max-width:1100px){.y26s-duo{display:flex;justify-content:center;align-items:flex-end;gap:20px;height:120px;margin-bottom:12px}
+.y26s-duo img{position:static}.y26s-duo1{height:120px;transform:rotate(-3deg)}.y26s-duo2{width:auto;height:96px;transform:rotate(3deg)}}
 .y26s-collage{position:relative;width:min(94%,640px);aspect-ratio:1}
 .y26s-collage img{position:absolute;display:block}
 .y26s-pol{width:47%;aspect-ratio:4/3;object-fit:cover;border:8px solid #fff;border-bottom-width:26px;border-radius:3px;box-shadow:0 22px 50px rgba(0,0,0,.55)}
@@ -9718,6 +9724,10 @@ def build_year_2026():
              '<span class="y26s-credit">Corinthian capital, Byrsa Hill, Carthage</span>',
              model="corinthian-capital-byrsa-hill-carthage.glb"),
         card("people",
+             '<div class="y26s-duo">'
+             f'<img class="y26s-duo1" src="{img("y26-sticker-carthage.png", 900)}" alt="A volunteer at Byrsa Hill in Carthage">'
+             f'<img class="y26s-duo2" src="{img("y26-sticker-lunch.png", 900)}" alt="A volunteer at lunch in Tunis, in a shirt that says Best Day Ever">'
+             '</div>'
              f'<div class="y26s-kick">The community</div><div class="y26s-big" data-n="{n_vol}" data-suf="+">{n_vol}+</div>'
              '<h2 class="y26s-h">people in the Tanit XR community</h2>'
              f'<p class="y26s-p">{n_signups} of them raised their hand through our volunteer form this year, '
