@@ -9416,7 +9416,10 @@ header.site{display:none}
  .y26s-nura img{width:46px}.y26s-nura span{font-size:13px}
  .y26s-faces img{width:66px;height:66px}
  .y26s-hint{bottom:2%}
+ .y26s-slide[data-key=models] .y26s-hint{display:none}
+ .y26s-slide[data-key=models] .y26s-fp{margin-bottom:8px}.y26s-slide[data-key=models] .y26s-fp img{height:64px}
 }
+.y26s.y26s-lock{touch-action:none}
 @media (prefers-reduced-motion:reduce){.y26s *{animation:none!important}}
 </style>"""
 
@@ -9448,6 +9451,11 @@ function show(n){
   canvas.classList.toggle('y26s-on', !!m);
   if (m) view(m, s.dataset.cam || '', s.dataset.around || '');
   stage.querySelector('.y26s-tap').textContent = n === slides.length - 1 ? 'Scroll down for the whole year' : 'Tap to continue';
+  // On a touch screen a swipe belongs to the story until its last card: only there does the page scroll on.
+  stage.classList.toggle('y26s-lock', n < slides.length - 1);
+  // The tap line steps aside when a card's words reach down to it.
+  setTimeout(() => { const tx_ = s.querySelector('.y26s-text'), tap = stage.querySelector('.y26s-tap');
+    if (tx_ && tap) tap.style.opacity = tx_.getBoundingClientRect().bottom > tap.getBoundingClientRect().top - 6 ? 0 : ''; }, 700);
   if (window.tx) tx('year_2026/story/' + (s.dataset.key || n));
 }
 function tick(t){
@@ -9478,6 +9486,8 @@ addEventListener('pointerup', e => {
   if (!held) return; held = false;
   const dx = e.clientX - px, dy = e.clientY - py;
   if (!onCanvas && Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.4) show(at + (dx < 0 ? 1 : -1));
+  else if (!onCanvas && e.pointerType === 'touch' && stage.classList.contains('y26s-lock') && scrollY < 40
+           && Math.abs(dy) > 50 && Math.abs(dy) > Math.abs(dx) * 1.4) { moved = true; show(at + (dy < 0 ? 1 : -1)); }
 });
 addEventListener('pointercancel', () => { held = false; });
 stage.addEventListener('click', e => {
