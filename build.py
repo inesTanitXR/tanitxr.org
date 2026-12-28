@@ -10067,11 +10067,11 @@ def build_year_2026():
         card("weather",
              '<div class="y26s-kick">Whatever the weather</div><h2 class="y26s-h">Snow or heat, <em>we show up</em></h2>'
              '<p class="y26s-p">In January, Dr. Caroline Nickerson pulled a suitcase through the Boston snow to get to Reality Hack. '
-             "In summer in Tunisia it got so hot that the only sensible thing left was to sit down in the shade.</p>"
+             "In summer at Kerkouane it got so hot that the only sensible thing left was to sit down in the shade.</p>"
              '<p class="y26s-p y26s-use">Then we got up and carried on.</p>'
              + nura("I do not feel the weather. I respect the ones who do."),
              trio(("reality-hack-boston-snow-walk.jpg", "Boston, January", "On the way to Reality Hack"),
-                  ("tunisia-summer-heat-break.jpg", "Tunisia, summer", "A break in the shade")).replace("y26s-cap3", "y26s-cap3 y26s-wx", 1)),
+                  ("tunisia-summer-heat-break.jpg", "Kerkouane, summer", "A break in the shade")).replace("y26s-cap3", "y26s-cap3 y26s-wx", 1)),
         card("made",
              '<div class="y26s-kick">Made by hand</div><h2 class="y26s-h">They modelled a country they have <em>never visited</em></h2>'
              f'<p class="y26s-p">{n_made} pieces researched, modelled and given away by volunteers, for a virtual museum '

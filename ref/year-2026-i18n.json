@@ -711,9 +711,9 @@
 "ar": "الأثر بالأرقام",
 "fr": "L'impact en chiffres"
 },
-"In January, Dr. Caroline Nickerson pulled a suitcase through the Boston snow to get to Reality Hack. In summer in Tunisia it got so hot that the only sensible thing left was to sit down in the shade.": {
-"ar": "في يناير، Dr. Caroline Nickerson وحقيبة سفر وسط ثلوج بوسطن، في الطريق إلى Reality Hack. وفي صيف تونس اشتد الحر حتى لم يبق شيء معقول سوى الجلوس في الظل.",
-"fr": "En janvier, Dr. Caroline Nickerson a tiré une valise dans la neige de Boston pour rejoindre Reality Hack. En été en Tunisie, il a fait si chaud que la seule chose raisonnable était de s'asseoir à l'ombre."
+"In January, Dr. Caroline Nickerson pulled a suitcase through the Boston snow to get to Reality Hack. In summer at Kerkouane it got so hot that the only sensible thing left was to sit down in the shade.": {
+"ar": "في يناير، Dr. Caroline Nickerson وحقيبة سفر وسط ثلوج بوسطن، في الطريق إلى Reality Hack. وفي الصيف في كركوان اشتد الحر حتى لم يبق شيء معقول سوى الجلوس في الظل.",
+"fr": "En janvier, Dr. Caroline Nickerson a tiré une valise dans la neige de Boston pour rejoindre Reality Hack. En été à Kerkouane, il a fait si chaud que la seule chose raisonnable était de s'asseoir à l'ombre."
 },
 "In their own words": {
 "ar": "بكلماتهم",
@@ -774,6 +774,10 @@
 "Kerkouane": {
 "ar": "كركوان",
 "fr": "Kerkouane"
+},
+"Kerkouane, summer": {
+"ar": "كركوان، الصيف",
+"fr": "Kerkouane, été"
 },
 "Lamp": {
 "ar": "مصباح",
