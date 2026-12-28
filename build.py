@@ -5109,6 +5109,7 @@ def build_press():
         sections += f'<h2 class="sec-title" style="font-size:30px;margin:46px 0 18px">{title}</h2>' + press_cards([by[k] for k in keys])
     body = f"""
 {page_hero("Press &amp; Recognition", '<a href="about.html">About</a> &nbsp;›&nbsp; Press &amp; Recognition', bg="sv-IMG_1232.jpg", pos="center 30%")}
+<section class="pad-sm" style="padding-bottom:0">{people_strip(EVENT_SHOTS)}</section>
 <section class="pad"><div class="wrap">
 <p class="sec-sub" style="margin:0 0 10px;max-width:800px">Where Tanit XR has been recognized, featured and heard. For
 interviews, talks or media requests write to <a href="mailto:{EMAIL}" style="color:var(--gold-text)">{EMAIL}</a>.</p>
@@ -5266,9 +5267,14 @@ def field_life_block(cloud=False):
 </style>"""
 
 
-def people_strip():
+EVENT_SHOTS = [("reality-hack-team.jpg", "Reality Hack at MIT"), ("IMG_6912.jpg", "ImmerseGT, Atlanta"),
+               ("ets-2026-ines-stage.jpg", "On stage in San Antonio"), ("dc-evening-ines-talk.jpg", "Washington, October"),
+               ("wl-class-talk.jpg", "A class at Washington and Lee"), ("oudhna-dsi-amphitheatre.jpg", "A workshop at Oudhna")]
+
+
+def people_strip(shots=None):
     """The volunteers themselves, straight under the first words of the home page."""
-    shots = [("IMG_1232.jpg", "Walking into El Jem"), ("field-scanning-lion.jpg", "A volunteer, a phone, a statue"),
+    shots = shots or [("IMG_1232.jpg", "Walking into El Jem"), ("field-scanning-lion.jpg", "A volunteer, a phone, a statue"),
              ("aug-PXL_0814_112926.jpg", "Summer in Tunisia"), ("IMG_8391-rotated.jpg", "On the road to a site"),
              ("y26-thursday-call.jpg", "Every Thursday, on a call"), ("oudhna-dsi-team.jpg", "Youssef and Melek at Oudhna")]
     figs = "".join(f'<figure><img src="{img(n, 800)}" alt="{esc(c)}" loading="lazy"><figcaption>{c}</figcaption></figure>'
@@ -5419,6 +5425,7 @@ def build_events():
 </div></section>"""
     body = f"""
 {page_hero("Events", '<a href="about.html">About</a> &nbsp;›&nbsp; Events', bg="IMG_9631.jpg", pos="center 40%")}
+<section class="pad-sm" style="padding-bottom:0">{people_strip(EVENT_SHOTS)}</section>
 <section class="pad-sm"><div class="wrap center" style="max-width:800px">
 <p class="sec-sub" style="margin:0 auto">Talks, hackathons, workshops and evenings where you can meet Tanit XR, and the ones we have already done.</p>
 </div></section>
@@ -9487,6 +9494,24 @@ stage.querySelector('.y26s-pause').addEventListener('click', e => { paused = !pa
 stage.querySelector('.y26s-prev').addEventListener('click', () => show(at - 1));
 stage.querySelector('.y26s-next').addEventListener('click', () => show(at + 1));
 stage.querySelectorAll('.y26s-replay').forEach(b => b.addEventListener('click', () => show(0)));
+// What we learn for next year: which button on which card gets pressed, who finishes, who replays,
+// and how long people stay. Each is one counted event, with no personal data.
+stage.addEventListener('click', e => {
+  const l = e.target.closest('a[href],button.y26s-share,.y26s-chips button');
+  if (!l || !window.tx) return;
+  const card = (stage.querySelector('.y26s-now') || {dataset:{}}).dataset.key || 'bar';
+  const what = l.classList.contains('y26s-share') ? 'share' : l.closest('.y26s-chips') ? 'piece'
+    : /donors\.tuesday|donate/i.test(l.href || '') ? 'donate'
+    : (l.getAttribute('href') || '').replace(/^https?:\/\/(www\.)?/, '').replace(/^mailto:.*/, 'email').replace(/\.html.*$|[?#].*$/g, '').replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '').slice(0, 40);
+  tx('year_2026/click/' + card + '/' + what);
+}, true);
+(function(){
+  const t0 = Date.now(), marks = [[30,'30s'],[60,'1min'],[180,'3min'],[300,'5min']];
+  let i = 0;
+  setInterval(() => { if (document.hidden || i >= marks.length) return;
+    if ((Date.now() - t0) / 1000 >= marks[i][0]) { if (window.tx) tx('year_2026/time/' + marks[i][1]); i++; } }, 5000);
+  if (window.tx) tx('year_2026/open/' + (document.documentElement.lang || 'en') + '/' + (innerWidth < 821 ? 'phone' : 'desktop'));
+})();
 stage.querySelectorAll('.y26s-share').forEach(b => b.addEventListener('click', async () => {
   const url = location.href.split('#')[0], title = 'Tanit XR: our 2026';
   try {
