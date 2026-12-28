@@ -297,6 +297,10 @@
 "ar": "ملكة، ومحاضرة، وأول منحة في واشنطن",
 "fr": "Une reine, une conférence et une première subvention à Washington"
 },
+"A queen, a talk and a new grant in Washington": {
+"ar": "ملكة ومحاضرة ومنحة جديدة في واشنطن",
+"fr": "Une reine, une conférence et une nouvelle subvention à Washington"
+},
 "A scan from the Splats With Phones course": {
 "ar": "مسح من دورة Splats With Phones",
 "fr": "Un scan du cours Splats With Phones"
@@ -844,6 +848,10 @@
 "ar": "معظم عمل Tanit XR يجري على الشاشة، عبر نحو اثنتي عشرة منطقة زمنية.",
 "fr": "L'essentiel de Tanit XR se passe sur un écran, à travers une douzaine de fuseaux horaires."
 },
+"Most of the trips, the tools and the hosting still come out of our founders' own pockets.": {
+"ar": "معظم الرحلات والأدوات والاستضافة ما زالت تُدفع من جيوب مؤسسينا.",
+"fr": "La plupart des sorties, des outils et de l'hébergement sortent encore de la poche de nos fondateurs."
+},
 "Murex Shell - Murex Brandaris": {
 "ar": "صدفة الموريكس - Murex Brandaris"
 },
@@ -1118,6 +1126,10 @@
 "Somebody believed in us first. You could be next.": {
 "ar": "هناك من آمن بنا أولًا. قد تكون أنت التالي.",
 "fr": "Quelqu'un a cru en nous en premier. Le prochain, ce pourrait être vous."
+},
+"Somebody believed in us. You could be next.": {
+"ar": "هناك من آمن بنا. قد تكون أنت التالي.",
+"fr": "Quelqu'un a cru en nous. Vous pourriez être le prochain."
 },
 "Somebody is always awake at Tanit XR. That is the point.": {
 "ar": "هناك دائمًا من هو مستيقظ في Tanit XR. وهذا هو المقصود.",
@@ -1754,6 +1766,10 @@
 "new people followed along this year": {
 "ar": "متابع جديد هذا العام",
 "fr": "nouvelles personnes nous ont suivis cette année"
+},
+"newest grant": {
+"ar": "أحدث منحة لنا",
+"fr": "nouvelle subvention"
 },
 "newsletter editions": {
 "ar": "عددًا من النشرة",

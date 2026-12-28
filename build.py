@@ -9916,7 +9916,7 @@ def build_year_2026():
               "with the Tunisian press.</p>"
               '<p><a href="news/a-phone-scanning-workshop-in-the-ruins-of-oudhna.html">Read about the workshop</a></p>',
               pic("oudhna-dsi-team.jpg", "Youssef Lakdhar and Melek Said at Oudhna", tall=True)),
-        month("Dec", "december", "A queen, a talk and a first grant in Washington",
+        month("Dec", "december", "A queen, a talk and a new grant in Washington",
               "<p><b>Julia Moreno-Molen</b> asked <i>Was Queen Elissa real?</i> in an online talk, and Ines spoke at the "
               "<b>EMERGE</b> lunch and learn, a University of Florida citizen science project.</p>"
               "<p>Then a gift to end the year: the <b>Awesome Foundation</b> in Washington, DC funded <i>Scan What "
@@ -10228,12 +10228,12 @@ def build_year_2026():
     cards.append(card("grant",
              fp(("wl-class-scanning.jpg", "A scanning workshop, October"), ("dc-evening-ines-talk.jpg", "Washington, where it was won")) +
              '<div class="y26s-kick">December, Washington</div><div class="y26s-big">$1,000</div>'
-             '<h2 class="y26s-h">Our <em>first grant</em></h2>'
+             '<h2 class="y26s-h">Our <em>newest grant</em></h2>'
              '<p class="y26s-p">The Awesome Foundation in Washington, DC funded <b>Scan What Matters</b>, where families '
              "will bring their own treasures and leave with them scanned in 3D.</p>"
-             '<p class="y26s-p y26s-use">Until then, the trips, the tools and the hosting came out of '
+             '<p class="y26s-p y26s-use">Most of the trips, the tools and the hosting still come out of '
              "our founders' own pockets.</p>"
-             + nura("Somebody believed in us first. You could be next."), wide=True))
+             + nura("Somebody believed in us. You could be next."), wide=True))
     cards.append(card("gift",
              '<div class="y26s-kick">Next year</div><h2 class="y26s-h">What your gift does in <em>2027</em></h2>'
              ''
