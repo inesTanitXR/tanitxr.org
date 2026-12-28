@@ -9987,14 +9987,14 @@ def build_year_2026():
     crew = "".join(f'<img src="{img(p["photo"], 300)}" alt="{esc(p["name"])}">'
                    for p in [q for q in TEAM + COMMUNITY if q.get("photo")][:7])
     faces = "".join(f'<img src="{img(p["photo"], 300)}" alt="{esc(p["name"])}">' for p in TEAM + COMMUNITY if p.get("photo"))
-    cities = "".join((f'<li><img src="{img(ph, 600)}" alt="">' if ph else '<li class="y26s-plain">')
+    cities = "".join((f'<li><img src="{img(ph, 600)}" alt=""{" style=\'object-position:50% 20%\'" if ph == "caroline2.png" else ""}>' if ph else '<li class="y26s-plain">')
                      + f"<span><b>{c}</b>{w}</span></li>" for c, w, ph in [
         ("Boston", "Reality Hack at MIT", "reality-hack-team.jpg"),
-        ("Miami", "Miami XR, a lightning talk", "sv-IMG_8547.jpg"),
+        ("Miami", "Miami XR, a lightning talk", "caroline2.png"),
         ("Atlanta", "ImmerseGT at Georgia Tech", "IMG_6912.jpg"),
         ("El Jem", "Our paper, in three languages", "el-jem.jpg"),
         ("San Antonio", "On stage at ETS", "ets-2026-ines-stage.jpg"),
-        ("Long Beach", "AWE USA and the Auggies", "ines-byrsa-column.jpg"),
+        ("Long Beach", "AWE USA and the Auggies", "auggie-awards-2026-room.jpg"),
         ("Gainesville", "CityCamp Hack Day", "img_4606-copy.jpg"),
         ("Washington", "The Embassy of Tunisia", "dc-evening-ines-talk.jpg"),
         ("Lexington", "Washington and Lee", "wl-class-student-vr.jpg"),
