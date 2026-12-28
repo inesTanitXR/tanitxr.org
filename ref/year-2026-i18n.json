@@ -252,6 +252,10 @@
 "Al Jazeera": {
 "ar": "الجزيرة"
 },
+"All of this was done by volunteers, in their evenings. Gifts cover what the work costs: trips to Tunisia, equipment, hosting and storage, and the events that bring us together.\nThere is a place for you here too, whether you scan, model, write, draw or translate.": {
+"ar": "كل هذا أنجزه متطوعون في أمسياتهم. التبرعات تغطي تكاليف هذا العمل: الرحلات إلى تونس، والمعدات، والاستضافة والتخزين، والفعاليات التي تجمعنا.\nولك مكان بيننا أيضًا، سواء كنت تمسح أو تصمّم أو تكتب أو ترسم أو تترجم.",
+"fr": "Tout cela a été fait par des bénévoles, sur leurs soirées. Les dons couvrent ce que ce travail coûte : les voyages en Tunisie, le matériel, l’hébergement et le stockage, et les événements qui nous réunissent.\nIl y a une place pour vous ici aussi, que vous scanniez, modélisiez, écriviez, dessiniez ou traduisiez."
+},
 "All of this was done by volunteers, in their evenings. We want to pay the people who do this work, and scan what is still at risk. A gift of any size gets us there.": {
 "ar": "كل هذا أنجزه متطوعون في أمسياتهم. نريد أن ندفع أجرًا لمن يقومون بهذا العمل، وأن نمسح ما زال مهدَّدًا. أي تبرع، مهما كان حجمه، يقرّبنا من ذلك.",
 "fr": "Tout cela a été fait par des bénévoles, sur leurs soirées. Nous voulons rémunérer les personnes qui font ce travail, et scanner ce qui est encore menacé. Un don, quel que soit son montant, nous en rapproche."
@@ -259,6 +263,10 @@
 "All of this was done by volunteers, in their evenings. We want to pay the people who do this work. A gift of\nany size helps, and there is a place for you here too, whether you scan, model, write, draw or translate.": {
 "ar": "كل هذا أنجزه متطوعون في أمسياتهم. نريد أن ندفع أجرًا لمن يقومون بهذا العمل. أي تبرع، مهما كان حجمه، يساعد، ولك مكان بيننا أيضًا، سواء كنت تمسح أو تصمّم أو تكتب أو ترسم أو تترجم.",
 "fr": "Tout cela a été fait par des bénévoles, sur leurs soirées. Nous voulons rémunérer les personnes qui font ce travail. Un don,\nquel que soit son montant, nous aide, et il y a une place pour vous ici aussi, que vous scanniez, modélisiez, écriviez, dessiniez ou traduisiez."
+},
+"All of this was done by volunteers, in their evenings. Your gift covers what the work costs: trips to Tunisia, equipment, hosting and storage, and the events that bring us together.": {
+"ar": "كل هذا أنجزه متطوعون في أمسياتهم. تبرعك يغطي تكاليف هذا العمل: الرحلات إلى تونس، والمعدات، والاستضافة والتخزين، والفعاليات التي تجمعنا.",
+"fr": "Tout cela a été fait par des bénévoles, sur leurs soirées. Votre don couvre ce que ce travail coûte : les voyages en Tunisie, le matériel, l’hébergement et le stockage, et les événements qui nous réunissent."
 },
 "All press and talks": {
 "ar": "كل التغطيات والمحاضرات",
@@ -510,6 +518,10 @@
 "ImmerseGT at Georgia Tech": {
 "ar": "ImmerseGT في Georgia Tech",
 "fr": "ImmerseGT à Georgia Tech"
+},
+"ImmerseGT, Atlanta": {
+"ar": "ImmerseGT، أتلانتا",
+"fr": "ImmerseGT, Atlanta"
 },
 "Impact in numbers": {
 "ar": "الأثر بالأرقام",
@@ -987,6 +999,10 @@
 "ar": "Unique Mappers، أكثر من 500 عالِم مواطن، يمسحون تراثهم بأنفسهم",
 "fr": "Les Unique Mappers, plus de 500 scientifiques citoyens, qui scannent leur propre patrimoine"
 },
+"The Unique Mappers, Nigeria": {
+"ar": "يونيك مابرز، نيجيريا",
+"fr": "Les Unique Mappers, Nigeria"
+},
 "The class": {
 "ar": "الدرس",
 "fr": "Le cours"
@@ -1054,6 +1070,10 @@
 "This is their scan. Drag it. The sea has covered some of this again.": {
 "ar": "هذا مسحهما. اسحبه. البحر غطّى جزءًا منه من جديد.",
 "fr": "Voici leur scan. Faites-le tourner. La mer en a déjà recouvert une partie."
+},
+"This is what it looks like": {
+"ar": "هكذا تبدو لقاءاتنا",
+"fr": "Voilà à quoi ça ressemble"
 },
 "This is where I live, so I was at all of them.": {
 "ar": "هنا أسكن أنا، لذلك حضرتها كلها.",
@@ -1126,6 +1146,10 @@
 "Volunteers who have never been to Tunisia modelled it": {
 "ar": "متطوعون لم يزوروا تونس قط صمّموها بالأبعاد الثلاثية",
 "fr": "Des bénévoles qui n'ont jamais mis les pieds en Tunisie l'ont modélisée"
+},
+"Walking a site together": {
+"ar": "نمشي في الموقع معًا",
+"fr": "Sur un site, ensemble"
 },
 "Wall Lamp": {
 "ar": "مصباح جداري"
