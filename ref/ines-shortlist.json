@@ -76,9 +76,9 @@
   },
   {
    "slug": "fivars-2027-festival-of-international-virtual-augmented-real",
-   "deadline": "January 24, 2027",
+   "deadline": "February 7, 2027",
    "status": "new",
-   "reason": "Festival of VR/AR stories (VR, 360°, WebXR, live and spatial performance, installation) submitting via FilmFreeway — a cheap route to exhibit an XR heritage piece, and WebXR is accepted so there is no headset distribution to solve. Deadlines re-verified September 21, 2026 on fivars.net: earlybird September 24, 2026 (the lowest fee, 3 days away), regular November 24, late December 24, extended January 24, 2027; notifications February 7, festival February 22 to March 9, 2027 in Los Angeles and online."
+   "reason": "Festival of VR/AR stories (VR, 360°, WebXR, live and spatial performance, installation) submitting via FilmFreeway — a cheap route to exhibit an XR heritage piece, and WebXR is accepted so there is no headset distribution to solve. Deadlines re-verified September 21, 2026 on fivars.net: earlybird September 24, 2026 (the lowest fee, 3 days away), regular November 24, late December 24, extended January 24, 2027; notifications February 7, festival February 22 to March 9, 2027 in Los Angeles and online. Dec 28: fivars.net now shows a late deadline of January 24 and an extended one of February 7, 2027."
   },
   {
    "slug": "voqal-partners-fellowship-2027",
@@ -439,11 +439,11 @@
   },
   {
    "slug": "unesco-world-heritage-volunteers-2027",
-   "deadline": null,
-   "status": "watch",
-   "reason": "Call usually opens November or December; the 2026 call was due January 5, 2026. Idea: a one-week scan camp at Dougga, Kerkouane or El Jem with Splats With Phones as the training track. Needs the site manager's cooperation, i.e. an INP letter. Set the deadline when the 2027 call posts.",
+   "deadline": "January 24, 2027, 23:59 Paris time (5:59 pm Eastern)",
+   "status": "new",
+   "reason": "The 2027 call opened December 18 and is now on the board. Call usually opens November or December; the 2026 call was due January 5, 2026. Idea: a one-week scan camp at Dougga, Kerkouane or El Jem with Splats With Phones as the training track. Needs the site manager's cooperation, i.e. an INP letter. Eligibility doubt: the applicant has to be an organization legally registered in the country of the camp, so this needs a Tunisian partner to apply with Tanit XR, and the label comes with no money.",
    "title": "UNESCO World Heritage Volunteers 2027 (Tanit XR scan camp)",
-   "url": "https://whc.unesco.org/en/world-heritage-volunteers/",
+   "url": "https://whc.unesco.org/en/news/2946",
    "added": "2026-09-27",
    "source": "Ines's other Claude chat, pasted Sept 27"
   },
@@ -1066,6 +1066,36 @@
    "reason": "From your Instagram save, Dec 25. Personal, not for the newsletter. Submit one artwork to be the featured artist on the convention's 2027 merchandise; no AI work. The January 20 date is from their post only: the form needs a Google sign-in, so the fee, prize and who keeps the rights are not checked. Read those on the form before sending anything.",
    "added": "2026-12-26",
    "source": "share"
+  },
+  {
+   "slug": "421-artist-residency-program-2027-421-arts-campus-abu-dhabi",
+   "title": "421 Artist Residency Program 2027, Abu Dhabi",
+   "deadline": "January 3, 2027, 11:59 pm UAE time (2:59 pm Eastern)",
+   "status": "new",
+   "url": "https://www.421.online/en/opportunities/residency-program-2026/",
+   "reason": "From your own Instagram save (Dec 26). Five months with travel, housing, a stipend and a production budget, for artists from North Africa; the July 5 to December 5, 2027 cohort starts after Korea. Eligibility doubt: you cannot be enrolled in a degree, and five months away from DC is a lot alongside Froliq.",
+   "added": "2026-12-28",
+   "source": "board"
+  },
+  {
+   "slug": "siggraph-2027-immersive-pavilion-and-spatial-storytelling",
+   "title": "SIGGRAPH 2027 Immersive Pavilion and Spatial Storytelling",
+   "deadline": "February 23, 2027, 22:00 UTC (5 pm Eastern)",
+   "status": "new",
+   "url": "https://s2027.siggraph.org/program/immersive-pavilion/",
+   "reason": "Free to submit, any country, and one free Full Conference registration per accepted piece; the Tanit XR virtual museum or Explore in 3D could go in as a VR piece in Anaheim, August 8 to 12, 2027, after you are back from Korea. Travel is at your own cost.",
+   "added": "2026-12-28",
+   "source": "board"
+  },
+  {
+   "slug": "the-polys-2027-7th-polys-webxr-and-immersive-awards",
+   "title": "The Polys 2027, WebXR and immersive awards",
+   "deadline": "January 31, 2027",
+   "status": "new",
+   "url": "https://thepolys.com/the-polys/",
+   "reason": "A free nomination form, and Explore in 3D is WebXR released in 2026, so it could be nominated for Education or Experience of the Year. Eligibility doubt: the awards ask for work designed headset-first, and Explore is browser-first with a VR mode.",
+   "added": "2026-12-28",
+   "source": "board"
   }
  ]
 }

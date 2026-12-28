@@ -1528,7 +1528,7 @@
   {
    "slug": "fivars-2027-festival-of-international-virtual-augmented-real",
    "title": "FIVARS 2027, Festival of International Virtual & Augmented Reality Stories",
-   "desc": "A long-running, artist-friendly festival for VR and MR stories, 360° cinema, live and spatial performance, WebXR and installation work, held in Los Angeles and online February 22 – March 9, 2027. Rolling deadlines: earlybird September 24, regular November 24, late December 24, extended January 24, 2027 (fees on FilmFreeway). Notifications February 7.",
+   "desc": "A long-running, artist-friendly festival for VR and MR stories, 360° cinema, live and spatial performance, WebXR and installation work, held in Los Angeles and online February 22 – March 9, 2027. Rolling deadlines: earlybird September 24, regular November 24, late January 24, 2027 and extended February 7, 2027 (fees on FilmFreeway).",
    "type": "Open Call",
    "eligibility": [
     "Artists",
@@ -1538,7 +1538,7 @@
    "country": "",
    "mode": "Hybrid",
    "deadline_type": null,
-   "deadline_date": "January 24, 2027",
+   "deadline_date": "February 7, 2027",
    "url": "https://fivars.net/"
   },
   {
@@ -2625,7 +2625,7 @@
    "country": "",
    "mode": "In-person",
    "deadline_type": null,
-   "deadline_date": "January 18, 2027",
+   "deadline_date": "March 8, 2027",
    "url": "https://filmfreeway.com/Raindance"
   },
   {
@@ -3490,7 +3490,7 @@
    "country": "",
    "mode": "In-person",
    "deadline_type": null,
-   "deadline_date": "February 5, 2027",
+   "deadline_date": "July 16, 2027",
    "url": "https://filmfreeway.com/ByronBayInternationalFilmFestival"
   },
   {
@@ -4159,6 +4159,22 @@
    "deadline_type": null,
    "deadline_date": "June 20, 2027",
    "url": "https://filmfreeway.com/korcashortfest"
+  },
+  {
+   "slug": "unesco-world-heritage-volunteers-2027-call-for-projects",
+   "title": "UNESCO World Heritage Volunteers 2027, Call for Projects",
+   "desc": "UNESCO's World Heritage Centre invites youth organizations, NGOs, institutions and public authorities to run a volunteer action camp at a World Heritage or Tentative List site in 2027. Selected projects join the World Heritage Volunteers campaign and network; there is no grant, so organizers fund their own camp. Apply through the online form by January 24, 2027, 23:59 Paris time.",
+   "type": "Program",
+   "eligibility": [
+    "Non-profits",
+    "Youth"
+   ],
+   "region": "Global",
+   "country": "",
+   "mode": "In-person",
+   "deadline_type": null,
+   "deadline_date": "January 24, 2027",
+   "url": "https://whc.unesco.org/en/news/2946"
   }
  ]
 }

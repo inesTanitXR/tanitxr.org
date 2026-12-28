@@ -1840,3 +1840,18 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 👉 https://filmfreeway.com/korcashortfest
 
 | KO:SH Film Fest | no LinkedIn page found |
+
+
+### 🏛 UNESCO World Heritage Volunteers 2027, Call for Projects
+
+<!-- 2026-12-28 board check: from the watch list, read on whc.unesco.org today. Edition 23 candidate if it goes out before January 24. -->
+
+📅 Deadline: January 24, 2027, 23:59 Paris time
+
+📍 In person: a volunteer camp at a World Heritage or Tentative List site in 2027
+
+👥 Youth organizations, NGOs, institutions and public authorities. Free; there is no grant, organizers fund their own camp
+
+✏️ Run an action camp where young volunteers help protect and promote a World Heritage site. Selected projects join the World Heritage Volunteers campaign and its network.
+
+👉 https://whc.unesco.org/en/news/2946
