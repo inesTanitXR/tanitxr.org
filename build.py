@@ -4851,6 +4851,7 @@ mentor students, attend events together, and share Tunisian culture with people 
 Everything we make is free and open.</p></div>
 {community_mosaic()}
 </div></section>
+{tunisia_team_block(cloud=True)}
 {field_life_block(cloud=False)}
 
 <section class="pad" style="background:var(--cloud)"><div class="wrap">
@@ -5269,7 +5270,7 @@ def people_strip():
     """The volunteers themselves, straight under the first words of the home page."""
     shots = [("IMG_1232.jpg", "Walking into El Jem"), ("field-scanning-lion.jpg", "A volunteer, a phone, a statue"),
              ("aug-PXL_0814_112926.jpg", "Summer in Tunisia"), ("IMG_8391-rotated.jpg", "On the road to a site"),
-             ("y26-thursday-call.jpg", "Every Thursday, on a call"), ("oudhna-dsi-team.jpg", "Phones out at Oudhna")]
+             ("y26-thursday-call.jpg", "Every Thursday, on a call"), ("oudhna-dsi-team.jpg", "Youssef and Melek at Oudhna")]
     figs = "".join(f'<figure><img src="{img(n, 800)}" alt="{esc(c)}" loading="lazy"><figcaption>{c}</figcaption></figure>'
                    for n, c in shots)
     return f"""<div class="pp-strip">{figs}</div>
@@ -5305,6 +5306,26 @@ addEventListener('pointermove',function(e){{if(hold&&e.pointerType==='mouse')v.s
 addEventListener('pointerup',function(){{if(hold){{v.classList.remove('pn-drag');setTimeout(function(){{hold=false}},2500)}}}});
 v.addEventListener('touchstart',function(){{hold=true}},{{passive:true}});v.addEventListener('touchend',function(){{setTimeout(function(){{hold=false}},2500)}},{{passive:true}});
 }})}})();</script>"""
+
+
+def tunisia_team_block(cloud=False):
+    """Melek Said and Youssef Lakdhar, the team on the ground: their photo, what they did this year, Melek's film."""
+    bg = ' style="background:var(--cloud)"' if cloud else ""
+    return f"""<section class="pad tt-sec"{bg}><div class="wrap tt-grid">
+<figure><img src="{img("oudhna-dsi-team.jpg", 900)}" alt="Youssef Lakdhar and Melek Said at Oudhna" loading="lazy"><figcaption>Youssef and Melek at Oudhna, November 2026</figcaption></figure>
+<div><div class="eyebrow">On the ground in Tunisia</div>
+<h2 class="sec-title">Melek and Youssef</h2>
+<p><b>Melek Said</b>, our Regional Manager, and <b>Youssef Lakdhar</b> are our team in Tunisia. Days after Storm Harry they walked out to Neapolis with their phones and scanned what the sea had uncovered. In November they taught a forum of technology leaders to scan Roman stone at Oudhna. Melek also filmed our summer: Kerkouane, Carthage and the bay.</p>
+<p><a href="team/melek-said.html" style="color:var(--gold-text);font-weight:700">Meet Melek →</a> &nbsp;
+<a href="news/storm-harry-neapolis-and-a-digital-moment-of-preservation.html" style="color:var(--gold-text);font-weight:700">The storm story →</a></p></div>
+<figure><video src="{vid("tunisia-carthage.mp4")}" poster="{img("tunisia-carthage-poster.jpg", 1000)}" autoplay muted loop playsinline preload="metadata" aria-label="Carthage, filmed by Melek Said"></video><figcaption>Carthage, filmed by Melek Said</figcaption></figure>
+</div></section>
+<style>.tt-grid{{display:grid;grid-template-columns:.8fr 1.1fr 1fr;gap:34px;align-items:center}}
+.tt-grid figure{{margin:0}}.tt-grid img,.tt-grid video{{width:100%;display:block;border-radius:14px;object-fit:cover;box-shadow:0 14px 34px rgba(0,0,0,.18);background:#161b20}}
+.tt-grid img{{aspect-ratio:3/4}}.tt-grid video{{aspect-ratio:4/5}}
+.tt-grid figcaption{{font-size:13px;opacity:.7;margin-top:8px}}
+@media(max-width:900px){{.tt-grid{{grid-template-columns:1fr 1fr;gap:16px}}.tt-grid>div{{grid-column:1/-1;order:-1}}}}
+</style>"""
 
 
 def scan_day_block():
@@ -6962,6 +6983,7 @@ def build_people():
             for p in people)
     body = f"""
 {page_hero("Our People", "Our People", bg="sv-IMG_1315.jpg", pos="center 30%")}
+<section class="pad-sm" style="padding-bottom:0">{people_strip()}</section>
 <section class="pad"><div class="wrap center">
 <div class="eyebrow">Meet the team</div>
 <h2 class="sec-title">Core Team</h2>
@@ -8962,6 +8984,7 @@ def build_partners():
     gets_html = "".join(f'<li>{esc(g)}</li>' for g in gets)
     body = f"""
 {page_hero("Partner with us", "Partner with us", bg="sv-IMG_0511.jpg")}
+<section class="pad-sm" style="padding-bottom:0">{people_strip()}</section>
 <section class="pad"><div class="wrap">
 <div class="center" style="max-width:760px;margin:0 auto 44px">
 {art_spot("alyssa-illustration-2.png", "A globe with Tanit XR volunteers standing on every continent")}
@@ -8977,6 +9000,7 @@ team a real part in it. Workshops, talks and consulting for institutions are par
 <p class="sec-sub center" style="margin:0 auto 26px;max-width:640px">Pick one, or shape one with us. We build each partnership around your team and your budget.</p>
 <div class="acts">{offer_html}</div>
 </div></section>
+{tunisia_team_block(cloud=True)}
 <section class="band pad"><div class="wrap center">
 <div class="eyebrow">Start the conversation</div>
 <h2 class="sec-title">Fifteen minutes is enough to see if this fits</h2>
@@ -9049,6 +9073,7 @@ def build_impact():
                   for n, w, src, d in rows if n)
     body = f"""
 {page_hero("Impact in numbers", '<a href="about.html">About</a> &nbsp;›&nbsp; Impact', bg="sv-IMG_0511.jpg", pos="center 40%")}
+<section class="pad-sm" style="padding-bottom:0">{people_strip()}</section>
 <section class="pad"><div class="wrap" style="max-width:860px">
 <div class="eyebrow">What we count, and how</div>
 <h2 class="sec-title">Every number here has a source and a date</h2>
