@@ -221,6 +221,10 @@
 "ar": "صف مسح حرمه الجامعي",
 "fr": "Une classe qui a scanné son campus"
 },
+"A community field trip with local volunteers": {
+"ar": "رحلة ميدانية جماعية مع متطوعين محليين",
+"fr": "Une sortie de terrain avec des bénévoles locaux"
+},
 "A community scanning day with local volunteers": {
 "ar": "يوم مسح جماعي مع متطوعين محليين",
 "fr": "Une journée de scan avec des bénévoles locaux"
@@ -236,6 +240,10 @@
 "A field trip to Cape Bon": {
 "ar": "رحلة ميدانية إلى الوطن القبلي",
 "fr": "Une sortie de terrain au cap Bon"
+},
+"A field trip: transport, mobile data and storage": {
+"ar": "رحلة ميدانية: التنقل وبيانات الهاتف والتخزين",
+"fr": "Une sortie de terrain : transport, données mobiles et stockage"
 },
 "A free workshop or course session": {
 "ar": "ورشة أو حصة دراسية مجانية",

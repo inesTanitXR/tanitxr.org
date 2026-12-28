@@ -4640,7 +4640,7 @@ We are applying for grants and building partnerships to change that. Donations k
 volunteer hours, optimizing and publishing models, the virtual museum, scanning and site clean-up days, our free course
 and workshops, and better equipment. Here is what a donation does:</p>
 <div class="money">
-<div><b>$25</b><span>A scanning day for a volunteer: transport, mobile data for uploads, backups.</span></div>
+<div><b>$25</b><span>A field trip for a volunteer: transport, mobile data for uploads, backups.</span></div>
 <div><b>$50</b><span>A month of hosting and tools for the archive and the volunteers who optimize models.</span></div>
 <div><b>$250</b><span>A free workshop or course session for the community, Splats With Phones, history lessons, mentoring.</span></div>
 <div><b>$1,000</b><span>Toward the virtual museum and, one day, a professional scanner like the XGRIDS PortalCam.</span></div>
@@ -4835,7 +4835,7 @@ def build_community():
     steps = [
         ("Fill the volunteer form", "Tell us what you like doing, scanning, 3D, writing, design, research, teaching."),
         ("Join Slack and the Thursday call", "A member of the team welcomes you, and you meet everyone on the next call, Thursdays at 12 pm Eastern."),
-        ("Pick a first task", "Optimize a scan, write the history of an object, model something Tunisian, or plan a scanning trip."),
+        ("Pick a first task", "Optimize a scan, write the history of an object, model something Tunisian, or plan a field trip."),
         ("Once accepted, create your profile", "Accepted volunteers get their own page here: your scans, models and articles are credited to you."),
     ]
     steps_html = "".join(f'<div><b>{t}</b><p style="color:var(--gray);font-size:14.5px;margin-top:6px">{d}</p></div>' for t, d in steps)
@@ -5049,7 +5049,7 @@ def build_services():
 <p class="sec-sub" style="margin:0">A few things our leadership team can do for organizations, never our
 volunteers’ work, which is not for sale. Grassroots heritage and community groups get our help for free; institutions,
 companies and funders pay a low rate that goes straight back into the community, hosting, tools, training and
-scanning days.</p></div>
+field trips.</p></div>
 <div class="acts" style="margin-top:0">{cards}</div>
 </div></section>
 
@@ -5351,7 +5351,7 @@ def scan_day_block():
 
 
 REELS = [
-    ("DQzoh8kjMxS", "reel-DQzoh8kjMxS.jpg", "A day out scanning"),
+    ("DQzoh8kjMxS", "reel-DQzoh8kjMxS.jpg", "A day out in the field"),
     ("DRQHsRRjKcT", "reel-DRQHsRRjKcT.jpg", "Inside the amphitheatre of El Jem"),
     ("DQ7TSw5jHVg", "reel-DQ7TSw5jHVg.jpg", "Zriba El Alia, the village in the hills"),
     ("DUGe2gOEbh0", "reel-DUGe2gOEbh0.jpg", "Scanning a Roman statue"),
@@ -7683,7 +7683,7 @@ def build_volunteer():
          "write, design, research, teach, translate, organise trips, model objects, clean up scans, apply for "
          "grants and run our social media. If you are curious about Tunisia's history, there is a place for you."),
         ("Can I volunteer remotely?",
-         "Yes. Only the scanning trips in Tunisia are in person. Cleaning up scans, 3D modelling, XR development, research, writing, translation and design all happen online, and the weekly call is on Zoom."),
+         "Yes. Only the field trips in Tunisia are in person. Cleaning up scans, 3D modelling, XR development, research, writing, translation and design all happen online, and the weekly call is on Zoom."),
         ("I know Blender or photogrammetry. What would I do?",
          "Take a raw phone scan and make it ready for the web, AR and VR: clean the mesh, reduce the polygon count and fix the textures. Or model a heritage object by hand for the virtual museum. Your name goes on every model you work on."),
         ("Is it paid?",
@@ -7742,7 +7742,7 @@ objects by hand, like these.</p></div>
 <div class="eyebrow">Become a volunteer</div>
 <h2 class="sec-title">Come and help us keep Tunisia’s history</h2>
 <p class="sec-sub" style="color:rgba(255,255,255,.82)">Everything on this site was made by volunteers, on
-Thursday calls and weekend scanning trips. Whatever time you have, there is a piece of this that is yours to
+Thursday calls and weekend field trips. Whatever time you have, there is a piece of this that is yours to
 do.</p>
 <a class="btn btn-gold" href="{VOLUNTEER_FORM_URL}" target="_blank" rel="noopener">Volunteer</a>
 </div></section>"""
@@ -9040,7 +9040,7 @@ def build_support():
 <p>Tanit XR is run entirely by volunteers. Nobody is paid, and most of what you see here, the scanning
 trips, the tools, the hosting, the hackathon prizes, has so far been paid out of our founders' own pockets.
 That cannot last, and it should not.</p>
-<p>A donation goes straight into the work: a volunteer's bus fare and mobile data for a day of scanning, a
+<p>A donation goes straight into the work: a volunteer's bus fare and mobile data for a field trip, a
 month of hosting for the free archive, a workshop that teaches someone in Tunisia to capture their own
 heritage, and one day a proper scanner so the community can record more than a phone allows. Here is what
 each amount does.</p>
@@ -9055,7 +9055,7 @@ target="_blank" rel="noopener">DONATE HERE</a></p>
 through our fiscal sponsor, Florida Community Innovation, a U.S. 501(c)(3) nonprofit.</p>
 </div></section>"""
     page("support.html", "Support", body,
-         desc="Support Tanit XR: donations are tax deductible through our fiscal sponsor, Florida Community Innovation, and pay for scanning trips, training and the free 3D archive. Nobody here is paid.")
+         desc="Support Tanit XR: donations are tax deductible through our fiscal sponsor, Florida Community Innovation, and pay for field trips, training and the free 3D archive. Nobody here is paid.")
 
 
 def build_impact():
@@ -10155,10 +10155,10 @@ def build_year_2026():
              '<div class="y26s-kick">Next year</div><h2 class="y26s-h">What your gift does in <em>2027</em></h2>'
              ''
              '<div class="y26s-badges y26s-tiers">' + "".join(f"<span><b>{a}</b>{b}</span>" for a, b in [
-                 ("$25", "A day of scanning: transport, mobile data and storage"),
+                 ("$25", "A field trip: transport, mobile data and storage"),
                  ("$50", "A month of hosting and software for the free archive"),
                  ("$250", "A free workshop or course session"),
-                 ("$500", "A community scanning day with local volunteers"),
+                 ("$500", "A community field trip with local volunteers"),
                  ("$1,000", "The virtual museum, and saving for a proper scanner")]) + "</div>"
              f'<div class="y26s-go"><a class="btn btn-gold" href="{DONATE_FORM}" target="_blank" rel="noopener">Give now</a></div>'
              '<span class="y26s-credit">Tax deductible in the United States through Florida Community Innovation.</span>',

@@ -131,7 +131,7 @@ FR = {
     ">Come scan with us</h2>": ">Venez scanner avec nous</h2>",
     "Short videos from our days out: the drive, the site, the phones, the people.": "De courtes vidéos de nos sorties : la route, le site, les téléphones, les gens.",
     ">More videos on Instagram</a>": ">Plus de vidéos sur Instagram</a>",
-    "A day out scanning": "Une journée de scan",
+    "A day out in the field": "Une journée sur le terrain",
     "Inside the amphitheatre of El Jem": "Dans l’amphithéâtre d’El Jem",
     "Zriba El Alia, the village in the hills": "Zriba El Alia, le village dans les collines",
     "Scanning a Roman statue": "Scanner une statue romaine",
@@ -396,7 +396,7 @@ FR = {
     'Weekly community call, Thursdays, 12 pm Eastern': 'Appel communautaire hebdomadaire, le jeudi à 12h (heure de l’Est)',
     'Join Slack and the Thursday call': 'Rejoignez Slack et l’appel du jeudi',
     '>Exhibitions</h2>': '>Expositions</h2>',
-    'A scanning day for a volunteer: transport, mobile data for uploads, backups.': 'Une journée de numérisation pour un bénévole : transport, données mobiles, sauvegardes.',
+    'A field trip for a volunteer: transport, mobile data for uploads, backups.': 'Une sortie de terrain pour un bénévole : transport, données mobiles, sauvegardes.',
     'A month of hosting and tools for the archive and the volunteers who optimize models.': 'Un mois d’hébergement et d’outils pour l’archive et les bénévoles qui optimisent les modèles.',
     'A free workshop or course session for the community, Splats With Phones, history lessons, mentoring.': 'Une séance gratuite d’atelier ou de cours pour la communauté, Splats With Phones, leçons d’histoire, mentorat.',
     'Toward the virtual museum and, one day, a professional scanner like the XGRIDS PortalCam.': 'Pour le musée virtuel et, un jour, un scanner professionnel comme le PortalCam de XGRIDS.',
@@ -449,7 +449,7 @@ FR = {
     "How we're funded": 'Comment nous sommes financés',
     'Honest numbers': 'Des chiffres honnêtes',
     'Tanit XR is run entirely by volunteers. So far most costs, travel to\nsites, tools, hosting, hackathon prizes, have been paid out of pocket by our founders, plus a few individual donations\nthrough our fiscal sponsor, the Florida Community Innovation Foundation (a US 501(c)(3), so donations are tax-deductible).\nWe are applying for grants and building partnerships to change that. Here is what a donation does:': 'Tanit XR fonctionne entièrement grâce à des bénévoles. Jusqu’ici, la plupart des coûts (déplacements sur les sites, outils, hébergement, prix de hackathon) ont été payés de leur poche par nos fondatrices, plus quelques dons individuels via notre sponsor fiscal, la Florida Community Innovation Foundation (501(c)(3) américaine : les dons sont déductibles). Nous candidatons à des subventions et construisons des partenariats pour changer cela. Voici ce que permet un don :',
-    'A scanning day: transport, mobile data for uploads, backup storage.': 'Une journée de numérisation : transport, données mobiles, sauvegarde.',
+    'A field trip: transport, mobile data for uploads, backup storage.': 'Une sortie de terrain : transport, données mobiles, sauvegarde.',
     'Full documentation of one site with several captures and research.': 'La documentation complète d’un site, avec plusieurs captures et des recherches.',
     'A field day with collaborators, and the first time we can pay local contributors.': 'Une journée de terrain avec des collaborateurs, et la première fois que nous pouvons rémunérer des contributeurs locaux.',
     'A complete digital storytelling package for one site, plus better scanning tools.': 'Un récit numérique complet pour un site, plus de meilleurs outils de numérisation.',
@@ -920,8 +920,8 @@ FR = {
         'Ce qui distingue les Unique Mappers, c’est leur capacité à mobiliser des bénévoles de tous\nhorizons, étudiants, femmes et jeunes, pour des projets de cartographie qui comptent.',
     'An evening with the Tanit XR community, planned with TAYP, the Tunisian American Young Professionals. Save the date. Details will follow here and in the newsletter.':
         'Une soirée avec la communauté Tanit XR, organisée avec TAYP, les Tunisian American Young Professionals. Notez la date. Les détails suivront ici et dans la newsletter.',
-    'Everything on this site was made by volunteers, on\nThursday calls and weekend scanning trips. Whatever time you have, there is a piece of this that is yours to\ndo.':
-        'Tout ce qui se trouve sur ce site a été réalisé par des bénévoles, lors des\nappels du jeudi et des sorties de numérisation du week-end. Quel que soit le temps dont vous disposez, il y a ici une part qui vous\nrevient.',
+    'Everything on this site was made by volunteers, on\nThursday calls and weekend field trips. Whatever time you have, there is a piece of this that is yours to\ndo.':
+        'Tout ce qui se trouve sur ce site a été réalisé par des bénévoles, lors des\nappels du jeudi et des sorties de terrain du week-end. Quel que soit le temps dont vous disposez, il y a ici une part qui vous\nrevient.',
     'and tell us what you enjoy doing. Someone from the team writes back, adds you to Slack, and you meet everyone on the next Thursday call. That is the whole process.':
         "et dites-nous ce que vous aimez faire. Quelqu'un de l'équipe vous répond, vous ajoute à Slack, et vous rencontrez tout le monde lors du prochain appel du jeudi. C'est tout le processus.",
     'Two thousand years ago, families set these stones in the Tophet of Carthage. Many still carry the sign of Tanit, the goddess this whole project is named after':
@@ -982,8 +982,8 @@ FR = {
         "Un membre de l'équipe vous accueille, puis vous rencontrez tout le monde lors du prochain appel, le jeudi à 12 h (heure de l'Est).",
     'Ambient sound recorded at the real places, wind, footsteps, echoes, so each gallery feels different.':
         "Des sons d'ambiance enregistrés sur les lieux réels, le vent, les pas, les échos, pour que chaque galerie ait son caractère.",
-    'Optimize a scan, write the history of an object, model something Tunisian, or plan a scanning trip.':
-        'Optimisez une numérisation, écrivez l’histoire d’un objet, modélisez quelque chose de tunisien ou préparez une sortie de numérisation.',
+    'Optimize a scan, write the history of an object, model something Tunisian, or plan a field trip.':
+        'Optimisez une numérisation, écrivez l’histoire d’un objet, modélisez quelque chose de tunisien ou préparez une sortie de terrain.',
     ', bakeries, workshops, markets, gathering places, family heirlooms, gardens, and community spaces':
         ', boulangeries, ateliers, marchés, lieux de rassemblement, objets de famille, jardins et espaces communautaires',
     'New Neapolis Site Revealed By Recent Floods(Storm Harry) In Tunisia. Scanned by Youssef Lakdhar!.':
@@ -1577,8 +1577,8 @@ FR = {
         'Tanit XR est une petite association de bénévoles, à but non lucratif, qui préserve un patrimoine en danger grâce à la numérisation 3D et à la photogrammétrie. Vous pouvez aider d’où que vous soyez : scanner avec votre téléphone, nettoyer et optimiser des modèles 3D dans Blender, créer pour la réalité augmentée et virtuelle, ou faire de la recherche, écrire, traduire et dessiner.',
     'Can I volunteer remotely?':
         'Puis-je être bénévole à distance ?',
-    'Yes. Only the scanning trips in Tunisia are in person. Cleaning up scans, 3D modelling, XR development, research, writing, translation and design all happen online, and the weekly call is on Zoom.':
-        'Oui. Seules les sorties de numérisation en Tunisie se font sur place. Le nettoyage des scans, la modélisation 3D, le développement XR, la recherche, la rédaction, la traduction et le design se font en ligne, et l’appel hebdomadaire a lieu sur Zoom.',
+    'Yes. Only the field trips in Tunisia are in person. Cleaning up scans, 3D modelling, XR development, research, writing, translation and design all happen online, and the weekly call is on Zoom.':
+        'Oui. Seules les sorties de terrain en Tunisie se font sur place. Le nettoyage des scans, la modélisation 3D, le développement XR, la recherche, la rédaction, la traduction et le design se font en ligne, et l’appel hebdomadaire a lieu sur Zoom.',
     'I know Blender or photogrammetry. What would I do?':
         'Je connais Blender ou la photogrammétrie. Que ferais-je ?',
     'Take a raw phone scan and make it ready for the web, AR and VR: clean the mesh, reduce the polygon count and fix the textures. Or model a heritage object by hand for the virtual museum. Your name goes on every model you work on.':
@@ -1620,8 +1620,8 @@ FR = {
         'La médina s’est développée autour de la mosquée Zitouna et est devenue l’une des grandes villes du monde islamique sous les Almohades et les Hafsides. Ce n’est pas une ruine. Des gens y vivent et y travaillent aujourd’hui. Ces numérisations sont des portes, des puits, des métiers à tisser et des niches de prière enregistrés dans des rues encore utilisées tous les jours, dont la Madrasa Al Bachia de 1752 et la Medersa Slimanya.',
     'Tanit XR is volunteers in Tunisia, the United States, Europe and Nigeria who meet\nevery week. We scan on the ground and optimize remotely, learn the history behind every object, run workshops,\nmentor students, attend events together, and share Tunisian culture with people who had never heard of Carthage.\nEverything we make is free and open.':
         'Tanit XR, ce sont des bénévoles en Tunisie, aux États-Unis, en Europe et au Nigéria qui se retrouvent chaque semaine. Nous numérisons sur le terrain et optimisons à distance, nous apprenons l’histoire derrière chaque objet, nous animons des ateliers, accompagnons des étudiants, participons à des événements ensemble et faisons connaître la culture tunisienne à des gens qui n’avaient jamais entendu parler de Carthage. Tout ce que nous faisons est gratuit et ouvert.',
-    "A donation goes straight into the work: a volunteer's bus fare and mobile data for a day of scanning, a\nmonth of hosting for the free archive, a workshop that teaches someone in Tunisia to capture their own\nheritage, and one day a proper scanner so the community can record more than a phone allows. Here is what\neach amount does.":
-        'Un don va directement au travail : le ticket de bus et les données mobiles d’un bénévole pour une journée de numérisation, un mois d’hébergement pour l’archive gratuite, un atelier qui apprend à quelqu’un en Tunisie à documenter son propre patrimoine, et un jour un vrai scanner pour que la communauté puisse enregistrer plus que ce que permet un téléphone. Voici ce que fait chaque montant.',
+    "A donation goes straight into the work: a volunteer's bus fare and mobile data for a field trip, a\nmonth of hosting for the free archive, a workshop that teaches someone in Tunisia to capture their own\nheritage, and one day a proper scanner so the community can record more than a phone allows. Here is what\neach amount does.":
+        'Un don va directement au travail : le ticket de bus et les données mobiles d’un bénévole pour une sortie de terrain, un mois d’hébergement pour l’archive gratuite, un atelier qui apprend à quelqu’un en Tunisie à documenter son propre patrimoine, et un jour un vrai scanner pour que la communauté puisse enregistrer plus que ce que permet un téléphone. Voici ce que fait chaque montant.',
     'Mostly on Slack, across four continents and as many time zones. Once a week we meet on a call, Thursdays at 12 pm Eastern, 5 pm in Tunisia, to look at new scans, learn the history behind them and help each other with whatever is stuck. Julia records a short history lesson each week for anyone who cannot make it.':
         'Surtout sur Slack, sur quatre continents et autant de fuseaux horaires. Une fois par semaine, nous nous retrouvons en visio, le jeudi à midi heure de l’Est, 17 h en Tunisie, pour regarder les nouvelles numérisations, apprendre l’histoire qui va avec et s’entraider sur ce qui bloque. Julia enregistre chaque semaine une courte leçon d’histoire pour celles et ceux qui ne peuvent pas venir.',
     'Skills-based volunteering with a clear task: optimise a scan for the web, research an object&#x27;s history, translate a label into French or Arabic, build a piece of the virtual museum. Half a day or a season, online, with a volunteer of ours alongside. Everything your team makes is published under their names.':
@@ -1940,8 +1940,8 @@ FR = {
         'Tanit XR est une communauté hebdomadaire de bénévoles en Tunisie, aux États-Unis, en Europe et au Nigeria, qui numérisent, apprennent l’histoire, se forment entre eux et construisent des archives 3D gratuites.',
     'Reach Tanit XR: write to info@tanitxr.org about volunteering, partnerships, press, speaking, or using our free 3D models of Tunisian heritage in teaching and research.':
         'Contacter Tanit XR : écrivez à info@tanitxr.org pour le bénévolat, les partenariats, la presse, les conférences, ou pour utiliser nos modèles 3D gratuits du patrimoine tunisien dans l’enseignement et la recherche.',
-    'Support Tanit XR: donations are tax deductible through our fiscal sponsor, Florida Community Innovation, and pay for scanning trips, training and the free 3D archive. Nobody here is paid.':
-        'Soutenir Tanit XR : les dons sont déductibles des impôts via notre parrain fiscal, Florida &#67;ommunity Innovation, et financent les sorties de numérisation, les formations et les archives 3D gratuites. Personne ici n’est rémunéré.',
+    'Support Tanit XR: donations are tax deductible through our fiscal sponsor, Florida Community Innovation, and pay for field trips, training and the free 3D archive. Nobody here is paid.':
+        'Soutenir Tanit XR : les dons sont déductibles des impôts via notre parrain fiscal, Florida &#67;ommunity Innovation, et financent les sorties de terrain, les formations et les archives 3D gratuites. Personne ici n’est rémunéré.',
     'Five halls of Tunisian heritage scanned by Tanit XR volunteers. Turn every object in 3D, from Punic stelae at Carthage to Ottoman tilework in Kairouan.':
         'Cinq salles de patrimoine tunisien numérisées par les bénévoles de Tanit XR. Faites tourner chaque objet en 3D, des stèles puniques de Carthage aux céramiques ottomanes de Kairouan.',
     'Every 3D scan Tanit XR volunteers have made of Tunisian heritage: mosaics, statues, stelae, columns and doors from Carthage, Kairouan, Zaghouan and the medina of Tunis. Free to view, study and explore in 3D.':
@@ -2749,7 +2749,7 @@ AR = {
     ">Come scan with us</h2>": ">تعالوا امسحوا معنا</h2>",
     "Short videos from our days out: the drive, the site, the phones, the people.": "فيديوهات قصيرة من خرجاتنا: الطريق، الموقع، الهواتف، والناس.",
     ">More videos on Instagram</a>": ">فيديوهات أكثر على إنستغرام</a>",
-    "A day out scanning": "يوم من المسح في الميدان",
+    "A day out in the field": "يوم في الميدان",
     "Inside the amphitheatre of El Jem": "داخل مدرّج الجم",
     "Zriba El Alia, the village in the hills": "الزريبة العليا، القرية بين التلال",
     "Scanning a Roman statue": "مسح تمثال روماني",
@@ -3014,7 +3014,7 @@ AR = {
     'Weekly community call, Thursdays, 12 pm Eastern': 'لقاء أسبوعي للمجتمع — الخميس 12 ظهرًا بتوقيت شرق أمريكا',
     'Join Slack and the Thursday call': 'انضم إلى Slack ولقاء الخميس',
     '>Exhibitions</h2>': '>معارض</h2>',
-    'A scanning day for a volunteer: transport, mobile data for uploads, backups.': 'يوم مسح لمتطوع: تنقّل، بيانات هاتف للرفع، نسخ احتياطية.',
+    'A field trip for a volunteer: transport, mobile data for uploads, backups.': 'رحلة ميدانية لمتطوع: تنقّل، بيانات هاتف للرفع، نسخ احتياطية.',
     'A month of hosting and tools for the archive and the volunteers who optimize models.': 'شهر من الاستضافة والأدوات للأرشيف وللمتطوعين الذين يحسّنون النماذج.',
     'A free workshop or course session for the community, Splats With Phones, history lessons, mentoring.': 'جلسة ورشة أو درس مجاني للمجتمع — Splats With Phones، دروس تاريخ، إرشاد.',
     'Toward the virtual museum and, one day, a professional scanner like the XGRIDS PortalCam.': 'نحو المتحف الافتراضي، ويومًا ما ماسح احترافي مثل XGRIDS PortalCam.',
@@ -3067,7 +3067,7 @@ AR = {
     "How we're funded": 'كيف نُموَّل',
     'Honest numbers': 'أرقام صادقة',
     'Tanit XR is run entirely by volunteers. So far most costs, travel to\nsites, tools, hosting, hackathon prizes, have been paid out of pocket by our founders, plus a few individual donations\nthrough our fiscal sponsor, the Florida Community Innovation Foundation (a US 501(c)(3), so donations are tax-deductible).\nWe are applying for grants and building partnerships to change that. Here is what a donation does:': 'تانيت XR تُدار بالكامل بالمتطوعين. حتى الآن دُفعت أغلب التكاليف — التنقّل إلى المواقع، الأدوات، الاستضافة، جوائز الهاكاثون — من جيب مؤسِّساتنا، إضافة إلى تبرعات فردية قليلة عبر راعينا المالي Florida Community Innovation Foundation (منظمة أمريكية 501(c)(3)، فالتبرعات معفاة من الضرائب). نتقدّم لمنح ونبني شراكات لتغيير ذلك. هذا ما يفعله التبرع:',
-    'A scanning day: transport, mobile data for uploads, backup storage.': 'يوم مسح: تنقّل، بيانات هاتف للرفع، تخزين احتياطي.',
+    'A field trip: transport, mobile data for uploads, backup storage.': 'رحلة ميدانية: تنقّل، بيانات هاتف للرفع، تخزين احتياطي.',
     'Full documentation of one site with several captures and research.': 'توثيق كامل لموقع واحد بعدة التقاطات وبحث.',
     'A field day with collaborators, and the first time we can pay local contributors.': 'يوم ميداني مع شركاء — وأول مرة نستطيع فيها مكافأة المساهمين المحليين.',
     'A complete digital storytelling package for one site, plus better scanning tools.': 'حزمة سرد رقمي كاملة لموقع واحد، مع أدوات مسح أفضل.',
@@ -3537,8 +3537,8 @@ AR = {
         'ما يميّز Unique Mappers هو قدرتهم على تعبئة متطوعين من خلفيات\nمتنوعة، من طلبة ونساء وشباب، لإنجاز مشاريع خرائط ذات أثر.',
     'An evening with the Tanit XR community, planned with TAYP, the Tunisian American Young Professionals. Save the date. Details will follow here and in the newsletter.':
         'أمسية مع مجتمع Tanit XR، بالتعاون مع TAYP، جمعية الشباب المهنيين التونسيين الأمريكيين. احجز التاريخ في مفكرتك. ستتبع التفاصيل هنا وفي النشرة البريدية.',
-    'Everything on this site was made by volunteers, on\nThursday calls and weekend scanning trips. Whatever time you have, there is a piece of this that is yours to\ndo.':
-        'كل ما في هذا الموقع أنجزه متطوعون، في\nمكالمات الخميس ورحلات المسح في عطلة نهاية الأسبوع. مهما كان الوقت المتاح لديك، هناك جزء من هذا العمل\nينتظرك.',
+    'Everything on this site was made by volunteers, on\nThursday calls and weekend field trips. Whatever time you have, there is a piece of this that is yours to\ndo.':
+        'كل ما في هذا الموقع أنجزه متطوعون، في\nمكالمات الخميس والرحلات الميدانية في عطلة نهاية الأسبوع. مهما كان الوقت المتاح لديك، هناك جزء من هذا العمل\nينتظرك.',
     'and tell us what you enjoy doing. Someone from the team writes back, adds you to Slack, and you meet everyone on the next Thursday call. That is the whole process.':
         'وأخبرونا بما تحبون القيام به. يرد عليكم أحد أعضاء الفريق ويضيفكم إلى Slack، فتلتقون بالجميع في مكالمة الخميس القادمة. هذه هي كل الخطوات.',
     'Two thousand years ago, families set these stones in the Tophet of Carthage. Many still carry the sign of Tanit, the goddess this whole project is named after':
@@ -3599,8 +3599,8 @@ AR = {
         'يستقبلك أحد أعضاء الفريق، ثم تلتقي بالجميع في المكالمة القادمة، كل خميس على الساعة 12 ظهرًا بتوقيت شرق الولايات المتحدة.',
     'Ambient sound recorded at the real places, wind, footsteps, echoes, so each gallery feels different.':
         'أصوات محيطة مسجلة في الأماكن الحقيقية، الريح والخطوات والأصداء، حتى تبدو كل قاعة مختلفة عن الأخرى.',
-    'Optimize a scan, write the history of an object, model something Tunisian, or plan a scanning trip.':
-        'حسّن عملية مسح، أو اكتب تاريخ قطعة، أو أنجز نموذجا لشيء تونسي، أو خطّط لرحلة مسح.',
+    'Optimize a scan, write the history of an object, model something Tunisian, or plan a field trip.':
+        'حسّن عملية مسح، أو اكتب تاريخ قطعة، أو أنجز نموذجا لشيء تونسي، أو خطّط لرحلة ميدانية.',
     ', bakeries, workshops, markets, gathering places, family heirlooms, gardens, and community spaces':
         '، المخابز والورشات والأسواق وأماكن التجمّع وموروثات العائلة والحدائق والفضاءات المشتركة',
     'New Neapolis Site Revealed By Recent Floods(Storm Harry) In Tunisia. Scanned by Youssef Lakdhar!.':
@@ -4174,8 +4174,8 @@ AR = {
         'Tanit XR جمعية صغيرة غير ربحية يديرها متطوّعون، تحفظ التراث المهدَّد بالمسح ثلاثي الأبعاد والتصوير المساحي (الفوتوغرامتري). يمكنك المساعدة من أي مكان: امسح بهاتفك، أو نقّح النماذج ثلاثية الأبعاد وحسّنها في Blender، أو ابنِ تجارب للواقع المعزَّز والافتراضي، أو ابحث واكتب وترجم وصمّم.',
     'Can I volunteer remotely?':
         'هل يمكنني التطوّع عن بُعد؟',
-    'Yes. Only the scanning trips in Tunisia are in person. Cleaning up scans, 3D modelling, XR development, research, writing, translation and design all happen online, and the weekly call is on Zoom.':
-        'نعم. رحلات المسح في تونس وحدها تتمّ حضوريًا. أمّا تنقيح المسوح، والنمذجة ثلاثية الأبعاد، وتطوير الواقع الممتد، والبحث، والكتابة، والترجمة، والتصميم فكلّها تتمّ عبر الإنترنت، واللقاء الأسبوعي على Zoom.',
+    'Yes. Only the field trips in Tunisia are in person. Cleaning up scans, 3D modelling, XR development, research, writing, translation and design all happen online, and the weekly call is on Zoom.':
+        'نعم. الرحلات الميدانية في تونس وحدها تتمّ حضوريًا. أمّا تنقيح المسوح، والنمذجة ثلاثية الأبعاد، وتطوير الواقع الممتد، والبحث، والكتابة، والترجمة، والتصميم فكلّها تتمّ عبر الإنترنت، واللقاء الأسبوعي على Zoom.',
     'I know Blender or photogrammetry. What would I do?':
         'أعرف Blender أو التصوير المساحي. ماذا سأفعل؟',
     'Take a raw phone scan and make it ready for the web, AR and VR: clean the mesh, reduce the polygon count and fix the textures. Or model a heritage object by hand for the virtual museum. Your name goes on every model you work on.':
@@ -4219,8 +4219,8 @@ AR = {
         'نمت المدينة حول جامع الزيتونة وصارت من كبرى مدن العالم الإسلامي في عهد الموحّدين والحفصيين. وهي ليست أطلالًا؛ فالناس يعيشون ويعملون فيها اليوم. هذه العمليات وثّقت أبوابًا وآبارًا وأنوالًا ومحاريب في شوارع ما زالت مستعملة يوميًا، ومنها المدرسة الباشية لسنة 1752 والمدرسة السليمانية.',
     'Tanit XR is volunteers in Tunisia, the United States, Europe and Nigeria who meet\nevery week. We scan on the ground and optimize remotely, learn the history behind every object, run workshops,\nmentor students, attend events together, and share Tunisian culture with people who had never heard of Carthage.\nEverything we make is free and open.':
         'Tanit XR هم متطوّعون في تونس والولايات المتحدة وأوروبا ونيجيريا يلتقون كل أسبوع. نمسح على الأرض ونحسّن النماذج عن بُعد، ونتعلّم تاريخ كل قطعة، وننظّم ورشات، ونرافق الطلبة، ونحضر الفعاليات معًا، ونعرّف بالثقافة التونسية أشخاصًا لم يسمعوا بقرطاج من قبل. وكل ما ننجزه مجاني ومفتوح.',
-    "A donation goes straight into the work: a volunteer's bus fare and mobile data for a day of scanning, a\nmonth of hosting for the free archive, a workshop that teaches someone in Tunisia to capture their own\nheritage, and one day a proper scanner so the community can record more than a phone allows. Here is what\neach amount does.":
-        'يذهب التبرّع مباشرة إلى العمل: تذكرة الحافلة وباقة الإنترنت لمتطوّع في يوم مسح، وشهر من الاستضافة للأرشيف المجاني، وورشة تعلّم شخصًا في تونس كيف يوثّق تراثه بنفسه، ويومًا ما ماسحًا حقيقيًا حتى تتمكّن المجموعة من تسجيل أكثر ممّا يتيحه الهاتف. وهذا ما يفعله كل مبلغ.',
+    "A donation goes straight into the work: a volunteer's bus fare and mobile data for a field trip, a\nmonth of hosting for the free archive, a workshop that teaches someone in Tunisia to capture their own\nheritage, and one day a proper scanner so the community can record more than a phone allows. Here is what\neach amount does.":
+        'يذهب التبرّع مباشرة إلى العمل: تذكرة الحافلة وباقة الإنترنت لمتطوّع في رحلة ميدانية، وشهر من الاستضافة للأرشيف المجاني، وورشة تعلّم شخصًا في تونس كيف يوثّق تراثه بنفسه، ويومًا ما ماسحًا حقيقيًا حتى تتمكّن المجموعة من تسجيل أكثر ممّا يتيحه الهاتف. وهذا ما يفعله كل مبلغ.',
     'Mostly on Slack, across four continents and as many time zones. Once a week we meet on a call, Thursdays at 12 pm Eastern, 5 pm in Tunisia, to look at new scans, learn the history behind them and help each other with whatever is stuck. Julia records a short history lesson each week for anyone who cannot make it.':
         'أساسًا على سلاك، عبر أربع قارّات وأربع مناطق زمنية. ومرّة في الأسبوع نلتقي في مكالمة، يوم الخميس على منتصف النهار بتوقيت شرق الولايات المتحدة، أي الخامسة مساءً في تونس، لنشاهد عمليات المسح الجديدة ونتعلّم تاريخها ويساعد بعضنا بعضًا فيما تعثّر. وتسجّل جوليا كل أسبوع درسًا تاريخيًا قصيرًا لمن لا يستطيع الحضور.',
     'Skills-based volunteering with a clear task: optimise a scan for the web, research an object&#x27;s history, translate a label into French or Arabic, build a piece of the virtual museum. Half a day or a season, online, with a volunteer of ours alongside. Everything your team makes is published under their names.':
@@ -4554,8 +4554,8 @@ AR = {
         'Tanit XR مجتمع أسبوعي من المتطوعين في تونس والولايات المتحدة وأوروبا ونيجيريا، يمسحون ويتعلمون التاريخ ويوجّه بعضهم بعضًا ويبنون أرشيفًا ثلاثي الأبعاد مجانيًا.',
     'Reach Tanit XR: write to info@tanitxr.org about volunteering, partnerships, press, speaking, or using our free 3D models of Tunisian heritage in teaching and research.':
         'تواصل مع Tanit XR: راسلنا على info@tanitxr.org بخصوص التطوع أو الشراكات أو الصحافة أو المحاضرات، أو لاستخدام نماذجنا ثلاثية الأبعاد المجانية للتراث التونسي في التدريس والبحث.',
-    'Support Tanit XR: donations are tax deductible through our fiscal sponsor, Florida Community Innovation, and pay for scanning trips, training and the free 3D archive. Nobody here is paid.':
-        'ادعم Tanit XR: التبرعات معفاة من الضرائب عبر راعينا المالي Florida &#67;ommunity Innovation، وتموّل رحلات المسح والتدريب والأرشيف ثلاثي الأبعاد المجاني. لا أحد هنا يتقاضى أجرًا.',
+    'Support Tanit XR: donations are tax deductible through our fiscal sponsor, Florida Community Innovation, and pay for field trips, training and the free 3D archive. Nobody here is paid.':
+        'ادعم Tanit XR: التبرعات معفاة من الضرائب عبر راعينا المالي Florida &#67;ommunity Innovation، وتموّل الرحلات الميدانية والتدريب والأرشيف ثلاثي الأبعاد المجاني. لا أحد هنا يتقاضى أجرًا.',
     'Five halls of Tunisian heritage scanned by Tanit XR volunteers. Turn every object in 3D, from Punic stelae at Carthage to Ottoman tilework in Kairouan.':
         'خمس قاعات من التراث التونسي مسحها متطوعو Tanit XR. أدر كل قطعة بثلاثة أبعاد، من الأنصاب البونية في قرطاج إلى الزليج العثماني في القيروان.',
     'Every 3D scan Tanit XR volunteers have made of Tunisian heritage: mosaics, statues, stelae, columns and doors from Carthage, Kairouan, Zaghouan and the medina of Tunis. Free to view, study and explore in 3D.':
