@@ -9444,6 +9444,9 @@ def build_year_2026():
               "took Tanit XR to <b>Reality Hack at MIT</b> in Boston.</p>"
               '<p><a href="news/storm-harry-neapolis-and-a-digital-moment-of-preservation.html">Read the story</a></p>',
               pic("youssef-lakdhar.jpg", "Youssef Lakdhar, who scanned Neapolis with Melek Said after the storm", tall=True)),
+        month("Jan", "reality-hack", "Reality Hack at MIT",
+              "<p>Late January in Boston: snow outside, headsets on the table and a 3D printer running.</p>",
+              pic("reality-hack-team.jpg", "At Reality Hack, MIT, in January"), flip=True),
         month("Mar", "march", "Guests on the call, and Nura in a museum",
               "<p>With Florida Community Innovation we opened a <b>speaker series</b>: <b>Paige Dansinger</b> in "
               "February, <b>Evo Heyning</b> in March. <b>Dr. Caroline Nickerson</b> gave a lightning talk at "
@@ -9563,7 +9566,7 @@ def build_year_2026():
     faces = "".join(f'<img src="{img(p["photo"], 300)}" alt="{esc(p["name"])}">' for p in TEAM + COMMUNITY if p.get("photo"))
     cities = "".join((f'<li><img src="{img(ph, 600)}" alt="">' if ph else '<li class="y26s-plain">')
                      + f"<span><b>{c}</b>{w}</span></li>" for c, w, ph in [
-        ("Boston", "Reality Hack at MIT", None),
+        ("Boston", "Reality Hack at MIT", "reality-hack-team.jpg"),
         ("Miami", "Miami XR, a lightning talk", "sv-IMG_8547.jpg"),
         ("Atlanta", "ImmerseGT at Georgia Tech", "IMG_6912.jpg"),
         ("El Jem", "Our paper, in three languages", "el-jem.jpg"),
