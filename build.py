@@ -9171,10 +9171,11 @@ header.site{display:none}
 .y26s-pol1{left:0;top:3%;transform:rotate(-6deg)}
 .y26s-pol2{right:1%;top:0;transform:rotate(5deg);aspect-ratio:1}
 .y26s-cut{filter:drop-shadow(0 18px 26px rgba(0,0,0,.55))}
-.y26s-cut1{left:2%;bottom:0;height:64%}
-.y26s-cut2{right:6%;bottom:0;height:64%}
+.y26s-cut1{left:0;bottom:2%;height:60%}
+.y26s-cut2{right:0;bottom:2%;height:62%}
+.y26s-cut3{left:23%;bottom:-3%;width:52%}
 .y26s-now .y26s-collage img{animation:y26s-pop .8s cubic-bezier(.2,.9,.3,1.2) both}
-.y26s-now .y26s-pol2{animation-delay:.15s}.y26s-now .y26s-cut1{animation-delay:.3s}.y26s-now .y26s-cut2{animation-delay:.45s}
+.y26s-now .y26s-pol2{animation-delay:.15s}.y26s-now .y26s-cut1{animation-delay:.3s}.y26s-now .y26s-cut2{animation-delay:.45s}.y26s-now .y26s-cut3{animation-delay:.6s}
 @media(max-width:820px){.y26s-collage{height:100%;width:auto;max-width:100%}.y26s-pol{border-width:5px;border-bottom-width:16px}}
 .y26s-crew{display:flex;align-items:center;margin:22px 0 4px}
 .y26s-crew img,.y26s-crew span{width:54px;height:54px;border-radius:50%;border:2px solid #0d1216;margin-inline-start:-12px;object-fit:cover;flex:0 0 auto}
@@ -9708,8 +9709,9 @@ def build_year_2026():
              '<div class="y26s-collage">'
              f'<img class="y26s-pol y26s-pol1" src="{img("IMG_1232.jpg", 800)}" alt="Volunteers walking through the amphitheatre of El Jem">'
              f'<img class="y26s-pol y26s-pol2" src="{img("IMG_8391-rotated.jpg", 800)}" alt="Volunteers in the car on the way to a site">'
-             f'<img class="y26s-cut y26s-cut1" src="{img("y26-sticker-scan-statue.png", 900)}" alt="A volunteer scanning a Roman statue with her phone">'
-             f'<img class="y26s-cut y26s-cut2" src="{img("y26-sticker-scan-columns.png", 900)}" alt="A volunteer holding up the phone she scans with">'
+             f'<img class="y26s-cut y26s-cut1" src="{img("y26-sticker-scan-columns.png", 900)}" alt="A volunteer holding up the phone she scans with">'
+             f'<img class="y26s-cut y26s-cut2" src="{img("y26-sticker-scan-lion.png", 900)}" alt="A volunteer scanning a stone sculpture with her phone">'
+             f'<img class="y26s-cut y26s-cut3" src="{img("y26-sticker-scan-torso.png", 900)}" alt="A volunteer crouching to scan a marble torso with his phone">'
              '</div>'),
         card("storm",
              '<div class="y26s-kick">January</div><h2 class="y26s-h">It started with a <em>storm</em></h2>'
