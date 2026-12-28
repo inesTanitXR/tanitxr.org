@@ -18,6 +18,10 @@
 "ar": "، هاكاثون XR الذي تنظمه Georgia Tech على مدى 36 ساعة، رعينا مسارًا للتراث. بنت الفرق مشاريعها بمسوحنا، و",
 "fr": ", le hackathon XR de 36 heures de Georgia Tech, nous avons parrainé un parcours patrimoine. Les équipes ont créé avec nos scans, et"
 },
+", Splats With Phones participant": {
+"ar": "، من المشاركين في دورة Splats With Phones",
+"fr": ", cours Splats With Phones"
+},
 ", and": {
 "ar": "، و",
 "fr": ", et"
@@ -157,6 +161,10 @@
 "ar": "49 منهم رفعوا أيديهم هذا العام عبر استمارة التطوع، من تونس العاصمة إلى طوكيو.",
 "fr": "49 d'entre elles ont levé la main cette année via notre formulaire de bénévolat, de Tunis à Tokyo."
 },
+"500+ citizen scientists in Nigeria": {
+"ar": "أكثر من 500 عالم مواطن في نيجيريا",
+"fr": "Plus de 500 scientifiques citoyens au Nigeria"
+},
 "8 am": {
 "ar": "8 صباحًا",
 "fr": "8 h"
@@ -173,9 +181,25 @@
 "ar": "كنيسة صغيرة، مُسحت في دورتنا",
 "fr": "Une chapelle, scannée pendant notre cours"
 },
+"A class that scanned its campus": {
+"ar": "صف مسح حرمه الجامعي",
+"fr": "Une classe qui a scanné son campus"
+},
+"A community scanning day with local volunteers": {
+"ar": "يوم مسح جماعي مع متطوعين محليين",
+"fr": "Une journée de scan avec des bénévoles locaux"
+},
 "A day at": {
 "ar": "يوم في",
 "fr": "Une journée à"
+},
+"A day of scanning: transport, mobile data and storage": {
+"ar": "يوم من المسح: التنقل وبيانات الهاتف والتخزين",
+"fr": "Une journée de scan : transport, données mobiles et stockage"
+},
+"A free workshop or course session": {
+"ar": "ورشة أو حصة دراسية مجانية",
+"fr": "Un atelier ou une séance de cours gratuits"
 },
 "A full episode": {
 "ar": "حلقة كاملة",
@@ -185,9 +209,17 @@
 "ar": "هاكاثون في أتلانتا، وورقة بحثية في الجم",
 "fr": "Un hackathon à Atlanta, un article à El Jem"
 },
+"A heritage track at ImmerseGT": {
+"ar": "مسار للتراث في ImmerseGT",
+"fr": "Un parcours patrimoine à ImmerseGT"
+},
 "A house in Khartoum": {
 "ar": "بيت في الخرطوم",
 "fr": "Une maison à Khartoum"
+},
+"A month of hosting and software for the free archive": {
+"ar": "شهر من الاستضافة والبرمجيات للأرشيف المجاني",
+"fr": "Un mois d’hébergement et de logiciels pour l’archive gratuite"
 },
 "A museum built by people who met on a": {
 "ar": "متحف بناه أشخاص تعارفوا في",
@@ -245,6 +277,10 @@
 "ar": "كلمة عنّا في ETS",
 "fr": "Un mot sur nous à ETS"
 },
+"A workshop at Oudhna": {
+"ar": "ورشة في أوذنة",
+"fr": "Un atelier à Oudhna"
+},
 "A year of": {
 "ar": "عام من",
 "fr": "Une année de"
@@ -291,6 +327,10 @@
 "An embassy, a classroom and Al Jazeera": {
 "ar": "سفارة، وقاعة درس، والجزيرة",
 "fr": "Une ambassade, une salle de classe et Al Jazeera"
+},
+"An evening in Washington, with TAYP": {
+"ar": "أمسية في واشنطن، مع TAYP",
+"fr": "Une soirée à Washington, avec TAYP"
 },
 "And everywhere else": {
 "ar": "وفي كل مكان آخر",
@@ -347,6 +387,10 @@
 },
 "Boston, Miami, Atlanta, El Jem, San Antonio, Long Beach, Gainesville, Washington, Lexington, Oudhna": {
 "ar": "بوسطن، ميامي، أتلانتا، الجم، سان أنطونيو، لونغ بيتش، غينزفيل، واشنطن، ليكسينغتون، أوذنة"
+},
+"Bring this to": {
+"ar": "انقلوا هذا إلى",
+"fr": "Apportez cela à"
 },
 "Caroline Nickerson's keynote": {
 "ar": "الكلمة الرئيسية لـ Caroline Nickerson",
@@ -476,6 +520,10 @@
 "ar": "Florida Community Innovation هي",
 "fr": "Florida Community Innovation est à nos"
 },
+"For universities, museums and communities": {
+"ar": "للجامعات والمتاحف والمجتمعات",
+"fr": "Pour les universités, les musées et les communautés"
+},
 "Founder": {
 "ar": "المؤسِّسة",
 "fr": "Fondatrice"
@@ -490,6 +538,10 @@
 "Garden: In Full Bloom, in August": {
 "ar": "Garden: In Full Bloom، في أوت",
 "fr": "Garden: In Full Bloom, en août"
+},
+"Give now": {
+"ar": "تبرّع الآن",
+"fr": "Donner maintenant"
 },
 "Grants, residencies, awards and fellowships, free to browse": {
 "ar": "منح، وإقامات فنية، وجوائز، وزمالات، تصفّحها مجانًا",
@@ -695,6 +747,10 @@
 "ar": "EMERGE بتمويل من NASA",
 "fr": "EMERGE, financé par la NASA"
 },
+"Next year": {
+"ar": "العام المقبل",
+"fr": "L’année prochaine"
+},
 "Nigeria": {
 "ar": "نيجيريا",
 "fr": "Nigéria"
@@ -781,6 +837,10 @@
 "ar": "أمسيتنا في سفارة تونس",
 "fr": "Notre soirée à l'ambassade de Tunisie"
 },
+"Our fiscal sponsor": {
+"ar": "راعينا المالي",
+"fr": "Notre parrain fiscal"
+},
 "Our fiscal sponsor receives every gift for us, co-hosts our speaker series, backed the Unique Mappers with a mini-grant, and shows up on our calls. This year the leadership team also met in person, in Tampa.": {
 "ar": "راعينا المالي يستلم كل تبرع باسمنا، ويشاركنا تنظيم سلسلة المتحدثين، ودعم Unique Mappers بمنحة صغيرة، ويحضر مكالماتنا. وهذا العام التقى فريق القيادة وجهًا لوجه أيضًا، في تامبا.",
 "fr": "Notre sponsor fiscal reçoit chaque don pour nous, coorganise notre cycle de conférences, a soutenu les Unique Mappers avec une mini-subvention, et participe à nos appels. Cette année, l'équipe de direction s'est aussi réunie en personne, à Tampa."
@@ -792,6 +852,10 @@
 "Paige Dansinger and Evo Heyning on our call": {
 "ar": "Paige Dansinger و Evo Heyning في مكالمتنا",
 "fr": "Paige Dansinger et Evo Heyning dans notre appel"
+},
+"Partner with us": {
+"ar": "كونوا شركاءنا",
+"fr": "Devenez partenaire"
 },
 "Partnerships &amp; Community": {
 "ar": "الشراكات والمجتمع",
@@ -908,9 +972,17 @@
 "ar": "سبتمبر",
 "fr": "sept."
 },
+"Seventeen people started the first course. Both were free.": {
+"ar": "بدأ سبعة عشر شخصًا الدورة الأولى. وكانت الدورتان مجانيتين.",
+"fr": "Dix-sept personnes ont commencé le premier cours. Les deux étaient gratuits."
+},
 "Share this": {
 "ar": "شارك",
 "fr": "Partager"
+},
+"Since September, visitors have looked at them 3,000 times in Explore in 3D.": {
+"ar": "منذ سبتمبر، شاهدها الزوار 3000 مرة في «استكشف بالأبعاد الثلاثة».",
+"fr": "Depuis septembre, les visiteurs les ont regardés 3 000 fois dans Explorer en 3D."
 },
 "Small Azure Stonecrop Succulent in Pot": {
 "ar": "نبتة عصارية صغيرة من السيدوم الأزرق في أصيص"
@@ -1007,6 +1079,10 @@
 "ar": "اضغط للمتابعة",
 "fr": "Touchez pour continuer"
 },
+"Tax deductible in the United States through Florida Community Innovation.": {
+"ar": "معفى من الضرائب في الولايات المتحدة عبر Florida Community Innovation.",
+"fr": "Déductible des impôts aux États-Unis via Florida Community Innovation."
+},
 "Technology leaders learn to scan Roman stone": {
 "ar": "قادة التكنولوجيا يتعلمون مسح الحجر الروماني",
 "fr": "Des responsables de la tech apprennent à scanner la pierre romaine"
@@ -1079,6 +1155,10 @@
 "ar": "المتحف الافتراضي",
 "fr": "Le musée virtuel"
 },
+"The virtual museum, and saving for a proper scanner": {
+"ar": "المتحف الافتراضي، والادخار لماسح احترافي",
+"fr": "Le musée virtuel, et l’épargne pour un vrai scanner"
+},
 "The volunteer call": {
 "ar": "مكالمة المتطوعين",
 "fr": "L'appel des bénévoles"
@@ -1131,6 +1211,10 @@
 "ar": "هذا العام وحده:",
 "fr": "Rien que cette année&nbsp;:"
 },
+"This year we ran a class at a university, an evening at an embassy, a track at two hackathons and a workshop in a Roman city. Give us an hour and some phones, and your people will stand inside their own scans.": {
+"ar": "هذا العام قدّمنا حصة في جامعة، وأمسية في سفارة، ومسارًا في هاكاثونين، وورشة في مدينة رومانية. امنحونا ساعة وبعض الهواتف، وسيقف ناسكم داخل مسوحاتهم.",
+"fr": "Cette année, nous avons animé un cours dans une université, une soirée dans une ambassade, un parcours dans deux hackathons et un atelier dans une cité romaine. Donnez-nous une heure et quelques téléphones, et vos publics se tiendront à l’intérieur de leurs propres scans."
+},
 "Three trips into the": {
 "ar": "ثلاث رحلات إلى",
 "fr": "Trois sorties sur le"
@@ -1163,9 +1247,17 @@
 "ar": "دورتان",
 "fr": "Deux cours"
 },
+"Two exhibitions": {
+"ar": "معرضان",
+"fr": "Deux expositions"
+},
 "Two gallery openings in virtual reality": {
 "ar": "افتتاح معرضين في الواقع الافتراضي",
 "fr": "Deux vernissages en réalité virtuelle"
+},
+"Until then nobody was paid, and the trips, the tools and the hosting came out of our founders' own pockets.": {
+"ar": "حتى ذلك الحين لم يتقاضَ أحد أجرًا، وكانت الرحلات والأدوات والاستضافة من جيوب مؤسسينا.",
+"fr": "Jusque-là, personne n’était payé, et les voyages, les outils et l’hébergement sortaient de la poche de nos fondateurs."
 },
 "Updates": {
 "ar": "مستجدات",
@@ -1231,6 +1323,10 @@
 "ar": "ماذا عنى هذا العام لمن عاشوه",
 "fr": "Ce que cette année a représenté pour celles et ceux qui l'ont vécue"
 },
+"What your gift does in": {
+"ar": "ماذا يفعل تبرعك في",
+"fr": "Ce que fait votre don en"
+},
 "Where we went": {
 "ar": "أين ذهبنا",
 "fr": "Où nous sommes allés"
@@ -1250,6 +1346,10 @@
 "Working together": {
 "ar": "عمل مشترك",
 "fr": "Travail en commun"
+},
+"Write to us": {
+"ar": "راسلونا",
+"fr": "Écrivez-nous"
 },
 "XR Advisor": {
 "ar": "استشارات XR",
@@ -1594,5 +1694,13 @@
 "wrote the story of that week for our news page. The same month, 17 people started": {
 "ar": "كتبت قصة ذلك الأسبوع لصفحة أخبارنا. وفي الشهر نفسه، بدأ 17 شخصًا دورة",
 "fr": "a raconté cette semaine-là pour notre page d'actualités. Le même mois, 17 personnes ont commencé"
+},
+"your people": {
+"ar": "ناسكم",
+"fr": "vos publics"
+},
+"“It has been an amazing 6 weeks, and I have very much enjoyed scanning the local landscape and heritage and seeing the group's own offerings from around the world!”": {
+"ar": "«كانت 6 أسابيع رائعة، واستمتعت كثيرًا بمسح المشهد والتراث المحليين وبرؤية ما قدّمه أفراد المجموعة من أنحاء العالم!»",
+"fr": "« Ce furent 6 semaines formidables, et j’ai beaucoup aimé scanner le paysage et le patrimoine locaux et découvrir ce que le groupe proposait depuis le monde entier ! »"
 }
 }

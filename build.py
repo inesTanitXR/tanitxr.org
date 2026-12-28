@@ -9232,6 +9232,12 @@ header.site{display:none}
 .y26s-now .y26s-duo img{animation:y26s-pop .8s cubic-bezier(.2,.9,.3,1.2) both}.y26s-now .y26s-duo2{animation-delay:.2s}
 @media(max-width:1100px){.y26s-duo{display:flex;justify-content:center;align-items:flex-end;gap:20px;height:120px;margin-bottom:12px}
 .y26s-duo img{position:static}.y26s-duo1{height:120px;transform:rotate(-3deg)}.y26s-duo2{width:auto;height:120px;padding:4px;transform:rotate(3deg)}}
+.y26s-use{margin-top:10px;font-size:15px;color:rgba(255,255,255,.72)}
+.y26s-q2{margin-top:26px;font-style:italic;max-width:640px;margin-left:auto;margin-right:auto}.y26s-q2n{margin-top:6px;font-size:14px}
+.y26s-tiers b{font-size:24px}.y26s-tiers span{min-width:200px;flex:1 1 220px;max-width:280px}
+@media(max-width:820px){.y26s-tiers span{flex:1 1 100%;max-width:none;display:grid;grid-template-columns:74px 1fr;align-items:center;gap:8px}.y26s-tiers b{font-size:19px}
+.y26s-slide[data-key=partners] .y26s-badges span{font-size:0;padding:7px 11px}.y26s-slide[data-key=partners] .y26s-badges b{font-size:14px}
+.y26s-slide[data-key=partners] .y26s-go .btn-line-light{display:none}.y26s-slide[data-key=partners] .y26s-badges{margin-top:14px;gap:7px}.y26s-slide[data-key=models] .y26s-fp img{height:46px}.y26s-slide[data-key=models] .y26s-fp figcaption,.y26s-slide[data-key=models] .y26s-credit,.y26s-slide[data-key=courses] .y26s-use{display:none}.y26s-slide[data-key=models] .y26s-fp{margin-bottom:6px}.y26s-use{font-size:13.5px;margin-top:6px}.y26s-q2{font-size:14px;margin-top:16px}}
 .y26s-film{width:100%;max-height:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.55);background:#161b20}
 .y26s-fp{display:flex;justify-content:center;align-items:flex-start;gap:18px;margin:0 0 22px}
 .y26s-fp figure{margin:0;background:#fff;padding:6px 6px 4px;border-radius:3px;box-shadow:0 14px 26px rgba(0,0,0,.5);transform:rotate(-2.5deg)}
@@ -9809,6 +9815,7 @@ def build_year_2026():
              f'<div class="y26s-kick">One object at a time</div><div class="y26s-big" data-n="{n_models}">{n_models}</div>'
              '<h2 class="y26s-h">3D models, free for anyone</h2>'
              '<p class="y26s-p">Statues, stelae, mosaics, capitals. Each one scanned by a volunteer with a phone.</p>'
+             '<p class="y26s-p y26s-use">Since September, visitors have looked at them 3,000 times in Explore in 3D.</p>'
              '<span class="y26s-credit">Corinthian capital, Byrsa Hill, Carthage</span>',
              model="corinthian-capital-byrsa-hill-carthage.glb"),
         card("people",
@@ -9900,6 +9907,7 @@ def build_year_2026():
              '<div class="y26s-kick">We taught</div><h2 class="y26s-h"><em>2</em> courses, 12 weeks, phones only</h2>'
              '<p class="y26s-p"><b>Mark Jeffcock</b> taught Photogrammetry with Phones in winter and Splats With Phones '
              "in autumn. People scanned a chapel in Malta, a street in Lagos, a house in Khartoum.</p>"
+             '<p class="y26s-p y26s-use">Seventeen people started the first course. Both were free.</p>'
              + nura("&ldquo;30 separate 3D scans. One house. 30 mins.&rdquo; Salma Ramadan said that. I like her."),
              shot("splats-course-sinnari-house.jpg", "A scan from the Splats With Phones course", land=True)),
         card("beyond",
@@ -9936,7 +9944,10 @@ def build_year_2026():
              '<div class="y26s-kick">In their own words</div>'
              f'<h2 class="y26s-h" style="font-size:clamp(22px,3vw,38px);font-family:var(--slab);line-height:1.4">'
              f'&ldquo;{esc(say["quote"])}&rdquo;</h2>'
-             f'<p class="y26s-p"><b>{esc(say["name"])}</b>{", " + esc(say["role"]) if say.get("role") else ""}</p>', wide=True))
+             f'<p class="y26s-p"><b>{esc(say["name"])}</b>{", " + esc(say["role"]) if say.get("role") else ""}</p>'
+             '<p class="y26s-p y26s-q2">&ldquo;It has been an amazing 6 weeks, and I have very much enjoyed scanning the local '
+             'landscape and heritage and seeing the group\'s own offerings from around the world!&rdquo;</p>'
+             '<p class="y26s-p y26s-q2n"><b>Dee Dee Chainey-Jones</b>, Splats With Phones participant</p>', wide=True))
     cards.append(card("party",
              fp(("y26-thursday-call.jpg", "This is what it looks like")) +
              '<div class="y26s-kick">One more before midnight</div><h2 class="y26s-h">The Tanit party starts at <em>2 am</em></h2>'
@@ -9953,12 +9964,41 @@ def build_year_2026():
              "person, in Tampa.</p>"
              + nura("They do a lot for us. I wanted that said out loud."),
              shot("oxford-exchange-leadership.jpg", "The leadership team together at Oxford Exchange in Tampa")))
+    cards.append(card("partners",
+             '<div class="y26s-kick">For universities, museums and communities</div>'
+             '<h2 class="y26s-h">Bring this to <em>your people</em></h2>'
+             '<p class="y26s-p">This year we ran a class at a university, an evening at an embassy, a track at two '
+             "hackathons and a workshop in a Roman city. Give us an hour and some phones, and your people will stand "
+             "inside their own scans.</p>"
+             '<div class="y26s-badges">' + "".join(f"<span><b>{a}</b>{b}</span>" for a, b in [
+                 ("Embassy of Tunisia", "An evening in Washington, with TAYP"),
+                 ("Washington and Lee", "A class that scanned its campus"),
+                 ("Georgia Tech", "A heritage track at ImmerseGT"),
+                 ("Forum International des DSI", "A workshop at Oudhna"),
+                 ("Unique Mappers", "500+ citizen scientists in Nigeria"),
+                 ("XR Women Museum", "Two exhibitions"),
+                 ("Florida Community Innovation", "Our fiscal sponsor")]) + "</div>"
+             '<div class="y26s-go"><a class="btn btn-gold" href="partners.html">Partner with us</a>'
+             f'<a class="btn btn-line-light" href="mailto:{EMAIL}">Write to us</a></div>', wide=True))
     cards.append(card("grant",
              '<div class="y26s-kick">December, Washington</div><div class="y26s-big">$1,000</div>'
              '<h2 class="y26s-h">Our <em>first grant</em></h2>'
              '<p class="y26s-p">The Awesome Foundation in Washington, DC funded <b>Scan What Matters</b>, where families '
              "will bring their own treasures and leave with them scanned in 3D.</p>"
+             '<p class="y26s-p y26s-use">Until then nobody was paid, and the trips, the tools and the hosting came out of '
+             "our founders' own pockets.</p>"
              + nura("Somebody believed in us first. You could be next."), wide=True))
+    cards.append(card("gift",
+             '<div class="y26s-kick">Next year</div><h2 class="y26s-h">What your gift does in <em>2027</em></h2>'
+             '<div class="y26s-badges y26s-tiers">' + "".join(f"<span><b>{a}</b>{b}</span>" for a, b in [
+                 ("$25", "A day of scanning: transport, mobile data and storage"),
+                 ("$50", "A month of hosting and software for the free archive"),
+                 ("$250", "A free workshop or course session"),
+                 ("$500", "A community scanning day with local volunteers"),
+                 ("$1,000", "The virtual museum, and saving for a proper scanner")]) + "</div>"
+             f'<div class="y26s-go"><a class="btn btn-gold" href="{DONATE_FORM}" target="_blank" rel="noopener">Give now</a></div>'
+             '<span class="y26s-credit">Tax deductible in the United States through Florida Community Innovation.</span>',
+             wide=True))
     cards.append(card("end",
              '<div class="y26s-kick">That was 2026</div><h2 class="y26s-h" style="font-size:clamp(40px,7vw,96px)">Help us make <em>2027</em></h2>'
              '<p class="y26s-p">All of this was done by volunteers, in their evenings. Your gift covers what the work costs: trips to '
@@ -9972,6 +10012,11 @@ def build_year_2026():
         # our volunteers in Carthage, filmed by Melek
         bg=f'<video class="y26s-bgvid" src="{vid("tunisia-carthage-bay.mp4")}" poster="{img("tunisia-carthage-bay-poster.jpg", 1400)}" '
            'autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>'))
+    _order = ["cover", "storm", "models", "people", "thursdays", "made", "museum", "road", "october", "tunisia",
+              "film", "online", "courses", "beyond", "doors", "stage", "words", "party", "fci", "partners",
+              "grant", "gift", "end"]
+    _key = lambda c: re.search(r'data-key="(\w+)"', c).group(1)
+    _ordered = sorted(cards, key=lambda c: _order.index(_key(c)) if _key(c) in _order else 99)
 
     story = (Y26S_CSS + '<div class="y26s" id="y26-story"><div class="y26s-glow"></div>'
              '<canvas class="y26s-canvas" aria-label="A 3D object you can turn"></canvas>'
@@ -9984,7 +10029,7 @@ def build_year_2026():
              '<button class="y26s-pause" aria-label="Pause">&#10074;&#10074;</button>'
              '<button class="y26s-replay" aria-label="Replay">&#8634;</button>'
              '<button class="y26s-next" aria-label="Next">&#8594;</button></div></div></div>'
-             + "".join(cards) + '<div class="y26s-tap">Tap to continue</div></div>' + Y26S_JS)
+             + "".join(_ordered) + '<div class="y26s-tap">Tap to continue</div></div>' + Y26S_JS)
 
     body = story + Y26_CSS + f"""
 <div class="y26">
@@ -10090,7 +10135,7 @@ LinkedIn figures are the founder's content analytics for the 365 days to 28 Dece
     page("year-2026.html", "Our 2026", body, active="about.html", transparent=True, trending=False,
          share_img="y26-share-card.jpg",
          desc="Tanit XR's 2026 in review: a storm that uncovered Neapolis, an Auggie Awards final, an evening at the "
-              "Embassy of Tunisia, workshops from Oudhna to Washington and Lee, and what 85+ volunteers made.")
+              "Embassy of Tunisia, workshops from Oudhna to Washington and Lee, and what 100+ volunteers made.")
 
 
 def build_drop():

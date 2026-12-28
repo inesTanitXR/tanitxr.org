@@ -130,7 +130,7 @@ How to cite an object: Tanit XR volunteers, "<title>", 3D scan, <site>, <year>, 
 - [TanitXR & the Unique Mappers](https://tanitxr.org/unique-mappers/): The Unique Mappers Network, over 500 citizen scientists in Nigeria, is replicating the Tanit XR model: documenting local heritage in 3D and publishing it free.
 - [Where to volunteer in digital heritage](https://tanitxr.org/volunteer-in-digital-heritage/): A guide to volunteering in digital heritage and 3D preservation: 14 organisations that take volunteers for 3D scanning, photogrammetry, open source software, transcription and hands-on preservation, with what you would do and how to start.
 - [Volunteer](https://tanitxr.org/volunteer/): Volunteer with Tanit XR, a small nonprofit preserving endangered heritage in 3D. Remote roles in 3D scanning, photogrammetry, Blender model cleanup, XR development, research, writing, translation and design. No experience needed.
-- [Our 2026](https://tanitxr.org/year-2026/): Tanit XR's 2026 in review: a storm that uncovered Neapolis, an Auggie Awards final, an evening at the Embassy of Tunisia, workshops from Oudhna to Washington and Lee, and what 85+ volunteers made.
+- [Our 2026](https://tanitxr.org/year-2026/): Tanit XR's 2026 in review: a storm that uncovered Neapolis, an Auggie Awards final, an evening at the Embassy of Tunisia, workshops from Oudhna to Washington and Lee, and what 100+ volunteers made.
 
 ## Also available
 
