@@ -800,6 +800,10 @@
 "San Antonio": {
 "ar": "سان أنطونيو"
 },
+"Scan or tap to donate": {
+"ar": "امسح الرمز أو اضغط عليه للتبرّع",
+"fr": "Scannez ou touchez pour donner"
+},
 "Scanned and modelled by volunteers, one object at a time": {
 "ar": "مسحها وصمّمها متطوعون، قطعة بعد قطعة",
 "fr": "Scannés et modélisés par des bénévoles, un objet à la fois"

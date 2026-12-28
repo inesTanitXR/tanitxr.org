@@ -801,11 +801,11 @@ form.nice .hint{font-size:13px;color:var(--gray);margin-top:5px}
 /* tiers */
 .tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
 .sup-qr{display:flex;align-items:center;gap:22px;max-width:520px;margin:0 auto;padding:20px 24px;border:1px solid var(--mist);border-radius:12px;text-align:start}
-.sup-qr-code{flex:0 0 132px;background:#fff;border-radius:8px;line-height:0}
+.sup-qr-code{flex:0 0 132px;background:#fff;border-radius:8px;line-height:0;display:block}
 .sup-qr-code svg{width:132px;height:132px;display:block}
 .sup-qr b{display:block;font-family:var(--serif);font-size:20px;font-weight:400;margin-bottom:4px}
 .sup-qr span{color:var(--gray);font-size:14.5px;line-height:1.5}
-@media(max-width:700px){.sup-qr{display:none}}
+@media(max-width:700px){.sup-qr{gap:16px;padding:16px}.sup-qr-code{flex-basis:104px}.sup-qr-code svg{width:104px;height:104px}}
 .tier{border:1px solid var(--mist);border-radius:12px;padding:30px 26px;background:var(--cloud)}
 .tier b.amt{font-family:var(--serif);font-size:38px;display:block;color:var(--ink);font-weight:400}
 .tier p{color:var(--gray);font-size:15px;margin-top:12px}
@@ -8887,8 +8887,8 @@ each amount does.</p>
 <p class="center" style="margin:34px 0">
 <a class="btn btn-gold" style="font-size:17px;padding:16px 44px" href="{DONATE_URL_SUPPORT}"
 target="_blank" rel="noopener">DONATE HERE</a></p>
-<div class="sup-qr"><div class="sup-qr-code">{open(os.path.join(HERE, "ref", "donate-qr.svg")).read()}</div>
-<div><b>Scan to donate</b><span>On a computer? Point your phone camera at the code and give from your phone.</span></div></div>
+<div class="sup-qr"><a class="sup-qr-code" href="{DONATE_FORM}" target="_blank" rel="noopener" aria-label="Donate">{open(os.path.join(HERE, "ref", "donate-qr.svg")).read()}</a>
+<div><b>Scan to donate</b><span>Point your phone camera at the code, or tap it if you are already on your phone.</span></div></div>
 </div>
 <div class="tiers" style="margin-top:30px">{tier_html}</div>
 <p class="center" style="margin-top:34px;color:var(--gray);font-size:14px">Donations are tax-deductible
@@ -9141,6 +9141,10 @@ header.site{display:none}
 @keyframes y26s-float{50%{transform:translateY(-7px)}}
 .y26s-nura span{background:#fff;color:var(--ink);border-radius:16px 16px 16px 4px;padding:10px 15px;font-size:14.5px;line-height:1.45;max-width:340px;text-align:start}
 .y26s-wide .y26s-nura{justify-content:center}
+.y26s-qr{display:inline-flex;align-items:center;gap:14px;margin-top:22px;padding:10px 18px 10px 10px;border:1px solid rgba(255,255,255,.25);border-radius:12px;color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+.y26s-qr:hover{border-color:var(--gold)}
+.y26s-qr svg{width:92px;height:92px;background:#fff;border-radius:6px;display:block}
+@media(max-width:820px){.y26s-qr svg{width:72px;height:72px}.y26s-qr{margin-top:16px}.y26s-slide[data-key=end] .y26s-nura{display:none}}
 .y26s-crew{display:flex;align-items:center;margin:22px 0 4px}
 .y26s-crew img,.y26s-crew span{width:54px;height:54px;border-radius:50%;border:2px solid #0d1216;margin-inline-start:-12px;object-fit:cover;flex:0 0 auto}
 .y26s-crew img:first-child{margin-inline-start:0}
@@ -9625,6 +9629,7 @@ def build_year_2026():
     def stack(*names):
         return '<div class="y26s-stack">' + "".join(f'<img src="{img(n, 800)}" alt="">' for n in names) + "</div>"
 
+    qr_svg = open(os.path.join(HERE, "ref", "donate-qr.svg")).read()
     # a few faces on the very first card: people read faces before they read stone
     crew = "".join(f'<img src="{img(p["photo"], 300)}" alt="{esc(p["name"])}">'
                    for p in [q for q in TEAM + COMMUNITY if q.get("photo")][:7])
@@ -9806,6 +9811,7 @@ def build_year_2026():
              '<a class="btn btn-line-light" href="explore.html">Explore in 3D</a>'
              '<a class="btn btn-line-light" href="volunteer.html">Volunteer</a>'
              '<button class="btn btn-line-light y26s-share">Share this</button></div>'
+             f'<a class="y26s-qr" href="{DONATE_FORM}" target="_blank" rel="noopener">{qr_svg}<span>Scan or tap to donate</span></a>'
              + nura("Thank you for staying to the end. Scroll down for the whole year, month by month."), wide=True))
 
     story = (Y26S_CSS + '<div class="y26s" id="y26-story"><div class="y26s-glow"></div>'

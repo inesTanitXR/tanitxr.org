@@ -513,11 +513,11 @@ form.nice .hint{font-size:13px;color:var(--gray);margin-top:5px}
 /* tiers */
 .tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
 .sup-qr{display:flex;align-items:center;gap:22px;max-width:520px;margin:0 auto;padding:20px 24px;border:1px solid var(--mist);border-radius:12px;text-align:start}
-.sup-qr-code{flex:0 0 132px;background:#fff;border-radius:8px;line-height:0}
+.sup-qr-code{flex:0 0 132px;background:#fff;border-radius:8px;line-height:0;display:block}
 .sup-qr-code svg{width:132px;height:132px;display:block}
 .sup-qr b{display:block;font-family:var(--serif);font-size:20px;font-weight:400;margin-bottom:4px}
 .sup-qr span{color:var(--gray);font-size:14.5px;line-height:1.5}
-@media(max-width:700px){.sup-qr{display:none}}
+@media(max-width:700px){.sup-qr{gap:16px;padding:16px}.sup-qr-code{flex-basis:104px}.sup-qr-code svg{width:104px;height:104px}}
 .tier{border:1px solid var(--mist);border-radius:12px;padding:30px 26px;background:var(--cloud)}
 .tier b.amt{font-family:var(--serif);font-size:38px;display:block;color:var(--ink);font-weight:400}
 .tier p{color:var(--gray);font-size:15px;margin-top:12px}
