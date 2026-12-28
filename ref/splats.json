@@ -1,0 +1,104 @@
+{
+ "_what": "Extra pieces on Explore that come from a list, not from Sketchfab: Gaussian splats (a capture kept as a cloud of soft points, so a place keeps its light and surroundings) and solid models that belong beside them. A splat file goes in media/splats (.spz, .ply, .splat or .ksplat, 12 MB at most); tidy it first with tools/crop_splat.py, or sky and far ground will cover the page. A .glb goes in media/models. Nothing is shown until an item has \"approved\": true and its file is on disk. \"in_tunisia\": true counts a piece with the scans from Tunisia; a group with a place outside Tunisia becomes a room of its own at the very end. \"rotate\" is [x, y, z] in degrees. \"fr\" and \"ar\" carry the same words in French and Arabic. The test jar is drawn by tools/make_test_splat.py and is only for checking the page; it is never approved.",
+ "groups": {
+  "wadi-el-habis": {
+   "label": "From Lebanon: Wadi el-Habis",
+   "sub": "Sanctuaries cut into the rock above Furzol, in the Beqaa valley",
+   "place": "Furzol, Lebanon",
+   "fr": {
+    "label": "Du Liban : Wadi el-Habis",
+    "sub": "Des sanctuaires taillés dans la roche au-dessus de Furzol, dans la vallée de la Bekaa",
+    "place": "Furzol, Liban"
+   },
+   "ar": {
+    "label": "من لبنان: وادي الحبيس",
+    "sub": "معابد منحوتة في الصخر فوق الفرزل، في سهل البقاع",
+    "place": "الفرزل، لبنان"
+   }
+  },
+  "test": {
+   "label": "Splat test",
+   "sub": "For checking the page only",
+   "place": "Not a real scan"
+  }
+ },
+ "items": [
+  {
+   "slug": "wadi-el-habis-rock-doorway",
+   "file": "wadi-el-habis-rock-doorway.spz",
+   "title": "Rock-cut doorway, Wadi el-Habis",
+   "group": "wadi-el-habis",
+   "in_tunisia": false,
+   "credit": "Scanned by a Tanit XR volunteer",
+   "hi": "A doorway cut straight into the rock. This one is a splat, a cloud of soft points, so the daylight came with it. Turn it and look through.",
+   "text": "A doorway cut into the rock at Wadi el-Habis, above Furzol in the Beqaa valley of Lebanon. Scanned with a phone and kept as a Gaussian splat.",
+   "fr": {
+    "title": "Porte taillée dans la roche, Wadi el-Habis",
+    "hi": "Une porte taillée à même la roche. C’est un splat, un nuage de points doux, alors la lumière du jour est venue avec. Faites-la tourner et regardez à travers.",
+    "text": "Une porte taillée dans la roche à Wadi el-Habis, au-dessus de Furzol, dans la vallée de la Bekaa au Liban. Numérisée avec un téléphone et conservée en splat gaussien."
+   },
+   "ar": {
+    "title": "باب منحوت في الصخر، وادي الحبيس",
+    "hi": "باب منحوت في الصخر مباشرة. هذه «سبلات»، سحابة من النقاط الناعمة، فجاء ضوء النهار معها. أدِرها وانظر من خلال الباب.",
+    "text": "باب منحوت في الصخر في وادي الحبيس، فوق الفرزل في سهل البقاع بلبنان. مُسح بالهاتف وحُفظ بتقنية Gaussian splat."
+   },
+   "approved": true
+  },
+  {
+   "slug": "wadi-el-habis-rock-walls",
+   "file": "wadi-el-habis-rock-walls.spz",
+   "title": "Rock-cut walls, Wadi el-Habis",
+   "group": "wadi-el-habis",
+   "in_tunisia": false,
+   "rotate": [
+    0,
+    90,
+    0
+   ],
+   "credit": "Scanned by a Tanit XR volunteer",
+   "hi": "This is a place, not an object: about thirty metres of rock, cut by hand. Turn it to walk its length.",
+   "text": "About thirty metres of rock-cut walls at Wadi el-Habis, above Furzol in the Beqaa valley of Lebanon. Scanned with a phone and kept as a Gaussian splat.",
+   "fr": {
+    "title": "Parois taillées dans la roche, Wadi el-Habis",
+    "hi": "Ceci est un lieu, pas un objet : une trentaine de mètres de roche taillée à la main. Faites-le tourner pour en parcourir la longueur.",
+    "text": "Une trentaine de mètres de parois taillées dans la roche à Wadi el-Habis, au-dessus de Furzol, dans la vallée de la Bekaa au Liban. Numérisées avec un téléphone et conservées en splat gaussien."
+   },
+   "ar": {
+    "title": "جدران منحوتة في الصخر، وادي الحبيس",
+    "hi": "هذا مكان وليس قطعة: نحو ثلاثين مترًا من الصخر المنحوت باليد. أدِره لتمشي على طوله.",
+    "text": "نحو ثلاثين مترًا من الجدران المنحوتة في الصخر في وادي الحبيس، فوق الفرزل في سهل البقاع بلبنان. مُسحت بالهاتف وحُفظت بتقنية Gaussian splat."
+   },
+   "approved": true
+  },
+  {
+   "slug": "wadi-el-habis-rock-scan",
+   "file": "wadi-el-habis-rock-scan.glb",
+   "title": "Carved rock, Wadi el-Habis",
+   "group": "wadi-el-habis",
+   "in_tunisia": false,
+   "credit": "Scanned by a Tanit XR volunteer",
+   "hi": "The same site as a solid model. Compare it with the splats beside it: here you get the surface, there you get the light.",
+   "text": "Carved rock at Wadi el-Habis, above Furzol in the Beqaa valley of Lebanon. Scanned with a phone as a solid model.",
+   "fr": {
+    "title": "Roche taillée, Wadi el-Habis",
+    "hi": "Le même site en modèle plein. Comparez avec les splats à côté : ici la surface, là-bas la lumière.",
+    "text": "Roche taillée à Wadi el-Habis, au-dessus de Furzol, dans la vallée de la Bekaa au Liban. Numérisée avec un téléphone en modèle plein."
+   },
+   "ar": {
+    "title": "صخر منحوت، وادي الحبيس",
+    "hi": "الموقع نفسه كنموذج مجسّم. قارنه بالسبلات بجانبه: هنا السطح، وهناك الضوء.",
+    "text": "صخر منحوت في وادي الحبيس، فوق الفرزل في سهل البقاع بلبنان. مُسح بالهاتف كنموذج مجسّم."
+   },
+   "approved": true
+  },
+  {
+   "slug": "splat-test-jar",
+   "file": "splat-test-jar.spz",
+   "title": "Test jar",
+   "group": "test",
+   "hi": "This is a test piece, drawn by a script, to check that splats open on this page.",
+   "text": "A test piece drawn by a script. Not a scan.",
+   "approved": false
+  }
+ ]
+}

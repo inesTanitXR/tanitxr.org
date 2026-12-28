@@ -4066,6 +4066,13 @@ def _add_contrib(slug, kind, label, href, uid=None, thumb=None):
 
 
 WALK_MAX_BYTES = 8_000_000
+# Splats on Explore (ref/splats.json). A phone capture saved as .spz is about 9 MB, and it is
+# fetched only when a visitor reaches it, so the ceiling sits a little above the one for models.
+SPLAT_EXTS = (".spz", ".ply", ".splat", ".ksplat")
+SPLAT_MAX_BYTES = 12_000_000
+# The splat renderer. 0.1.x is the last line of Spark that runs on the three.js this site ships
+# (2.x needs three 0.180 or later). Imported by assets-src/walk.js on demand, never up front.
+SPARK_URL = "https://cdn.jsdelivr.net/npm/@sparkjsdev/spark@0.1.10/dist/spark.module.min.js"
 
 
 def _explore_index():
@@ -5955,6 +5962,42 @@ def build_walk():
     os.makedirs(out_dir, exist_ok=True)
     shipped, items, blocks = set(), [], ""
     rooms = [(l, sb, None, None) for l, sb, _ in WALK_ROOMS] + [("Other objects", "", None, None)]
+    # Gaussian splats: a capture kept as millions of soft points instead of a solid surface, so a
+    # place keeps its light and its surroundings. Listed in ref/splats.json, files in media/splats
+    # (.spz, .ply, .splat or .ksplat). Fails closed like every room fed by a list: shown only once
+    # approved is explicitly true and the file is on disk. The renderer loads in the browser only
+    # when a visitor reaches one of these.
+    sp_path = os.path.join(HERE, "ref", "splats.json")
+    splats_dir = os.path.join(HERE, "media", "splats")
+    late_rooms = []                 # places outside Tunisia: a room of their own after everything else
+    if os.path.exists(sp_path):
+        with open(sp_path) as f:
+            sp = json.load(f)
+        # the list carries its own French and Arabic ("fr": {...}, "ar": {...} on a group or an item)
+        loc = lambda o, k: (o.get(LANG) or {}).get(k) or o.get(k)
+        sp_per = {}
+        for c in sp.get("items", []):
+            fn = c.get("file") or (c["slug"] + ".spz")
+            solid = fn.lower().endswith(".glb")          # a solid model that belongs with the splats
+            src = os.path.join(models_dir if solid else splats_dir, fn)
+            if not c.get("approved", False) or not (solid or fn.lower().endswith(SPLAT_EXTS)) or not os.path.exists(src):
+                continue
+            if os.path.getsize(src) > (WALK_MAX_BYTES if solid else SPLAT_MAX_BYTES):
+                print(f"  ! explore: {fn} is too large for the page, left out")
+                continue
+            g = sp.get("groups", {}).get(c.get("group"), {})
+            sp_per.setdefault(c.get("group"), []).append(
+                {"title": loc(c, "title"), "file_slug": fn[:-4] if solid else c["slug"],
+                 **({} if solid else {"splat": fn}), "listed": True,
+                 "place": loc(c, "place") or loc(g, "place") or "Scanned as a splat",
+                 "site": loc(g, "label") or "Splats", "href": "explore.html", "thumb": None,
+                 "credit": c.get("credit") or g.get("credit") or "Scanned by a Tanit XR volunteer",
+                 "hi": loc(c, "hi"), "text": loc(c, "text") or "", "in_tunisia": bool(c.get("in_tunisia")),
+                 **({"rotate": c["rotate"]} if c.get("rotate") else {})})
+        for gk, grp in sp_per.items():
+            g = sp.get("groups", {}).get(gk, {})
+            room = (loc(g, "label") or "Splats", loc(g, "sub") or "", grp, None)
+            (rooms if all(m["in_tunisia"] for m in grp) else late_rooms).append(room)
     rooms += made_rooms
     # Scans made by people learning with us at a workshop or a class. They are not Tunisian
     # heritage, so each workshop gets a room of its own at the end and they share the "From our
@@ -6038,9 +6081,21 @@ def build_walk():
                           **({"cls": True} if m.get("cls") else {}),
                           **({"rotate": ov["rotate"]} if ov.get("rotate") else {}),
                           **({"tilt": ov["tilt"]} if "tilt" in ov else {})})
-            shutil.copy(os.path.join(models_dir, m["file_slug"] + ".glb"),
-                        os.path.join(out_dir, m["file_slug"] + ".glb"))
-            shipped.add(m["file_slug"] + ".glb")
+            if m.get("listed"):
+                # counted with "Scanned in Tunisia" only when the list says the place is there
+                items[-1]["real"] = bool(m.get("in_tunisia"))
+                if not items[-1]["real"]:
+                    items[-1]["away"] = True     # outside Tunisia: none of the three switches is lit
+                if m.get("rotate"):
+                    items[-1]["rotate"] = m["rotate"]
+            if m.get("splat"):
+                items[-1]["splat"] = m["splat"]
+                shutil.copy(os.path.join(splats_dir, m["splat"]), os.path.join(out_dir, m["splat"]))
+                shipped.add(m["splat"])
+            else:
+                shutil.copy(os.path.join(models_dir, m["file_slug"] + ".glb"),
+                            os.path.join(out_dir, m["file_slug"] + ".glb"))
+                shipped.add(m["file_slug"] + ".glb")
             i = len(items) - 1
             uid = re.search(r"models/([a-f0-9]+)", m.get("sketchfab") or "")
             fb = ""
@@ -6069,7 +6124,7 @@ def build_walk():
         shipped.add("nura.glb")
 
     for stale in set(os.listdir(out_dir)) - shipped:
-        if stale.endswith(".glb"):
+        if stale.endswith(".glb") or stale.lower().endswith(SPLAT_EXTS):
             os.remove(os.path.join(out_dir, stale))
     if not items:
         print("  ! walk: no models, run tools/pull_sketchfab_models.py")
@@ -6086,7 +6141,8 @@ def build_walk():
     if items:
         import datetime as _dt
         _wk = _dt.date.today().isocalendar()
-        WEEKLY = items[(_wk[0] * 53 + _wk[1]) * 7 % len(items)]
+        _solid = [i for i in items if not i.get("splat") and not i.get("away")] or items   # the home page card shows a solid model
+        WEEKLY = _solid[(_wk[0] * 53 + _wk[1]) * 7 % len(_solid)]
     if LANG != "en":
         import walk_i18n
         for it in items:
@@ -6154,7 +6210,7 @@ def build_walk():
 
 <div id="track-switch">
 <button class="tsw on" data-track="scans" aria-pressed="true">Scanned in Tunisia <b>{sum(1 for i in items if i.get("real"))}</b></button>
-<button class="tsw" data-track="made" aria-pressed="false">Made by volunteers <b>{sum(1 for i in items if not i.get("real") and not i.get("cls"))}</b></button>
+<button class="tsw" data-track="made" aria-pressed="false">Made by volunteers <b>{sum(1 for i in items if not i.get("real") and not i.get("cls") and not i.get("away"))}</b></button>
 {f'<button class="tsw" data-track="class" aria-pressed="false">{term("From our workshops")} <b>{n_cls}</b></button>' if n_cls else ""}
 </div>
 
@@ -6294,7 +6350,7 @@ built separately by Patrick, Cam and the team, and every object here will hang i
 </div>
 
 <script type="importmap">
-{{"imports":{{"three":"{THREE_CDN}/build/three.module.js","three/addons/":"{THREE_CDN}/examples/jsm/"}}}}
+{{"imports":{{"three":"{THREE_CDN}/build/three.module.js","three/addons/":"{THREE_CDN}/examples/jsm/","@sparkjsdev/spark":"{SPARK_URL}"}}}}
 </script>
 <script>window.WALK_CFG={cfg_json}</script>
 <script type="module" src="assets/walk{'' if LANG == 'en' else '.' + LANG}.js?v={ASSET_V}"></script>"""

@@ -135,9 +135,77 @@ function start() {
     return { it, i, wrap, pivot, shadow, mats: [], loaded: false, loading: false };
   });
 
+  // ---- Gaussian splats. A splat is not a surface but a cloud of soft points, so it needs its
+  // own renderer (Spark, which draws into this same three.js scene). The renderer is about
+  // half a megabyte and most visits never reach a splat, so it is imported the first time one
+  // comes within reach and not before. Everything else on the page treats the result like any
+  // other object: it sits in the same pivot, fades with the same opacity, turns with a drag.
+  let sparkLib = null;
+  function loadSplat(s) {
+    s.loading = true;
+    if (!sparkLib) sparkLib = import('@sparkjsdev/spark');
+    sparkLib.then(async ({ SplatMesh }) => {
+      const mesh = new SplatMesh({ url: MODEL_BASE + s.it.splat });
+      await mesh.initialized;
+      // .spz (what Scaniverse exports) is written y-up, like this scene. The older formats
+      // (.ply, .splat, .ksplat) are written y-down and need standing up.
+      const flip = !/\.spz$/i.test(s.it.splat);
+      if (flip) mesh.quaternion.set(1, 0, 0, 0);
+      const sg = flip ? -1 : 1;
+      // A phone capture always carries strays far from the subject, and one of them would
+      // shrink the object to a dot if the box were taken from every point. So the box comes
+      // from the middle 96 percent along each axis, read from a sample of the points.
+      const xs = [], ys = [], zs = [];
+      const n = mesh.packedSplats.numSplats || 1, step = Math.max(1, Math.floor(n / 40000));
+      mesh.forEachSplat((i, c) => { if (i % step === 0) { xs.push(c.x); ys.push(sg * c.y); zs.push(sg * c.z); } });
+      const span = a => {
+        if (!a.length) return [-0.5, 0.5];
+        a.sort((p, q) => p - q);
+        return [a[Math.floor(a.length * 0.02)], a[Math.min(a.length - 1, Math.floor(a.length * 0.98))]];
+      };
+      const bx = span(xs), by = span(ys), bz = span(zs);
+      const size = new THREE.Vector3(bx[1] - bx[0], by[1] - by[0], bz[1] - bz[0]);
+      mesh.position.set(-(bx[0] + bx[1]) / 2, -(by[0] + by[1]) / 2, -(bz[0] + bz[1]) / 2);
+      const fit = new THREE.Group();
+      fit.add(mesh);
+      // an unseen box the size of the subject answers the pointer, so hovering does not have
+      // to test a million points on every mouse move
+      mesh.raycast = () => {};
+      const hit = new THREE.Mesh(new THREE.BoxGeometry(size.x || 1, size.y || 1, size.z || 1),
+        new THREE.MeshBasicMaterial({ visible: false }));
+      fit.add(hit);
+      s.fileMax = Math.max(size.x, size.y, size.z) || 1;
+      const k = FIT / s.fileMax;
+      fit.scale.setScalar(k);
+      if (s.it.rotate) {
+        const r = s.it.rotate;
+        fit.rotation.set((r[0] || 0) * Math.PI / 180, (r[1] || 0) * Math.PI / 180,
+                         (r[2] || 0) * Math.PI / 180);
+      }
+      s.fit = fit; s.splatMesh = mesh;
+      s.fitH = size.y * k; s.fitMin = -s.fitH / 2;
+      const ratio = s.fitH / (Math.max(size.x, size.z, 0.001) * k);
+      s.tilt = s.it.tilt !== undefined ? s.it.tilt * Math.PI / 180
+             : ratio >= 0.8 ? 0 : clamp((1 - ratio) * 0.65, 0, 0.6);
+      if (onPhone() && !roomMode) s.pivot.rotation.x = s.tilt;
+      // the fades write .opacity on every material of an object; this stands in for one
+      s.mats.push({ get opacity() { return mesh.opacity; }, set opacity(v) { mesh.opacity = v; },
+                    side: THREE.FrontSide, needsUpdate: false });
+      mesh.opacity = 0;
+      s.pivot.add(fit);
+      s.loaded = true; s.loading = false;
+      placeIfInRoom(s);
+      if (s.i === 0) document.body.classList.add('first-loaded');
+    }).catch(e => {
+      console.warn('walk: splat did not load', s.it.slug, e);
+      s.loading = false; s.dead = true;       // do not ask again on every scroll
+    });
+  }
+
   const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
   function load(s) {
-    if (!s || s.loaded || s.loading) return;
+    if (!s || s.loaded || s.loading || s.dead) return;
+    if (s.it.splat) { loadSplat(s); return; }
     s.loading = true;
     loader.load(MODEL_BASE + s.it.slug + '.glb', (gltf) => {
       const o = gltf.scene;
@@ -476,7 +544,7 @@ function start() {
 
   // three bodies of work, each with its own switch: scanned in Tunisia, made by volunteers, and
   // on a class day the scans the students just sent in (tools/class_drop.py), at the very end
-  function trackOf(it) { return it.cls ? 'class' : (it.real ? 'scans' : 'made'); }
+  function trackOf(it) { return it.away ? 'away' : it.cls ? 'class' : (it.real ? 'scans' : 'made'); }
   function jumpTo(pred) {
     const i = CFG.items.findIndex(pred);
     if (i < 0 || !sections[i]) return;
@@ -540,6 +608,7 @@ function start() {
         m.dispose();
       });
     });
+    if (s.splatMesh) { s.splatMesh.dispose(); s.splatMesh = null; }
     s.fit = null; s.mats = []; s.loaded = false; s.loading = false;
   }
 
@@ -1354,7 +1423,9 @@ function start() {
     openShare({
       title: 'Partagez pour le protéger',
       // a scan and a hand-made piece deserve different words
-      caption: s0.it.real
+      caption: s0.it.away
+        ? s0.it.title + ', numérisé par un bénévole de Tanit XR. Partagez-le pour aider à protéger des lieux comme celui-ci.'
+        : s0.it.real
         ? s0.it.title + ', numérisé en Tunisie par les bénévoles de Tanit XR pour qu’il ne soit jamais perdu. Partagez-le pour aider à le protéger.'
         : s0.it.title + ', modélisé par ' + (s0.it.artist || 'un bénévole de Tanit XR') + ' pour le musée virtuel de Tanit XR. '
           + 'Des bénévoles de Tunisie et du monde entier apprennent la culture tunisienne ensemble et créent des pièces qui s’en inspirent. Partagez-la pour aider le musée à grandir.',
@@ -1961,7 +2032,8 @@ function start() {
     openShare({
       title: s0.it.title,
       caption: s0.it.title + ', ' + s0.it.place + (s0.it.size ? ', ' + s0.it.size : '')
-        + (s0.it.real ? '. Scanned in Tunisia by Tanit XR volunteers. ' : '. Modelled by a Tanit XR volunteer for our virtual museum. ') + (s0.it.credit || ''),
+        + (s0.it.away ? '. Numérisé par un bénévole de Tanit XR. '
+          : s0.it.real ? '. Scanned in Tunisia by Tanit XR volunteers. ' : '. Modelled by a Tanit XR volunteer for our virtual museum. ') + (s0.it.credit || ''),
       link: pageLink() + '#' + s0.it.slug,
       picture: pic,
     });
@@ -2485,10 +2557,11 @@ function start() {
       document.body.appendChild(mv);
       return mv;
     };
-    const syncMV = () => { const s0 = slots[shown]; if (s0 && mv) mv.setAttribute('src', MODEL_BASE + s0.it.slug + '.glb'); };
+    const syncMV = () => { const s0 = slots[shown]; if (s0 && mv && !s0.it.splat) mv.setAttribute('src', MODEL_BASE + s0.it.slug + '.glb'); };
     ensureMV(); syncMV();
     addEventListener('hashchange', syncMV);
     arBtn.addEventListener('click', () => {
+      if (slots[shown] && slots[shown].it.splat) return;   // Quick Look opens solid models only
       syncMV();
       const go = () => { try { mv.activateAR(); } catch (e) { /* not ready yet */ } };
       if (mv.loaded) go(); else mv.addEventListener('load', go, { once: true });

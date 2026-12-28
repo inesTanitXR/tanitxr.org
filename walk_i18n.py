@@ -63,6 +63,9 @@ UI = {
     'Share to protect it': 'Partagez pour le protéger',
     ', scanned in Tunisia by Tanit XR volunteers so it is never lost. Share it to help protect it.':
         ', numérisé en Tunisie par les bénévoles de Tanit XR pour qu’il ne soit jamais perdu. Partagez-le pour aider à le protéger.',
+    ', scanned by a Tanit XR volunteer. Share it to help protect places like it.':
+        ', numérisé par un bénévole de Tanit XR. Partagez-le pour aider à protéger des lieux comme celui-ci.',
+    '. Scanned by a Tanit XR volunteer. ': '. Numérisé par un bénévole de Tanit XR. ',
     ', modelled by ': ', modélisé par ',
     'a Tanit XR volunteer': 'un bénévole de Tanit XR',
     ' for the Tanit XR virtual museum. ': ' pour le musée virtuel de Tanit XR. ',
@@ -228,6 +231,9 @@ UI = {
     'Share to protect it': 'شارك لتحميها',
     ', scanned in Tunisia by Tanit XR volunteers so it is never lost. Share it to help protect it.':
         '، مسحها متطوعو Tanit XR في تونس حتى لا تضيع أبدًا. شاركها لتساعد في حمايتها.',
+    ', scanned by a Tanit XR volunteer. Share it to help protect places like it.':
+        '، مسحها متطوع من Tanit XR. شاركها لتساعد في حماية أماكن مثلها.',
+    '. Scanned by a Tanit XR volunteer. ': '. مسحها متطوع من Tanit XR. ',
     ', modelled by ': '، صمّمها ',
     'a Tanit XR volunteer': 'متطوع من Tanit XR',
     ' for the Tanit XR virtual museum. ': ' لمتحف Tanit XR الافتراضي. ',
