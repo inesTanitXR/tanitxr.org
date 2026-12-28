@@ -9403,7 +9403,7 @@ header.site{display:none}
 .y26s-slide[data-key=partners] .y26s-go .btn-line-light,.y26s-slide[data-key=thursdays] .y26s-go{display:none}.y26s-slide[data-key=made] .y26s-chips{gap:6px;margin-top:12px}.y26s-slide[data-key=made] .y26s-chips button{padding:6px 11px;font-size:12.5px}.y26s-slide[data-key=made] .y26s-credit{margin-top:8px}.y26s-slide[data-key=partners] .y26s-badges{margin-top:14px;gap:7px}.y26s-slide[data-key=models] .y26s-fp img{height:46px}.y26s-slide[data-key=models] .y26s-fp figcaption,.y26s-slide[data-key=models] .y26s-credit,.y26s-slide[data-key=courses] .y26s-use{display:none}.y26s-slide[data-key=models] .y26s-fp{margin-bottom:6px}.y26s-use{font-size:13.5px;margin-top:6px}.y26s-q2{font-size:14px;margin-top:16px}}
 .y26s-film{width:100%;max-height:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.55);background:#161b20}
 .y26s-bgaug{object-position:50% 60%;filter:brightness(.42)}
-.y26s-aug{display:flex;flex-direction:column;align-items:center;gap:6px;margin:14px 0 18px}.y26s-aug span{font-size:clamp(15px,2vw,22px);letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.85)}.y26s-aug b{font-family:var(--serif);font-weight:400;font-size:clamp(60px,min(15vw,18vh),200px);line-height:.95;color:var(--gold)}.y26s-aug i{font-family:var(--serif);font-size:clamp(22px,3.4vw,46px);color:#fff;border-top:1px solid rgba(255,206,0,.5);border-bottom:1px solid rgba(255,206,0,.5);padding:8px 26px;margin-top:8px}
+.y26s-aug{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:14px 0 18px}.y26s-aug span{font-size:clamp(15px,2vw,22px);letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.85)}.y26s-aug b{font-family:var(--serif);font-weight:400;font-size:clamp(56px,min(9vw,18vh),150px);line-height:.95;color:var(--gold)}.y26s-aug i{font-family:var(--serif);font-size:clamp(20px,2.6vw,38px);color:#fff;border-top:1px solid rgba(255,206,0,.5);border-bottom:1px solid rgba(255,206,0,.5);padding:8px 0;margin-top:8px}
 .y26s-fp{display:flex;justify-content:center;align-items:flex-start;gap:18px;margin:0 0 22px}
 .y26s-fp figure{margin:0;background:#fff;padding:6px 6px 4px;border-radius:3px;box-shadow:0 14px 26px rgba(0,0,0,.5);transform:rotate(-2.5deg)}
 .y26s-fp figure:nth-child(2){transform:rotate(2deg) translateY(8px)}.y26s-fp figure:nth-child(3){transform:rotate(-1deg)}
@@ -9484,6 +9484,7 @@ header.site{display:none}
  .y26s-faces img{width:66px;height:66px}
  .y26s-hint{bottom:2%}
  .y26s-slide[data-key=models] .y26s-hint{display:none}
+ .y26s-slide[data-key=auggie]{grid-template-rows:34% 1fr}.y26s-slide[data-key=auggie] .y26s-go{display:none}.y26s-slide[data-key=auggie] .y26s-aug{margin:6px 0 10px;gap:3px}.y26s-slide[data-key=auggie] .y26s-aug b{font-size:54px}.y26s-slide[data-key=auggie] .y26s-aug span{font-size:13px}
  .y26s-slide[data-key=models] .y26s-fp{margin-bottom:8px}.y26s-slide[data-key=models] .y26s-fp img{height:64px}
 }
 .y26s.y26s-lock{touch-action:none}
@@ -10111,8 +10112,8 @@ def build_year_2026():
              "with phones was on the list.</p>"
              '<p class="y26s-p y26s-use">The same week at AWE USA, <b>Ines Said</b> and <b>Margarita Johnson</b> gave the talk '
              "<i>From Scans to XR</i>, and Kent Bye recorded <b>Voices of VR #1728</b> with Ines.</p>"
-             f'<div class="y26s-go"><a class="btn btn-line-light" href="{PRESS[0]["u"]}">See the finalists</a></div>', wide=True,
-             bg=f'<img class="y26s-bgvid y26s-bgaug" src="{img("auggie-awards-2026-room.jpg", 1800)}" alt="Ines Said in the audience at the Auggie Awards, the stage screens behind her">'),
+             f'<div class="y26s-go" style="justify-content:flex-start"><a class="btn btn-line-light" href="{PRESS[0]["u"]}">See the finalists</a></div>',
+             shot("auggie-awards-2026-room.jpg", "Ines Said in the audience at the Auggie Awards, the stage screens behind her", land=True)),
         card("october",
              '<div class="y26s-kick">October</div><h2 class="y26s-h">An <em>embassy</em> and a classroom</h2>'
              '<p class="y26s-p">At the Embassy of Tunisia in Washington, guests put on headsets and stood inside the '
