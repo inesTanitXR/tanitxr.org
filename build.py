@@ -9297,6 +9297,89 @@ requestAnimationFrame(tick);
 </script>"""
 
 
+_Y26_INLINE = re.compile(r"</?(?:b|em|i|strong|br)\\b[^>]*>", re.I)
+_Y26_NUM = re.compile(r"\\d[\\d,.]*\\d|\\d")
+_Y26_BODY = {}
+
+
+def _y26_template(seg):
+    """A sentence with its numbers lifted out, so a count that changes does not lose its translation."""
+    nums, out = [], []
+    for part in re.split(r"(<[^>]+>|&[#\\w]+;)", seg):
+        if part.startswith("<") or part.startswith("&"):
+            out.append(part)
+            continue
+        def _n(m):
+            nums.append(m.group(0))
+            return "{%d}" % (len(nums) - 1)
+        out.append(_Y26_NUM.sub(_n, part))
+    return "".join(out), nums
+
+
+def _y26_walk(body, fn):
+    """Call fn(sentence) for every run of text and inline tags outside script and style; rebuild the page."""
+    res = []
+    for chunk in re.split(r"(<script.*?</script>|<style.*?</style>)", body, flags=re.S):
+        if chunk.startswith("<script") or chunk.startswith("<style"):
+            res.append(chunk)
+            continue
+        run = []
+        def flush():
+            if not run:
+                return
+            raw = "".join(run)
+            run.clear()
+            core = raw.strip()
+            if not core or not re.search(r"[A-Za-z]", re.sub(r"<[^>]+>|&[#\\w]+;", "", core)):
+                res.append(raw)
+                return
+            lead = raw[:len(raw) - len(raw.lstrip())]
+            tail = raw[len(raw.rstrip()):]
+            res.append(lead + fn(core) + tail)
+        for tok in re.split(r"(<[^>]+>)", chunk):
+            if tok.startswith("<") and not _Y26_INLINE.fullmatch(tok):
+                flush()
+                res.append(tok)
+            else:
+                run.append(tok)
+        flush()
+    return "".join(res)
+
+
+def _y26_localize(body, lang):
+    """French and Arabic for the Our 2026 page, sentence by sentence, from ref/year-2026-i18n.json.
+    A sentence with no entry stays in English."""
+    path = os.path.join(HERE, "ref", "year-2026-i18n.json")
+    table = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
+    def one(seg):
+        tpl, nums = _y26_template(seg)
+        t = (table.get(tpl) or {}).get(lang)
+        if not t:
+            return seg
+        return re.sub(r"\\{(\\d+)\\}", lambda m: nums[int(m.group(1))] if int(m.group(1)) < len(nums) else m.group(0), t)
+    out = _y26_walk(body, one)
+    # the few lines the story script writes itself
+    for lit in ("Scroll down for the whole year", "Tap to continue", "Link copied", "Share this"):
+        t = (table.get(lit) or {}).get(lang)
+        if t:
+            out = out.replace("'" + lit + "'", "'" + t.replace("\\", "").replace("'", "\u2019") + "'")
+    if lang == "fr":
+        # French runs longer than English: a little less type on the cards that carry the most words
+        out = ("<style>@media(max-width:820px){.y26s-p{font-size:15px;line-height:1.45}"
+               ".y26s-badges span{padding:7px 11px}}"
+               ".y26s-slide[data-key=party] .y26s-h{font-size:clamp(28px,4.4vw,58px)}"
+               ".y26s-slide[data-key=party] .y26s-nura{display:none}"
+               "@media(max-width:820px){.y26s-slide[data-key=beyond] .y26s-nura,.y26s-slide[data-key=fci] .y26s-nura{display:none}}</style>" + out)
+    if lang == "ar":
+        # the stage keeps its left-to-right mechanics (bars, arrows, the object you turn); the words
+        # read right to left, and Arabic letters must never be spaced apart
+        out = ("<style>.y26s{direction:ltr}.y26s-text{direction:rtl}"
+               ".y26s-slide:not(.y26s-wide) .y26s-text{text-align:right}"
+               ".y26s-slide:not(.y26s-wide) .y26s-go{justify-content:flex-start}"
+               ".y26s *,.y26 *{letter-spacing:0 !important}.y26s-faces,.y26s-faces>div{direction:ltr}</style>" + out)
+    return out
+
+
 def build_year_2026():
     """Our 2026: the year in review, in our own photos and our volunteers' work.
 
@@ -9638,7 +9721,8 @@ def build_year_2026():
              '<p class="y26s-p">Our fiscal sponsor receives every gift for us, co-hosts our speaker series, backed the '
              "Unique Mappers with a mini-grant, and shows up on our calls. This year the leadership team also met in "
              "person, in Tampa.</p>"
-             + nura("They do a lot for us. I wanted that said out loud."), wide=True))
+             + nura("They do a lot for us. I wanted that said out loud."),
+             shot("oxford-exchange-leadership.jpg", "The leadership team together at Oxford Exchange in Tampa")))
     cards.append(card("grant",
              '<div class="y26s-kick">December, Washington</div><div class="y26s-big">$1,000</div>'
              '<h2 class="y26s-h">Our <em>first grant</em></h2>'
@@ -9765,10 +9849,10 @@ LinkedIn figures are the founder's content analytics for the 365 days to 28 Dece
 <a href="impact.html">Impact in numbers</a></p>
 </div></section>
 </div>""" + Y26_JS
+    _Y26_BODY["en"] = body
     if LANG != "en":
-        # not translated yet: the word-by-word table turns these sentences into a mix of two languages and
-        # the story layout is not mirrored for Arabic, so the French and Arabic sites show the English page
-        body = '<!--notr--><div dir="ltr" lang="en">' + body + "</div><!--/notr-->"
+        # this page has its own sentence table: the site-wide word table would mix two languages here
+        body = "<!--notr-->" + _y26_localize(body, LANG) + "<!--/notr-->"
     page("year-2026.html", "Our 2026", body, active="about.html", transparent=True, trending=False,
          share_img="sv-IMG_1315.jpg",
          desc="Tanit XR's 2026 in review: a storm that uncovered Neapolis, an Auggie Awards final, an evening at the "
