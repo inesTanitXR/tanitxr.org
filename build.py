@@ -2865,9 +2865,11 @@ NAV = [
         ("Our story", "about.html"),
         ("Community", "community.html"),
         ("Impact in numbers", "impact.html"),
+        ("Events", "events.html"),
+        ("Press and awards", "press.html"),
         ("Our 2026", "year-2026.html"),
     ]),
-    ("Our Team", "team.html"),
+    ("Our People", "team.html"),
     ("Stories", "news.html"),
     ("Get Involved", "volunteer.html", [
         ("Volunteer", "volunteer.html"),
@@ -2919,7 +2921,7 @@ def header_html(active, transparent, fname="index.html"):
 <a href="{LINKEDIN}" target="_blank" rel="noopener" aria-label="LinkedIn">{ICO_LI}</a>
 <a href="{FACEBOOK}" target="_blank" rel="noopener" aria-label="Facebook">{ICO_FB}</a>
 </div>"""
-    donate = f'<a class="donate" href="{DONATE_URL}" target="_blank" rel="noopener">Donate</a>'
+    donate = f'<a class="donate" href="support.html">Donate</a>'
     find = (f'<a class="sx-open" href="search.html" aria-label="{term("Search")}" title="{term("Search")}">'
             '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/>'
             '<path d="M20 20l-3.8-3.8"/></svg></a>')
@@ -2973,14 +2975,15 @@ public everywhere.</p>
 <a href="explore.html">Explore in 3D</a>
 <a href="galleries.html">Galleries</a>
 <a href="community.html">Community</a>
+<a href="events.html">Events</a>
 <a href="museum.html">Virtual Museum</a>
 <a href="news.html">Stories</a>
 <a href="opportunities.html">Opportunities</a></div>
 <div><h4>Get Involved</h4>
 <a href="volunteer.html" style="color:var(--gold);font-weight:700">Volunteer →</a>
 <a href="partners.html">Partner with us</a>
-<a href="splats-with-phones.html">Workshops</a>
-<a href="{DONATE_URL}" target="_blank" rel="noopener">Donate</a>
+<a href="splats-with-phones.html">Splats With Phones course</a>
+<a href="support.html">Donate</a>
 <a href="contact.html">Contact</a></div>
 <div><h4>Contact</h4>
 <a href="mailto:{EMAIL}">Email: {EMAIL}</a>
@@ -3517,7 +3520,7 @@ def nura_html(fname, nxt=None):
                     continue
                 label, href = nxt[0] or label, nxt[1]
             elif href == "{donate}":
-                href = DONATE_URL
+                href = root + "support.html"
             elif href and not href.startswith("http"):
                 href = root + href
             out.append({"t": t.replace("{n}", str(len(MODELS))),
@@ -4494,7 +4497,7 @@ PRESS = [
      "u": "https://medium.com/women-write/tanit-xr-preserving-tunisias-heritage-through-immersive-technology-c9238dab7675", "date": "2026", "anchor": "medium", "img": "img_7367-copy.jpg", "logo": False},
     {"k": "Event", "t": "Reality Hack at MIT 2026, five days at MIT's XR hackathon",
      "d": "Ines Said took part in Reality Hack at MIT as a hacker in January 2026. The three lines Nura speaks on Explore were recorded that week.",
-     "u": "community.html#past-events", "date": "January 2026", "anchor": "realityhack", "img": "reality-hack-team.jpg", "logo": False},
+     "u": "events.html#past-events", "date": "January 2026", "anchor": "realityhack", "img": "reality-hack-team.jpg", "logo": False},
     {"k": "Event", "t": "ImmerseGT 2026, Sponsored track at Georgia Tech's XR hackathon",
      "d": "We sponsored a heritage track and a $300 prize; Dr. Caroline Nickerson led a workshop on citizen science and XR.",
      "u": "immersegt-2026.html", "date": "April 10–12, 2026", "anchor": "immersegt", "img": "IMG_6912.jpg", "logo": False},
@@ -4632,7 +4635,7 @@ and workshops, and better equipment. Here is what a donation does:</p>
 <div><b>$1,000</b><span>Toward the virtual museum and, one day, a professional scanner like the XGRIDS PortalCam.</span></div>
 </div>
 <div style="margin-top:32px;display:flex;gap:14px;flex-wrap:wrap">
-<a class="btn btn-gold" href="{DONATE_URL}" target="_blank" rel="noopener">Donate</a>
+<a class="btn btn-gold" href="support.html">Donate</a>
 <a class="btn btn-line-light" href="partners.html">Work with us</a>
 <a class="btn btn-line-light" href="support.html">See the full breakdown</a></div>
 </div></section>"""
@@ -4764,6 +4767,13 @@ open archive of Tunisia’s heritage, which we hope will be a model for other un
 <h2 class="sec-title">{term("From the field and the community")}</h2>
 <div class="cards" style="text-align:start;margin-top:34px">{stories}</div>
 <p style="margin-top:34px"><a class="btn btn-line" href="news.html">{term("All news and stories")}</a></p>
+</div></section>
+
+<section class="band pad"><div class="wrap center" style="max-width:760px">
+<div class="eyebrow">Year in review</div>
+<h2 class="sec-title">Our 2026</h2>
+<p class="sec-sub" style="margin:0 auto 26px">A storm, a museum, an embassy, a classroom, and a hundred people with phones. Tap through our year, with the objects in 3D.</p>
+<a class="btn btn-gold" href="year-2026.html">See our 2026</a>
 </div></section>
 
 {events_block(cloud=True)}
@@ -4974,7 +4984,7 @@ src="{vid('museum-walkthrough-06.mp4')}"></video>
 <p class="sec-sub" style="color:rgba(255,255,255,.85)">Unity developers, 3D artists, sound designers and writers are
 building this on Thursday calls. Donations pay for the tools and hosting that get it onto headsets and into classrooms.</p>
 <a class="btn btn-gold" href="volunteer.html">Volunteer</a>
-&nbsp; <a class="btn btn-line-light" href="{DONATE_URL}" target="_blank" rel="noopener">Donate</a>
+&nbsp; <a class="btn btn-line-light" href="support.html">Donate</a>
 </div></section>"""
     page("museum.html", "Virtual Museum", body, active="archive.html",
          desc="The first community-led virtual museum of Tunisian heritage, real scans placed in rooms built by volunteers in Unity. Walkthroughs, progress and how to help.")
@@ -5065,7 +5075,7 @@ scanning days.</p></div>
 <section class="band pad"><div class="wrap center">
 <div class="eyebrow">Prefer to give?</div>
 <h2 class="sec-title">Every service funds the community, so does every donation</h2>
-<a class="btn btn-gold" href="{DONATE_URL}" target="_blank" rel="noopener">Donate</a>
+<a class="btn btn-gold" href="support.html">Donate</a>
 &nbsp; <a class="btn btn-line-light" href="index.html#funding">How we’re funded</a>
 </div></section>"""
     page("services.html", "Services", body, active="about.html",
@@ -5107,7 +5117,7 @@ interviews, talks or media requests write to <a href="mailto:{EMAIL}" style="col
 <div class="eyebrow">Support the work</div>
 <h2 class="sec-title">Volunteer-run, founder-funded, so far</h2>
 <p class="sec-sub" style="color:rgba(255,255,255,.85)">Our recognition came before our funding. Help us change that.</p>
-<a class="btn btn-gold" href="{DONATE_URL}" target="_blank" rel="noopener">Donate</a>
+<a class="btn btn-gold" href="support.html">Donate</a>
 &nbsp; <a class="btn btn-line-light" href="index.html#funding">How we’re funded</a>
 </div></section>"""
     page("press.html", "Press & Recognition", body, active="about.html",
@@ -5242,6 +5252,32 @@ def past_events_block(heading="Where we have been", cloud=True):
 <h2 class="sec-title">What we have already done</h2></div>
 <div class="past-events">{rows}</div>
 </div></section>"""
+
+
+def build_events():
+    """Everything we go to or host, on one page: what is coming, then what we have done."""
+    coming = events_block(heading="Coming up") or """
+<section class="pad"><div class="wrap center" style="max-width:760px">
+<div class="eyebrow">Coming up</div>
+<h2 class="sec-title">Nothing on the calendar right now</h2>
+<p class="sec-sub" style="margin:0 auto 26px">Our community call is every Thursday at 12 pm Eastern, and new events are announced in the newsletter first.</p>
+<a class="btn btn-gold" href="community.html">Join the Community</a>
+</div></section>"""
+    body = f"""
+{page_hero("Events", '<a href="about.html">About</a> &nbsp;›&nbsp; Events', bg="IMG_9631.jpg", pos="center 40%")}
+<section class="pad-sm"><div class="wrap center" style="max-width:800px">
+<p class="sec-sub" style="margin:0 auto">Talks, hackathons, workshops and evenings where you can meet Tanit XR, and the ones we have already done.</p>
+</div></section>
+{coming}
+{past_events_block()}
+<section class="band pad"><div class="wrap center">
+<div class="eyebrow">Want us at your event?</div>
+<h2 class="sec-title">We speak, teach and run scanning workshops</h2>
+<a class="btn btn-gold" href="partners.html">Partner with us</a>
+&nbsp; <a class="btn btn-line-light" href="contact.html">Contact</a>
+</div></section>"""
+    page("events.html", "Events", body, active="about.html",
+         desc="Tanit XR events: upcoming talks, hackathons and workshops, and everything already done in 2026, from Reality Hack at MIT and ImmerseGT to the Embassy of Tunisia in Washington.")
 
 
 def event_jsonld():
@@ -5908,7 +5944,7 @@ def build_walk():
                            # file each view ping as a form submission.
                            "sheet": (FORM_SHEET if FORMS_CFG.get("view_counter") else ""),
                            "views": ANALYTICS.get("view_counter") or {},
-                           "links": {"donate": DONATE_URL, "volunteer": "volunteer.html",
+                           "links": {"donate": "support.html", "volunteer": "volunteer.html",
                                      "newsletter": "opportunities.html#subscribe"},
                            **({"music": music} if music else {}),
                            "people": walk_people(items),
@@ -6070,7 +6106,7 @@ taking care of the place you are in.</p>
 <button id="wf-share" class="wf-btn solid">Share to protect it</button>
 </div>
 <div class="wf-row wf-row2">
-<a class="wf-btn gold" href="{DONATE_URL}" target="_blank" rel="noopener">Donate</a>
+<a class="wf-btn gold" href="support.html">Donate</a>
 <a id="wf-record" class="wf-link" href="archive.html">Read more</a>
 <button id="ar-button" class="wf-btn" hidden title="Passthrough on a headset, camera AR on a phone">See it in your space</button>
 <a id="wf-map" class="wf-map" href="#" target="_blank" rel="noopener" hidden title="Where this was scanned">
@@ -9747,7 +9783,7 @@ def build_year_2026():
              '<div class="y26s-kick">That was 2026</div><h2 class="y26s-h" style="font-size:clamp(40px,7vw,96px)">Help us make <em>2027</em></h2>'
              '<p class="y26s-p">All of this was done by volunteers, in their evenings. We want to pay the people who do this '
              "work, and scan what is still at risk. A gift of any size gets us there.</p>"
-             f'<div class="y26s-go"><a class="btn btn-gold" href="{DONATE_URL}">Donate to Tanit XR</a>'
+             f'<div class="y26s-go"><a class="btn btn-gold" href="support.html">Donate to Tanit XR</a>'
              '<a class="btn btn-line-light" href="explore.html">Explore in 3D</a>'
              '<a class="btn btn-line-light" href="volunteer.html">Volunteer</a>'
              '<button class="btn btn-line-light y26s-share">Share this</button></div>'
@@ -9759,7 +9795,7 @@ def build_year_2026():
              '<button data-z="out" aria-label="Zoom out">&minus;</button></div>'
              '<div class="y26s-top"><div class="y26s-bars"></div><div class="y26s-ctl">'
              f'<a class="y26s-logo" href="index.html"><img src="{img("tanitxr-logo_red_vertical.png", 258, as_jpeg=False)}" alt="Tanit XR"></a>'
-             f'<div class="y26s-btns"><a class="y26s-give" href="{DONATE_URL}">Donate</a>'
+             f'<div class="y26s-btns"><a class="y26s-give" href="support.html">Donate</a>'
              '<button class="y26s-prev" aria-label="Back">&#8592;</button>'
              '<button class="y26s-pause" aria-label="Pause">&#10074;&#10074;</button>'
              '<button class="y26s-replay" aria-label="Replay">&#8634;</button>'
@@ -9853,7 +9889,7 @@ Tunisia</b> and <b>TAYP</b>, the <b>Unique Mappers Network</b>, who are bringing
 <div><b>10</b>cities</div><div><b>12</b>editions</div><div><b>{n_board}</b>opportunities shared</div></div>
 <p>All of this was done by volunteers, in their evenings. We want to pay the people who do this work. A gift of
 any size helps, and there is a place for you here too, whether you scan, model, write, draw or translate.</p>
-<a class="btn btn-gold" href="{DONATE_URL}">Donate to Tanit XR</a> &nbsp;
+<a class="btn btn-gold" href="support.html">Donate to Tanit XR</a> &nbsp;
 <a class="btn btn-line-light" href="volunteer.html">Volunteer with us</a> &nbsp;
 <a class="btn btn-line-light" href="explore.html">Explore in 3D</a>
 <p class="y26-src">Illustrations by Alyssa George. Photographs by Tanit XR volunteers. Where the numbers come from:
@@ -9931,19 +9967,6 @@ def build_drop():
 
 def build_misc():
     build_impact()
-    # coming soon
-    body = f"""
-{page_hero("Coming Soon", "Coming Soon", bg="img_4606-copy.jpg", pos="center 40%")}
-<section class="pad"><div class="wrap center" style="max-width:640px">
-<h2 class="sec-title">👀 Something exciting is on the way.</h2>
-<p class="sec-sub">This page will be live soon! In the meantime, explore our archive of 3D scans or join the
-volunteer network helping to preserve Tunisia’s heritage.</p>
-<a class="btn btn-gold" href="archive.html">Explore the Archive</a> &nbsp;
-<a class="btn btn-line" href="index.html">Back Home</a>
-</div></section>"""
-    page("coming-soon.html", "Coming Soon", body, trending=False,
-         desc="This part of Tanit XR is still being built. In the meantime, explore the free 3D archive of Tunisian heritage or join the volunteer network.")
-
     # thank-you page the FormSubmit forms return to (?from=contact|opportunity|profile|splats|services)
     body = f"""
 {page_hero("Thank you", "Thank you", bg="sv-IMG_1315.jpg", pos="center 35%")}
@@ -10059,7 +10082,7 @@ def build_redirects():
         "uniquemappers": "unique-mappers.html", "immersegt-2026": "immersegt-2026.html",
         "contact": "contact.html", "contact-2": "contact.html",
         "donate": "support.html", "support": "support.html",
-        "privacy-policy-2": "privacy.html", "coming-soon": "coming-soon.html",
+        "privacy-policy-2": "privacy.html", "coming-soon": "index.html",
         "opportunity": "opportunities.html", "person": "team.html",
     }
 
@@ -10095,6 +10118,8 @@ def build_redirects():
 
     # interim flat names used briefly during the rebuild, keep any shared links alive
     targets["people"] = "team.html"
+    targets["coming-soon"] = "index.html"       # the placeholder page is gone
+    targets["services"] = "partners.html"       # folded into Partner with us
     targets["dc-october-2026"] = "dc.html"      # the DC evening moved to the short address
     for m in MODELS:
         targets[f"model-{m['clean_slug']}"] = m["href"]
@@ -10553,8 +10578,8 @@ def main():
         build_home()
         build_community()
         build_press()
+        build_events()
         build_museum()
-        build_services()
         build_archive()
         build_galleries()
         build_model_pages()
