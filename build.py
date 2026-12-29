@@ -9421,6 +9421,7 @@ header.site{display:none}
 .y26s-fp figure:nth-child(2){transform:rotate(2deg) translateY(8px)}.y26s-fp figure:nth-child(3){transform:rotate(-1deg)}
 .y26s-fp img{display:block;height:clamp(96px,19vh,170px);width:auto;max-width:30vw;object-fit:cover}
 .y26s-fp figcaption{font:600 11.5px/1.5 var(--sans,inherit);color:#161b20;text-align:center;padding-top:3px}
+.y26s-fp img[src*="caroline-byrsa-statue"]{object-fit:cover;object-position:50% 46%;aspect-ratio:3/4}
 .y26s-slide[data-key=storm] .y26s-fp figure{width:210px}.y26s-slide[data-key=storm] .y26s-fp img{width:100%;max-width:none;height:140px;object-fit:cover;object-position:50% 24%}
 @media(max-width:820px){.y26s-slide[data-key=storm] .y26s-fp figure{width:222px}.y26s-slide[data-key=storm] .y26s-fp img{height:92px!important;object-position:50% 30%}.y26s-slide[data-key=storm] .y26s-fp{margin-bottom:8px}.y26s-slide[data-key=storm] .y26s-hint{display:none}.y26s-fp{gap:8px;margin-bottom:14px}.y26s-fp img{height:84px;max-width:29vw}.y26s-fp figcaption{font-size:9.5px}.y26s-fp figure{padding:4px 4px 2px}}
 .y26s-bgvid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;z-index:0;pointer-events:none}
@@ -10045,7 +10046,7 @@ def build_year_2026():
              + nura("This is their scan. Drag it. The sea has covered some of this again."),
              model="neapolis-site-revealed-by-floods-in-tunisia.glb", cam="high"),
         card("models",
-             fp(("field-scanning-lion.jpg", "A volunteer, a phone"), ("field-scanning-torso.jpg", "and a statue")) +
+             fp(("field-scanning-lion.jpg", "A volunteer, a phone"), ("field-scanning-torso.jpg", "and a statue"), ("caroline-byrsa-statue.jpg", "Caroline, with hers")) +
              f'<div class="y26s-kick">One object at a time</div><div class="y26s-big" data-n="{n_models}">{n_models}</div>'
              '<h2 class="y26s-h">3D models, free for anyone</h2>'
              '<p class="y26s-p">Statues, stelae, mosaics, capitals. Each one scanned by a volunteer with a phone.</p>'
