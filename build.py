@@ -9413,7 +9413,8 @@ header.site{display:none}
 .y26s-use{margin-top:10px;font-size:15px;color:rgba(255,255,255,.72)}
 .y26s-p a{color:var(--gold);text-decoration:underline;text-underline-offset:3px;pointer-events:auto}
 .y26s-h.y26s-hq{font-size:clamp(20px,2.5vw,32px);font-family:var(--slab);line-height:1.45;max-width:900px;margin-inline:auto}@media(max-width:820px){.y26s-h.y26s-hq{font-size:18px}}
-.y26s-qs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:1040px;margin:30px auto 0;text-align:left}.y26s-qs blockquote{margin:0;padding:16px 18px;border:1px solid rgba(255,255,255,.18);border-left:3px solid var(--gold);border-radius:10px;background:rgba(255,255,255,.05);font-size:15px;line-height:1.5;font-style:italic;color:rgba(255,255,255,.9)}.y26s-qs cite{display:block;margin-top:10px;font-style:normal;font-size:12.5px;color:rgba(255,255,255,.7)}.y26s-qs cite b{display:block;color:var(--gold);font-size:13.5px}@media(max-width:820px){.y26s-qs{grid-template-columns:1fr;gap:8px;margin-top:14px}.y26s-qs blockquote{padding:9px 12px;font-size:12.5px;line-height:1.4}.y26s-qs cite{margin-top:4px;font-size:11px}.y26s-qs cite b{display:inline;font-size:11.5px;margin-inline-end:6px}.y26s-slide[data-key=words] .y26s-h{font-size:19px!important}}
+.y26s-qs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:1040px;margin:30px auto 0;text-align:left}.y26s-qs blockquote{margin:0;padding:16px 18px;border:1px solid rgba(255,255,255,.18);border-left:3px solid var(--gold);border-radius:10px;background:rgba(255,255,255,.05);font-size:15px;line-height:1.5;font-style:italic;color:rgba(255,255,255,.9)}.y26s-qs cite{display:block;margin-top:10px;font-style:normal;font-size:12.5px;color:rgba(255,255,255,.7)}.y26s-qs cite b{display:block;color:var(--gold);font-size:13.5px}@media(max-width:820px){.y26s-qs{grid-template-columns:1fr;gap:8px;margin-top:14px}.y26s-qs blockquote{padding:9px 12px;font-size:12.5px;line-height:1.4}.y26s-qs cite{margin-top:4px;font-size:11px}.y26s-qs cite b{display:inline;font-size:11.5px;margin-inline-end:6px}.y26s-slide[data-key=words] .y26s-h{font-size:19px!important}}
+.y26s-slide[data-key=words] .y26s-h{font-size:clamp(19px,2.1vw,28px)!important;line-height:1.35!important;max-width:900px;margin-inline:auto}.y26s-slide[data-key=words] .y26s-qs{margin-top:16px;gap:10px}.y26s-slide[data-key=words] .y26s-qs blockquote{padding:11px 14px;font-size:13.5px;line-height:1.42}.y26s-slide[data-key=words] .y26s-qs cite{margin-top:6px}.y26s-slide[data-key=words] .y26s-qs cite b{display:inline;margin-inline-end:6px}@media(min-width:821px) and (max-height:700px){.y26s-slide[data-key=words] .y26s-h{font-size:17px!important}.y26s-slide[data-key=words] .y26s-p{font-size:13px;margin-top:6px}.y26s-slide[data-key=words] .y26s-qs{margin-top:10px;gap:7px}.y26s-slide[data-key=words] .y26s-qs blockquote{padding:7px 11px;font-size:11.5px;line-height:1.35}.y26s-slide[data-key=words] .y26s-qs cite{margin-top:3px;font-size:10.5px}.y26s-slide[data-key=words] .y26s-qs cite b{font-size:11px}}@media(max-width:820px){.y26s-slide[data-key=words] .y26s-h{font-size:16px!important}.y26s-slide[data-key=words] .y26s-p{font-size:13px;margin-top:6px}.y26s-slide[data-key=words] .y26s-qs{margin-top:10px;gap:6px}.y26s-slide[data-key=words] .y26s-qs blockquote{padding:7px 10px;font-size:11.5px;line-height:1.35}}
 .y26s-tiers b{font-size:24px}.y26s-tiers span{min-width:200px;flex:1 1 220px;max-width:280px}
 @media(max-width:820px){.y26s-tiers span{flex:1 1 100%;max-width:none;display:grid;grid-template-columns:74px 1fr;align-items:center;gap:8px}.y26s-tiers b{font-size:19px}
 .y26s-slide[data-key=partners] .y26s-badges span{font-size:0;padding:7px 11px}.y26s-slide[data-key=partners] .y26s-badges b{font-size:14px}
@@ -9953,6 +9954,7 @@ def build_year_2026():
     # with the public course testimonials until then
     _rf = os.path.join(HERE, "ref", "year-2026-reflections.json")
     said = [r for r in (json.load(open(_rf))["items"] if os.path.exists(_rf) else []) if r.get("approved")]
+    _rf_live = bool(said)
     if not said:
         said = [{"name": t["name"], "role": t.get("role", ""), "quote": t["quote"]}
                 for t in json.load(open(os.path.join(HERE, "ref", "testimonials.json"))).get("items", [])]
@@ -10236,7 +10238,10 @@ def build_year_2026():
              f'&ldquo;{esc(say["quote"])}&rdquo;</h2>'
              f'<p class="y26s-p"><b>{esc(say["name"])}</b>{", " + esc(say["role"]) if say.get("role") else ""}</p>'
              '<div class="y26s-qs">' + "".join(
-                 f'<blockquote>&ldquo;{q}&rdquo;<cite><b>{n}</b>{r}</cite></blockquote>' for q, n, r in [
+                 f'<blockquote>&ldquo;{q}&rdquo;<cite><b>{n}</b>{r}</cite></blockquote>' for q, n, r in
+                 # this year's other reflections come first, whole and word for word
+                 [(esc(r["quote"]), esc(r["name"]), esc(r.get("role", ""))) for r in said
+                  if r is not say and "Salma" not in r["name"] and _rf_live] + [
                  ("I joined Tanit XR because I didn&rsquo;t want to see our history disappear. Every scan I help with "
                   "feels like I&rsquo;m protecting a piece of Tunisia for future generations.", "Melek Said", "Regional Manager"),
                  ("I joined Tanit XR because of the community. I love the people involved.", "Caroline Nickerson, PhD",
@@ -10244,12 +10249,6 @@ def build_year_2026():
                  ("It&rsquo;s been an amazing 6 weeks, and I&rsquo;ve very much enjoyed scanning the local landscape and "
                   "heritage and seeing the group&rsquo;s own offerings from around the world!", "Dee Dee Chainey-Jones",
                   "Splats With Phones participant")]) + "</div>", wide=True))
-    # every further reflection gets a card of its own, whole and word for word
-    for _i, _r in enumerate([r for r in said if r is not say and "Salma" not in r["name"]] if say else []):
-        cards.append(card(f"words{_i + 2}",
-             '<div class="y26s-kick">And one more voice</div>'
-             f'<h2 class="y26s-h y26s-hq">&ldquo;{esc(_r["quote"])}&rdquo;</h2>'
-             f'<p class="y26s-p"><b>{esc(_r["name"])}</b>{", " + esc(_r["role"]) if _r.get("role") else ""}</p>', wide=True))
     cards.append(card("party",
              fp(("y26-thursday-call.jpg", "This is what it looks like")) +
              '<div class="y26s-kick">One more before midnight</div><h2 class="y26s-h">The Tanit party starts at <em>2 am</em></h2>'
@@ -10319,7 +10318,7 @@ def build_year_2026():
            'autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>'))
     # Ordered as one story, not by date: each card answers the question the one before it leaves.
     _order = ["cover", "storm", "people", "thursdays", "tunisia", "film", "family", "models", "made", "courses", "sponsor",
-              "beyond", "road", "weather", "online", "october", "auggie", "stage", "doors", "words", "words2", "party", "fci",
+              "beyond", "road", "weather", "online", "october", "auggie", "stage", "doors", "words", "party", "fci",
               "partners", "grant", "gift", "end"]
     cards = [c for c in cards if re.search(r'data-key="(\w+)"', c).group(1) not in ("museum",)]
     _key = lambda c: re.search(r'data-key="(\w+)"', c).group(1)

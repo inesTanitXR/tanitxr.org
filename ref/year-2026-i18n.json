@@ -42,9 +42,9 @@
 "ar": "، من المشاركين في دورة Splats With Phones",
 "fr": ", cours Splats With Phones"
 },
-", Volunteer": {
-"ar": "، من المتطوعين",
-"fr": ", bénévole"
+", Tanit XR volunteer": {
+"ar": "، من متطوعي Tanit XR",
+"fr": ", bénévole Tanit XR"
 },
 ", and": {
 "ar": "، و",
@@ -423,10 +423,6 @@
 "And everywhere else": {
 "ar": "وفي كل مكان آخر",
 "fr": "Et partout ailleurs"
-},
-"And one more voice": {
-"ar": "وصوت آخر",
-"fr": "Et encore une voix"
 },
 "And somewhere, it became": {
 "ar": "وفي مكان ما، صرنا",
@@ -1330,6 +1326,10 @@
 "Tanit XR is these people, and many more on the Thursday call, which met every single week of\nthe year, alongside a weekly leadership call. Tap a face to see what each one made.": {
 "ar": "Tanit XR هو هؤلاء الأشخاص، وكثيرون غيرهم في مكالمة الخميس التي انعقدت كل أسبوع من العام بلا استثناء، إلى جانب اجتماع أسبوعي لفريق القيادة. اضغط على وجه لترى ما صنعه صاحبه.",
 "fr": "Tanit XR, ce sont ces personnes, et bien d'autres dans l'appel du jeudi, qui s'est tenu chaque semaine de\nl'année, en plus d'un appel hebdomadaire de l'équipe de direction. Touchez un visage pour voir ce que chacun a réalisé."
+},
+"Tanit XR volunteer": {
+"ar": "من متطوعي Tanit XR",
+"fr": "Bénévole Tanit XR"
 },
 "Tanit XR was a": {
 "ar": "كان Tanit XR",
