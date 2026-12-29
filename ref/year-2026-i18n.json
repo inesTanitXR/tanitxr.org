@@ -416,6 +416,10 @@
 "ar": "وفي كل مكان آخر",
 "fr": "Et partout ailleurs"
 },
+"And somewhere, it became": {
+"ar": "وفي مكان ما، صرنا",
+"fr": "Et quelque part, c'est devenu une"
+},
 "And thank you to": {
 "ar": "وشكرًا لـ",
 "fr": "Et merci à"
@@ -477,6 +481,10 @@
 "Best Societal Impact": {
 "ar": "أفضل أثر مجتمعي",
 "fr": "Meilleur impact sociétal"
+},
+"Between the sites": {
+"ar": "بين موقع وآخر",
+"fr": "Entre deux sites"
 },
 "Beyond Tunisia": {
 "ar": "أبعد من تونس",
@@ -755,6 +763,10 @@
 "ar": "في سبتمبر أدرنا مسارين في CityCamp Gainesville Hack Day، وهو حدث رسمي لـ Major League Hacking.",
 "fr": "En septembre, nous avons animé deux parcours au CityCamp Gainesville Hack Day, un événement officiel de Major League Hacking."
 },
+"In between Carthage and Kerkouane, Caroline ended up on the beach with Ines's mom.": {
+"ar": "بين قرطاج وكركوان، Caroline على الشاطئ مع والدة Ines.",
+"fr": "Entre Carthage et Kerkouane, Caroline et la maman d'Ines, à la plage."
+},
 "In their own words": {
 "ar": "بكلماتهم",
 "fr": "Avec leurs mots"
@@ -950,6 +962,10 @@
 "Nigeria": {
 "ar": "نيجيريا",
 "fr": "Nigéria"
+},
+"Not everything we did this year was work.": {
+"ar": "لم يكن كل ما فعلناه هذا العام عملا.",
+"fr": "Tout ce que nous avons fait cette année n'était pas du travail."
 },
 "Nov": {
 "ar": "نوفمبر",
@@ -1766,6 +1782,10 @@
 "embassy": {
 "ar": "سفارة",
 "fr": "ambassade"
+},
+"family": {
+"ar": "عائلة",
+"fr": "famille"
 },
 "field": {
 "ar": "الميدان",

@@ -10103,6 +10103,11 @@ def build_year_2026():
              "Major League Hacking event.</p>"
              + nura("Find our logo on the slide. Bottom right. I am very proud."),
              shot("immersegt-sponsors-slide.jpg", "The ImmerseGT sponsors slide, with the Tanit XR logo among the sponsors", land=True)),
+        card("family",
+             '<div class="y26s-kick">Between the sites</div><h2 class="y26s-h">And somewhere, it became <em>family</em></h2>'
+             '<p class="y26s-p">In between Carthage and Kerkouane, Caroline ended up on the beach with Ines\'s mom.</p>'
+             '<p class="y26s-p y26s-use">Not everything we did this year was work.</p>',
+             shot("ines-mom-and-caroline-beach.jpg", "Ines's mom and Caroline, smiling together on the beach", land=True)),
         card("made",
              '<div class="y26s-kick">Made by hand</div><h2 class="y26s-h">They modelled a country they have <em>never visited</em></h2>'
              f'<p class="y26s-p">{n_made} pieces researched, modelled and given away by volunteers, for a virtual museum '
@@ -10306,7 +10311,7 @@ def build_year_2026():
         bg=f'<video class="y26s-bgvid" src="{vid("tunisia-carthage-bay.mp4")}" poster="{img("tunisia-carthage-bay-poster.jpg", 1400)}" '
            'autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>'))
     # Ordered as one story, not by date: each card answers the question the one before it leaves.
-    _order = ["cover", "storm", "people", "thursdays", "tunisia", "film", "models", "made", "courses", "sponsor",
+    _order = ["cover", "storm", "people", "thursdays", "tunisia", "film", "family", "models", "made", "courses", "sponsor",
               "beyond", "road", "weather", "online", "october", "auggie", "stage", "doors", "words", "party", "fci",
               "partners", "grant", "gift", "end"]
     cards = [c for c in cards if re.search(r'data-key="(\w+)"', c).group(1) not in ("museum",)]
