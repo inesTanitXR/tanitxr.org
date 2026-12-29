@@ -9380,6 +9380,14 @@ header.site{display:none}
 .y26s-cap3{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:min(90%,600px)}
 .y26s-cap3 figure{margin:0;position:relative;border-radius:10px;overflow:hidden;background:#1b2126;box-shadow:0 22px 50px rgba(0,0,0,.5);min-height:0}
 .y26s-cap3 figure:first-child{grid-column:1/3}
+.y26s-wx4{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:min(92%,520px)}
+.y26s-wx4 figure{margin:0;position:relative;border-radius:10px;overflow:hidden;background:#1b2126;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.y26s-wx4 img,.y26s-wx4 video{display:block;width:100%;height:min(33vh,280px);object-fit:cover}
+.y26s-wx4 figure:nth-child(1) img{object-position:50% 55%}.y26s-wx4 figure:nth-child(2) img{object-position:50% 64%}.y26s-wx4 figure:nth-child(4) video{object-position:30% 70%}
+.y26s-wx4 figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;background:linear-gradient(transparent,rgba(0,0,0,.9));color:#fff;font-size:12.5px;line-height:1.3;text-align:start}
+.y26s-wx4 figcaption b{display:block;font-family:var(--serif);font-weight:400;font-size:16px;color:var(--gold)}
+.y26s-now .y26s-wx4 figure{animation:y26s-pop .8s cubic-bezier(.2,.9,.3,1.2) both}
+@media(max-width:820px){.y26s-wx4{grid-template-columns:repeat(4,1fr);gap:5px;width:100%;height:100%}.y26s-wx4 img,.y26s-wx4 video{height:100%}.y26s-wx4 figcaption{font-size:0;padding:18px 5px 5px}.y26s-wx4 figcaption b{font-size:11.5px}}
 .y26s-wx{width:min(92%,560px)!important}.y26s-wx figure:first-child{grid-column:auto}.y26s-wx figure img{aspect-ratio:auto!important;height:min(58vh,480px)!important}.y26s-wx figure:last-child img{object-position:50% 62%}
 @media(max-width:820px){.y26s-wx{width:100%!important;grid-template-rows:1fr!important}.y26s-wx figure img{height:100%!important}.y26s-wx figure:first-child img{object-position:50% 60%}.y26s-wx figure:last-child img{object-position:50% 66%}}
 .y26s-cap3 img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
@@ -10065,13 +10073,19 @@ def build_year_2026():
              + nura("I have never missed one. I live on the website."),
              f'<img class="y26s-callpic" src="{img("y26-thursday-call.jpg", 1400)}" alt="Six of us on a Thursday call in September">'),
         card("weather",
-             '<div class="y26s-kick">Whatever the weather</div><h2 class="y26s-h">Snow or heat, <em>we show up</em></h2>'
-             '<p class="y26s-p">In January, Dr. Caroline Nickerson pulled a suitcase through a Boston snowstorm after Reality Hack at MIT. '
-             "In summer at Kerkouane it got so hot that the only sensible thing left was to sit down in the shade.</p>"
+             '<div class="y26s-kick">Whatever the weather</div><h2 class="y26s-h">Snow, rain or heat, <em>we show up</em></h2>'
+             '<p class="y26s-p">A snowstorm in Boston after Reality Hack at MIT. Rain in an abandoned Amazigh town in Zaghouan. '
+             "Heat at Kerkouane that sat us down in the shade, and heat on Byrsa Hill that needed a fan.</p>"
              '<p class="y26s-p y26s-use">Then we got up and carried on.</p>'
              + nura("I do not feel the weather. I respect the ones who do."),
-             trio(("reality-hack-boston-snow-walk.jpg", "Boston, January", "After Reality Hack at MIT"),
-                  ("tunisia-summer-heat-break.jpg", "Kerkouane, summer", "A break in the shade")).replace("y26s-cap3", "y26s-cap3 y26s-wx", 1)),
+             '<div class="y26s-wx4">'
+             + "".join(f'<figure><img src="{img(n, 1000)}" alt="{esc(a + ": " + b)}"><figcaption><b>{a}</b>{b}</figcaption></figure>' for n, a, b in [
+                 ("reality-hack-boston-snow-walk.jpg", "Boston", "Dr. Caroline Nickerson in the snow"),
+                 ("tunisia-summer-heat-break.jpg", "Kerkouane", "A break in the shade")])
+             + "".join(f'<figure><video src="{vid(v)}" poster="{img(p, 700)}" autoplay muted loop playsinline preload="metadata" aria-label="{esc(a + ": " + b)}"></video><figcaption><b>{a}</b>{b}</figcaption></figure>' for v, p, a, b in [
+                 ("zaghouan-rain-run.mp4", "zaghouan-rain-run-poster.jpg", "Zaghouan", "Ines running from the rain"),
+                 ("byrsa-melek-fan.mp4", "byrsa-melek-fan-poster.jpg", "Byrsa Hill", "Melek and the fan")])
+             + "</div>"),
         card("made",
              '<div class="y26s-kick">Made by hand</div><h2 class="y26s-h">They modelled a country they have <em>never visited</em></h2>'
              f'<p class="y26s-p">{n_made} pieces researched, modelled and given away by volunteers, for a virtual museum '

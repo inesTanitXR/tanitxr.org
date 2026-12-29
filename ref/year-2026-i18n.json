@@ -317,6 +317,10 @@
 "ar": "ورشة مسح، أكتوبر",
 "fr": "Un atelier de scan, en octobre"
 },
+"A snowstorm in Boston after Reality Hack at MIT. Rain in an abandoned Amazigh town in Zaghouan. Heat at Kerkouane that sat us down in the shade, and heat on Byrsa Hill that needed a fan.": {
+"ar": "عاصفة ثلجية في بوسطن بعد Reality Hack في MIT. مطر في قرية أمازيغية مهجورة في زغوان. حر في كركوان أجلسنا في الظل، وحر على هضبة بيرصا احتاج إلى مروحة.",
+"fr": "Une tempête de neige à Boston après Reality Hack au MIT. La pluie dans un village amazigh abandonné à Zaghouan. Une chaleur à Kerkouane qui nous a fait asseoir à l'ombre, et une chaleur sur la colline de Byrsa qui demandait un ventilateur."
+},
 "A storm uncovered Neapolis. Two volunteers were there within days.": {
 "ar": "عاصفة كشفت نيابوليس. ومتطوعان كانا هناك خلال أيام.",
 "fr": "Une tempête a mis au jour Neapolis. Deux bénévoles étaient sur place en quelques jours."
@@ -488,6 +492,10 @@
 "ar": "انقلوا هذا إلى",
 "fr": "Apportez cela à"
 },
+"Byrsa Hill": {
+"ar": "هضبة بيرصا",
+"fr": "Colline de Byrsa"
+},
 "Byrsa Hill and the Baths of Antoninus in Carthage. Kerkouane, the Punic town on Cape Bon. Neapolis, and its ruins under the water. Oudhna, where in November": {
 "ar": "هضبة بيرصة وحمّامات أنطونيوس في قرطاج. كركوان، المدينة البونية في الوطن القبلي. نيابوليس وآثارها تحت الماء. وأوذنة، حيث في نوفمبر",
 "fr": "La colline de Byrsa et les thermes d'Antonin à Carthage. Kerkouane, la ville punique du cap Bon. Neapolis, et ses ruines sous l'eau. Oudhna, où en novembre"
@@ -549,6 +557,10 @@
 },
 "Dr. Caroline Nickerson": {
 "ar": "د. Caroline Nickerson"
+},
+"Dr. Caroline Nickerson in the snow": {
+"ar": "Dr. Caroline Nickerson وسط الثلج",
+"fr": "Dr. Caroline Nickerson dans la neige"
 },
 "Dr. Laura Harrison": {
 "ar": "د. Laura Harrison"
@@ -731,6 +743,10 @@
 "ar": "Ines تتحدث عن بناء مواقع علم المواطن بالذكاء الاصطناعي",
 "fr": "Ines sur la création de sites de science citoyenne avec l'IA"
 },
+"Ines running from the rain": {
+"ar": "Ines تركض تحت المطر",
+"fr": "Ines court sous la pluie"
+},
 "Ines, teaching": {
 "ar": "إيناس تدرّس",
 "fr": "Ines, en cours"
@@ -837,6 +853,10 @@
 "Mar": {
 "ar": "مارس",
 "fr": "mars"
+},
+"Melek and the fan": {
+"ar": "Melek والمروحة",
+"fr": "Melek et le ventilateur"
 },
 "Melek filmed our trips this summer: Kerkouane, Carthage and the bay. This is what a field trip looks like: sun, hats, old stones and friends.": {
 "ar": "رحلاتنا هذا الصيف بعدسة Melek: كركوان وقرطاج والخليج. هكذا تبدو رحلة ميدانية معنا: شمس وقبعات وحجارة قديمة وأصدقاء.",
@@ -1158,6 +1178,10 @@
 "Snow or heat,": {
 "ar": "ثلج أو حر،",
 "fr": "Neige ou chaleur,"
+},
+"Snow, rain or heat,": {
+"ar": "ثلج أو مطر أو حر،",
+"fr": "Neige, pluie ou chaleur,"
 },
 "Somebody believed in us first. You could be next.": {
 "ar": "هناك من آمن بنا أولًا. قد تكون أنت التالي.",
@@ -1598,6 +1622,10 @@
 "Youssef Lakdhar, who scanned it": {
 "ar": "Youssef Lakdhar، الذي مسحه",
 "fr": "Youssef Lakdhar, qui l'a scanné"
+},
+"Zaghouan": {
+"ar": "زغوان",
+"fr": "Zaghouan"
 },
 "and": {
 "ar": "و",
