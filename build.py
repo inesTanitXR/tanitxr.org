@@ -10005,7 +10005,7 @@ def build_year_2026():
     crew = "".join(f'<img src="{img(p["photo"], 300)}" alt="{esc(p["name"])}">'
                    for p in [q for q in TEAM + COMMUNITY if q.get("photo")][:7])
     faces = "".join(f'<img src="{img(p["photo"], 300)}" alt="{esc(p["name"])}">' for p in TEAM + COMMUNITY if p.get("photo"))
-    cities = "".join((f'<li><img src="{img(ph, 600)}" alt=""{" style=\'object-position:78% 42%\'" if ph == "miami-xr-talk.jpg" else " style=\'object-position:30% 30%\'" if ph == "immersegt-caroline-workshop.jpg" else ""}>' if ph else '<li class="y26s-plain">')
+    cities = "".join((f'<li><img src="{img(ph, 600)}" alt="{esc(c)}: {esc(w)}"{" style=\'object-position:78% 42%\'" if ph == "miami-xr-talk.jpg" else " style=\'object-position:30% 30%\'" if ph == "immersegt-caroline-workshop.jpg" else ""}>' if ph else '<li class="y26s-plain">')
                      + f"<span><b>{c}</b>{w}</span></li>" for c, w, ph in [
         ("Boston", "Reality Hack at MIT", "reality-hack-team.jpg"),
         ("Miami", "Miami XR, a lightning talk", "miami-xr-talk.jpg"),
@@ -10435,8 +10435,22 @@ LinkedIn figures are the founder's content analytics for the 365 days to 28 Dece
     if LANG != "en":
         # this page has its own sentence table: the site-wide word table would mix two languages here
         body = "<!--notr-->" + _y26_localize(body, LANG) + "<!--/notr-->"
+    _y26_card = {"fr": "y26-share-card-fr.jpg", "ar": "y26-share-card-ar.jpg"}.get(LANG, "y26-share-card.jpg")
+    _y26_head = {"fr": "Rétrospective 2026 : des bénévoles et le patrimoine tunisien en 3D",
+                 "ar": "حصاد 2026: متطوعون والتراث التونسي بالأبعاد الثلاثية"}.get(
+                     LANG, "2026 Year in Review: volunteers scanning Tunisian heritage in 3D")
+    # tells search engines and assistants this is a dated article by us, in this language, with this picture
+    _y26_ld = {"@context": "https://schema.org", "@type": "Article", "headline": _y26_head,
+               "url": SITE_URL + LANG_DIRS[LANG] + "year-2026/",
+               "mainEntityOfPage": SITE_URL + LANG_DIRS[LANG] + "year-2026/",
+               "image": SITE_URL + social_img(_y26_card), "inLanguage": LANG,
+               "datePublished": "2026-12-28", "dateModified": __import__("datetime").date.today().isoformat(),
+               "about": ["Tanit XR", "Tunisian heritage", "3D scanning", "volunteering", "Year in review 2026"],
+               "author": {"@type": "Organization", "name": "Tanit XR", "url": SITE_URL},
+               "publisher": {"@type": "Organization", "name": "Tanit XR", "url": SITE_URL}}
     page("year-2026.html", "Our 2026", body, active="about.html", transparent=True, trending=False,
-         share_img={"fr": "y26-share-card-fr.jpg", "ar": "y26-share-card-ar.jpg"}.get(LANG, "y26-share-card.jpg"),
+         head_title=_y26_head, jsonld=[_y26_ld],
+         share_img=_y26_card,
          # a link preview prints this under the picture, so each language gets its own whole sentence
          desc={"fr": "L'année 2026 de Tanit XR : une tempête qui a mis au jour Neapolis, une finale aux Auggie Awards, "
                      "une soirée à l'ambassade de Tunisie, des ateliers d'Oudhna à Washington and Lee, "
