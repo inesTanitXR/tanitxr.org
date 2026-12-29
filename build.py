@@ -4521,7 +4521,7 @@ PRESS = [
      "u": "immersegt-2026.html", "date": "April 10–12, 2026", "anchor": "immersegt", "img": "IMG_6912.jpg", "logo": False},
     {"k": "Event", "t": "CityCamp Gainesville Hack Day 2026, heritage challenge",
      "d": "Tanit XR's heritage challenge at the official MLH Hack Day hosted by Florida Community Innovation at the University of Florida: build something usable from our 3D scans, or a public-history project that needs no code.",
-     "u": "https://citycamp-hack-day.devpost.com/", "date": "September 20, 2026", "anchor": "citycamp", "img": "img_4606-copy.jpg", "logo": False},
+     "u": "https://citycamp-hack-day.devpost.com/", "date": "September 20, 2026", "anchor": "citycamp", "img": "citycamp-2026-group.jpg", "logo": False},
     {"k": "Partnership", "t": "TanitXR & the Unique Mappers, expanding to Nigeria",
      "d": "The Unique Mappers Network (500+ citizen scientists) is replicating the Tanit XR model in Nigeria with a mini-grant from our fiscal sponsor.",
      "u": "unique-mappers.html", "date": "2026", "anchor": "nigeria", "img": "164961718_137972651589064_4119697293414013034_n.jpg", "logo": False},
@@ -10017,7 +10017,7 @@ def build_year_2026():
         ("El Jem", "Our paper, in three languages", "el-jem.jpg"),
         ("San Antonio", "On stage at ETS", "ets-2026-ines-stage.jpg"),
         ("Long Beach", "AWE USA and the Auggies", "auggie-awards-2026-room.jpg"),
-        ("Gainesville", "CityCamp Hack Day", "img_4606-copy.jpg"),
+        ("Gainesville", "CityCamp Hack Day", "citycamp-2026-group.jpg"),
         ("Washington", "The Embassy of Tunisia", "dc-evening-ines-talk.jpg"),
         ("Lexington", "Washington and Lee", "wl-class-student-vr.jpg"),
         ("Oudhna", "Phones out in the ruins", "oudhna-dsi-team.jpg")])
@@ -10104,7 +10104,7 @@ def build_year_2026():
              '<p class="y26s-p">At ImmerseGT, Georgia Tech\'s XR hackathon, we sponsored a heritage track and a $300 prize. '
              "Students built with our scans for 36 hours.</p>"
              '<p class="y26s-p y26s-use">In September we ran two tracks at CityCamp Gainesville Hack Day, an official '
-             "Major League Hacking event.</p>"
+             "Major League Hacking event. 23 projects came in by the end of the day.</p>"
              + nura("Find our logo on the slide. Bottom right. I am very proud."),
              shot("immersegt-sponsors-slide.jpg", "The ImmerseGT sponsors slide, with the Tanit XR logo among the sponsors", land=True)),
         card("family",
