@@ -19,6 +19,10 @@
 "ar": "«كانت 6 أسابيع رائعة، واستمتعت كثيرًا بمسح المشهد والتراث المحليين وبرؤية ما قدّمه أفراد المجموعة من أنحاء العالم!»",
 "fr": "« Ce furent 6 semaines formidables, et j’ai beaucoup aimé scanner le paysage et le patrimoine locaux et découvrir ce que le groupe proposait depuis le monde entier ! »"
 },
+"&ldquo;Sooo I’ve been here for very little really haha but so far for me I think that there’s really something special in the ‘air’ at TanitXR. Everyone really cares about the purpose, doing good work, and more importantly being a good collaborator. So honestly being around that energy has already been so empowering and inspiring for me 🙌&rdquo;": {
+"ar": "«أنا هنا منذ وقت قصير جدا هههه، لكن أشعر أن هناك شيئا مميزا حقا في «أجواء» TanitXR. الجميع يهتم فعلا بالهدف، وبإتقان العمل، والأهم بحسن التعاون. وبصراحة، وجودي وسط هذه الطاقة منحني الكثير من القوة والإلهام 🙌»",
+"fr": "« Bon, je suis là depuis très peu de temps haha, mais pour moi il y a vraiment quelque chose de spécial dans « l'air » chez TanitXR. Tout le monde tient vraiment à la mission, au travail bien fait et, surtout, à bien collaborer. Alors honnêtement, être au milieu de cette énergie m'a déjà donné tellement de force et d'inspiration 🙌 »"
+},
 "&ldquo;This year I learned a lot about Carthage and how its history still shapes Tunisia today. I also really enjoyed getting to work with all the volunteers that make Tanit XR happen!&rdquo;": {
 "ar": "&ldquo;هذا العام تعلّمت الكثير عن قرطاج وكيف ما زال تاريخها يشكّل تونس اليوم. واستمتعت كثيرًا بالعمل مع كل المتطوعين الذين يجعلون Tanit XR ممكنًا!&rdquo;",
 "fr": "«&nbsp;Cette année, j'ai beaucoup appris sur Carthage et sur la façon dont son histoire façonne encore la Tunisie d'aujourd'hui. J'ai aussi beaucoup aimé travailler avec tous les bénévoles qui font vivre Tanit XR&nbsp;!&nbsp;»"
@@ -37,6 +41,10 @@
 ", Splats With Phones participant": {
 "ar": "، من المشاركين في دورة Splats With Phones",
 "fr": ", cours Splats With Phones"
+},
+", Volunteer": {
+"ar": "، من المتطوعين",
+"fr": ", bénévole"
 },
 ", and": {
 "ar": "، و",
@@ -415,6 +423,10 @@
 "And everywhere else": {
 "ar": "وفي كل مكان آخر",
 "fr": "Et partout ailleurs"
+},
+"And one more voice": {
+"ar": "وصوت آخر",
+"fr": "Et encore une voix"
 },
 "And somewhere, it became": {
 "ar": "وفي مكان ما، صرنا",
@@ -1242,6 +1254,10 @@
 "Somebody is always awake at Tanit XR. That is the point.": {
 "ar": "هناك دائمًا من هو مستيقظ في Tanit XR. وهذا هو المقصود.",
 "fr": "Il y a toujours quelqu'un d'éveillé chez Tanit XR. C'est tout l'intérêt."
+},
+"Sooo I’ve been here for very little really haha but so far for me I think that there’s really something special in the ‘air’ at TanitXR. Everyone really cares about the purpose, doing good work, and more importantly being a good collaborator. So honestly being around that energy has already been so empowering and inspiring for me 🙌": {
+"ar": "أنا هنا منذ وقت قصير جدا هههه، لكن أشعر أن هناك شيئا مميزا حقا في «أجواء» TanitXR. الجميع يهتم فعلا بالهدف، وبإتقان العمل، والأهم بحسن التعاون. وبصراحة، وجودي وسط هذه الطاقة منحني الكثير من القوة والإلهام 🙌",
+"fr": "Bon, je suis là depuis très peu de temps haha, mais pour moi il y a vraiment quelque chose de spécial dans « l'air » chez TanitXR. Tout le monde tient vraiment à la mission, au travail bien fait et, surtout, à bien collaborer. Alors honnêtement, être au milieu de cette énergie m'a déjà donné tellement de force et d'inspiration 🙌"
 },
 "Speaker series": {
 "ar": "سلسلة المتحدثين",
