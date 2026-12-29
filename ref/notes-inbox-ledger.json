@@ -2709,6 +2709,42 @@
    "date": "2026-12-28",
    "source": "research",
    "status": "raised: suggestion pending"
+  },
+  {
+   "key": "human touch mit media lab hackathon (second save, instagram DheUBkdh3Xf)",
+   "date": "2026-12-29",
+   "source": "screenshot + share",
+   "status": "skipped: closed Dec 27, undergraduate and graduate students only"
+  },
+  {
+   "key": "pam cut sustainability labs 2027 portland art museum",
+   "date": "2026-12-29",
+   "source": "research",
+   "status": "raised: suggestion pending"
+  },
+  {
+   "key": "exploratorium artist-in-residence 2027 reimagining data google arts & culture",
+   "date": "2026-12-29",
+   "source": "research",
+   "status": "raised: suggestion pending"
+  },
+  {
+   "key": "marco castro cosio media art and technology fellowship 2027 brown institute",
+   "date": "2026-12-29",
+   "source": "research",
+   "status": "raised: suggestion pending"
+  },
+  {
+   "key": "loop art critique ana maria caballero 2027",
+   "date": "2026-12-29",
+   "source": "research",
+   "status": "raised: suggestion pending"
+  },
+  {
+   "key": "lighton international artists exchange program 2027 liaep",
+   "date": "2026-12-29",
+   "source": "research",
+   "status": "raised: suggestion pending"
   }
  ],
  "slack_last_ts": "1796912697.353849",
@@ -3072,6 +3108,12 @@
    "file": "shot-7.html",
    "raw": "https://www.instagram.com/p/DgoFbMPhptP/ (@womenwithambition_ny)",
    "what": "Women with Ambition DC launch, Mon Jan 25, 2027"
+  },
+  {
+   "date": "2026-12-29",
+   "file": "shot-2.png",
+   "raw": "https://www.instagram.com/p/Dhf5ZclhcN3/ (@urbansketchersdc)",
+   "what": "Urban Sketchers DC, Southwest Library, Sat Jan 2, 2 to 4 pm. Added to This Week in DC because it is before the next Sunday digest; file moved to done/"
   }
  ]
 }

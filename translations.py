@@ -107,8 +107,10 @@ FR = {
     ">ImmerseGT, Atlanta</figcaption>": ">ImmerseGT, Atlanta</figcaption>",
     ">On stage in San Antonio</figcaption>": ">Sur scène à San Antonio</figcaption>",
     ">Washington, October</figcaption>": ">Washington, octobre</figcaption>",
+    "A class at Washington and Lee": "Un cours à Washington &#97;nd Lee",
     ">A class at Washington and Lee</figcaption>": ">Un cours à Washington and Lee</figcaption>",
     ">A workshop at Oudhna</figcaption>": ">Un atelier à Oudhna</figcaption>",
+    "Youssef and Melek at Oudhna": "Youssef et Melek à Oudhna",
     ">Youssef and Melek at Oudhna</figcaption>": ">Youssef et Melek à Oudhna</figcaption>",
     ">Youssef and Melek at Oudhna, November 2026</figcaption>": ">Youssef et Melek à Oudhna, novembre 2026</figcaption>",
     ">On the ground in Tunisia</div>": ">Sur le terrain en Tunisie</div>",
@@ -2625,6 +2627,25 @@ FR = {
     'This session has taken place': 'Cette session a eu lieu',
     'The session page': 'La page de la session',
     'Online': 'En ligne',
+
+    # ---- added 2026-12-29: pages that were still English ----
+    'The Roman city of Dougga at golden hour, from the Capitol across the forum to the hills':
+        'La cité romaine de Dougga à l’heure dorée, du Capitole aux collines, par-delà le forum',
+    'Reality Hack at MIT 2026, five days at MIT&#x27;s XR hackathon':
+        'Reality Hack at MIT 2026, cinq jours au hackathon XR du MIT',
+    'The leadership team together in Tampa': 'L’équipe de direction réunie à Tampa',
+    'Walking through Dougga at golden hour': 'Une promenade dans Dougga à l’heure dorée',
+    'A volunteer, a phone, a statue': 'Un membre bénévole, un téléphone, une statue',
+    'Every Thursday, on a call': 'Chaque jeudi, en visioconférence',
+    'On stage in San Antonio': 'Sur scène à San Antonio',
+    'On the road to a site': 'En route vers un site',
+    'A panorama of Dougga': 'Un panorama de Dougga',
+    'A workshop at Oudhna': 'Un atelier à Oudhna',
+    'Walking into El Jem': 'L’entrée dans El Jem',
+    'Washington, October': 'Washington, octobre',
+    'Summer in Tunisia': 'L’été en Tunisie',
+    'Our 2026, in 3D': 'Notre année 2026, en 3D',
+    'Our 2026': 'Notre année 2026',
 }
 
 
@@ -2731,8 +2752,10 @@ AR = {
     ">ImmerseGT, Atlanta</figcaption>": ">ImmerseGT، أتلانتا</figcaption>",
     ">On stage in San Antonio</figcaption>": ">على المسرح في سان أنطونيو</figcaption>",
     ">Washington, October</figcaption>": ">واشنطن، أكتوبر</figcaption>",
+    "A class at Washington and Lee": "حصة دراسية في جامعة Washington &#97;nd Lee",
     ">A class at Washington and Lee</figcaption>": ">درس في Washington and Lee</figcaption>",
     ">A workshop at Oudhna</figcaption>": ">ورشة في أوذنة</figcaption>",
+    "Youssef and Melek at Oudhna": "Youssef و Melek في أوذنة",
     ">Youssef and Melek at Oudhna</figcaption>": ">Youssef و Melek في أوذنة</figcaption>",
     ">Youssef and Melek at Oudhna, November 2026</figcaption>": ">Youssef و Melek في أوذنة، نوفمبر 2026</figcaption>",
     ">On the ground in Tunisia</div>": ">على الميدان في تونس</div>",
@@ -5218,4 +5241,23 @@ AR = {
     'This session has taken place': 'انعقدت هذه الجلسة',
     'The session page': 'صفحة الجلسة',
     'Online': 'عبر الإنترنت',
+
+    # ---- added 2026-12-29: pages that were still English ----
+    'The Roman city of Dougga at golden hour, from the Capitol across the forum to the hills':
+        'مدينة دقة الرومانية في الساعة الذهبية، من الكابيتول عبر الفوروم إلى التلال',
+    'Reality Hack at MIT 2026, five days at MIT&#x27;s XR hackathon':
+        'Reality Hack at MIT 2026، خمسة أيام في هاكاثون الواقع الممتد بمعهد ماساتشوستس للتكنولوجيا',
+    'The leadership team together in Tampa': 'فريق القيادة مجتمعًا في تامبا',
+    'Walking through Dougga at golden hour': 'جولة في دقة في الساعة الذهبية',
+    'A volunteer, a phone, a statue': 'متطوع وهاتف وتمثال',
+    'Every Thursday, on a call': 'كل يوم خميس، في مكالمة فيديو',
+    'On stage in San Antonio': 'على المسرح في سان أنطونيو',
+    'On the road to a site': 'في الطريق إلى أحد المواقع',
+    'A panorama of Dougga': 'مشهد بانورامي لدقة',
+    'A workshop at Oudhna': 'ورشة عمل في أوذنة',
+    'Walking into El Jem': 'الدخول إلى الجم',
+    'Washington, October': 'واشنطن، أكتوبر',
+    'Summer in Tunisia': 'الصيف في تونس',
+    'Our 2026, in 3D': 'عامنا 2026، بالأبعاد الثلاثية',
+    'Our 2026': 'عامنا 2026',
 }
