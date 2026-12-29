@@ -9386,6 +9386,7 @@ header.site{display:none}
 @media(max-width:820px),(max-height:700px){.y26s-slide[data-key=sponsor] .y26s-fp{display:none}}
 @media(max-width:820px){.y26s-slide[data-key=sponsor]{grid-template-rows:29% 1fr}.y26s-slide[data-key=sponsor] .y26s-nura{margin-top:8px}}
 @media(min-width:821px) and (max-height:700px){.y26s-slide[data-key=sponsor] .y26s-h{font-size:clamp(26px,6vh,44px)}.y26s-slide[data-key=sponsor] .y26s-p{font-size:15px;line-height:1.5}}
+.y26s-fam{display:grid;grid-template-columns:1.5fr 1fr;gap:12px;width:100%;height:min(58vh,460px);align-self:center}.y26s-fam img{width:100%;height:100%;object-fit:cover;border-radius:14px;box-shadow:0 18px 44px rgba(0,0,0,.5);min-height:0}.y26s-fam img:first-child{transform:rotate(-1.2deg)}.y26s-fam img:last-child{transform:rotate(1.4deg);object-position:50% 30%}@media(max-width:820px){.y26s-fam{height:100%;gap:8px}}
 .y26s-wx4{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:min(92%,520px)}
 .y26s-wx4 figure{margin:0;position:relative;border-radius:10px;overflow:hidden;background:#1b2126;box-shadow:0 18px 40px rgba(0,0,0,.5)}
 .y26s-wx4 img,.y26s-wx4 video{display:block;width:100%;height:min(33vh,280px);object-fit:cover}
@@ -10109,8 +10110,12 @@ def build_year_2026():
         card("family",
              '<div class="y26s-kick">Between the sites</div><h2 class="y26s-h">And somewhere, it became <em>family</em></h2>'
              '<p class="y26s-p">In between Carthage and Kerkouane, Caroline ended up on the beach with Ines\'s mom.</p>'
+             '<p class="y26s-p">In Gainesville, Patrick, Julia and Caroline were together again at the Digital Worlds reunion.</p>'
              '<p class="y26s-p y26s-use">Not everything we did this year was work.</p>',
-             shot("ines-mom-and-caroline-beach.jpg", "Ines's mom and Caroline, smiling together on the beach", land=True)),
+             '<div class="y26s-fam">'
+             f'<img src="{img("ines-mom-and-caroline-beach.jpg", 1000)}" alt="Ines\'s mom and Caroline, smiling together on the beach">'
+             f'<img src="{img("gainesville-dw-reunion-patrick-julia-caroline.png", 800)}" alt="Patrick, Julia and Caroline at the Digital Worlds reunion in Gainesville">'
+             '</div>'),
         card("made",
              '<div class="y26s-kick">Made by hand</div><h2 class="y26s-h">They modelled a country they have <em>never visited</em></h2>'
              f'<p class="y26s-p">{n_made} pieces researched, modelled and given away by volunteers, for a virtual museum '
