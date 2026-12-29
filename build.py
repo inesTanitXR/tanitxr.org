@@ -9387,6 +9387,7 @@ header.site{display:none}
 @media(max-width:820px){.y26s-slide[data-key=sponsor]{grid-template-rows:29% 1fr}.y26s-slide[data-key=sponsor] .y26s-nura{margin-top:8px}}
 @media(min-width:821px) and (max-height:700px){.y26s-slide[data-key=sponsor] .y26s-h{font-size:clamp(26px,6vh,44px)}.y26s-slide[data-key=sponsor] .y26s-p{font-size:15px;line-height:1.5}}
 .y26s-fam{display:grid;grid-template-columns:1.35fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:10px;width:100%;height:min(60vh,480px);align-self:center}.y26s-fam img{width:100%;height:100%;object-fit:cover;border-radius:12px;box-shadow:0 14px 36px rgba(0,0,0,.5);min-height:0;object-position:50% 28%}.y26s-fam img:first-child{grid-row:1/3;transform:rotate(-1.2deg);object-position:50% 40%}.y26s-fam img:nth-child(5){object-position:50% 60%}@media(max-width:820px){.y26s-fam{height:100%;gap:6px}}@media(max-width:820px){.y26s-slide[data-key=family]{grid-template-rows:36% 1fr}.y26s-slide[data-key=family] .y26s-p{font-size:15px;line-height:1.4;margin-top:8px}.y26s-slide[data-key=family] .y26s-nura{margin-top:8px}}
+@media(min-width:821px){.y26s-slide[data-key=people] .y26s-p{max-width:600px;margin-inline:auto}}
 .y26s-wx4{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:min(92%,520px)}
 .y26s-wx4 figure{margin:0;position:relative;border-radius:10px;overflow:hidden;background:#1b2126;box-shadow:0 18px 40px rgba(0,0,0,.5)}
 .y26s-wx4 img,.y26s-wx4 video{display:block;width:100%;height:min(33vh,280px);object-fit:cover}
@@ -10065,7 +10066,7 @@ def build_year_2026():
         card("people",
              '<div class="y26s-duo">'
              f'<img class="y26s-duo1" src="{img("y26-sticker-carthage.png", 900)}" alt="A volunteer at Byrsa Hill in Carthage">'
-             f'<img class="y26s-duo2" src="{img("aug-tunis-lunch.jpg", 800)}" alt="Caroline at a table full of Tunisian dishes in Tunis, in a shirt that says Best Day Ever">'
+             f'<img class="y26s-duo2" src="{img("caroline-tunisian-breakfast.jpg", 800)}" alt="Caroline dipping flatbread in olive oil at a table set with Tunisian bowls">'
              '</div>'
              f'<div class="y26s-kick">The community</div><div class="y26s-big" data-n="{n_vol}" data-suf="+">{n_vol}+</div>'
              '<h2 class="y26s-h">people in the Tanit XR community</h2>'
