@@ -439,6 +439,10 @@
 "ar": "في",
 "fr": "À"
 },
+"At ImmerseGT, Georgia Tech's XR hackathon, we sponsored a heritage track and a $300 prize. Students built with our scans for 36 hours.": {
+"ar": "في ImmerseGT، هاكاثون الواقع الممتد في Georgia Tech، رعينا مسارا للتراث وجائزة قدرها 300 دولار. بنى الطلاب بمسوحاتنا طوال 36 ساعة.",
+"fr": "À ImmerseGT, le hackathon XR de Georgia Tech, nous avons sponsorisé un parcours patrimoine et un prix de 300 $. Les étudiants ont créé avec nos scans pendant 36 heures."
+},
 "At Reality Hack, MIT, in January": {
 "ar": "في Reality Hack بمعهد MIT، في يناير",
 "fr": "À Reality Hack, au MIT, en janvier"
@@ -465,6 +469,10 @@
 "Auggie Awards finalist": {
 "ar": "مرشح نهائي في Auggie Awards",
 "fr": "Finaliste des Auggie Awards"
+},
+"Backing the next builders": {
+"ar": "ندعم بناة الغد",
+"fr": "Un coup de pouce aux suivants"
 },
 "Best Societal Impact": {
 "ar": "أفضل أثر مجتمعي",
@@ -644,6 +652,10 @@
 "ar": "ضمن المرشحين النهائيين، أفضل أثر مجتمعي",
 "fr": "Finaliste, Meilleur impact sociétal"
 },
+"Find our logo on the slide. Bottom right. I am very proud.": {
+"ar": "ابحثوا عن شعارنا في الشريحة. أسفل اليمين. يا للفخر.",
+"fr": "Cherchez notre logo sur la diapositive. En bas à droite. Quelle fierté."
+},
 "Florida": {
 "ar": "فلوريدا",
 "fr": "Floride"
@@ -738,6 +750,10 @@
 "In January, Dr. Caroline Nickerson pulled a suitcase through a Boston snowstorm after Reality Hack at MIT. In summer at Kerkouane it got so hot that the only sensible thing left was to sit down in the shade.": {
 "ar": "في يناير، Dr. Caroline Nickerson وحقيبة سفر وسط عاصفة ثلجية في بوسطن، بعد Reality Hack في MIT. وفي الصيف في كركوان اشتد الحر حتى لم يبق شيء معقول سوى الجلوس في الظل.",
 "fr": "En janvier, Dr. Caroline Nickerson a tiré une valise dans une tempête de neige à Boston, après Reality Hack au MIT. En été à Kerkouane, il a fait si chaud que la seule chose raisonnable était de s'asseoir à l'ombre."
+},
+"In September we ran two tracks at CityCamp Gainesville Hack Day, an official Major League Hacking event.": {
+"ar": "في سبتمبر أدرنا مسارين في CityCamp Gainesville Hack Day، وهو حدث رسمي لـ Major League Hacking.",
+"fr": "En septembre, nous avons animé deux parcours au CityCamp Gainesville Hack Day, un événement officiel de Major League Hacking."
 },
 "In their own words": {
 "ar": "بكلماتهم",
@@ -1399,6 +1415,10 @@
 "ar": "الفريق الفائز في مسارنا في ImmerseGT",
 "fr": "L'équipe gagnante de notre parcours à ImmerseGT"
 },
+"The winning team: From Mystery to History": {
+"ar": "الفريق الفائز: From Mystery to History",
+"fr": "L'équipe gagnante : From Mystery to History"
+},
 "The world noticed": {
 "ar": "العالم انتبه",
 "fr": "Le monde l'a remarqué"
@@ -1454,6 +1474,10 @@
 "This year we ran a class at a university, an evening at an embassy, a track at two hackathons and a workshop in a Roman city. Give us an hour and some phones, and your people will stand inside their own scans.": {
 "ar": "هذا العام قدّمنا حصة في جامعة، وأمسية في سفارة، ومسارًا في هاكاثونين، وورشة في مدينة رومانية. امنحونا ساعة وبعض الهواتف، وسيقف ناسكم داخل مسوحاتهم.",
 "fr": "Cette année, nous avons animé un cours dans une université, une soirée dans une ambassade, un parcours dans deux hackathons et un atelier dans une cité romaine. Donnez-nous une heure et quelques téléphones, et vos publics se tiendront à l’intérieur de leurs propres scans."
+},
+"This year,": {
+"ar": "هذا العام،",
+"fr": "Cette année,"
 },
 "Three trips into the": {
 "ar": "ثلاث رحلات إلى",
@@ -1986,6 +2010,10 @@
 "we show up": {
 "ar": "نحن حاضرون",
 "fr": "nous sommes là"
+},
+"we sponsored too": {
+"ar": "كنّا رعاة أيضا",
+"fr": "nous avons aussi sponsorisé"
 },
 "went out with their phones and recorded the newly revealed ruins in 3D before the sea could take them back.": {
 "ar": "خرجا بهاتفيهما وسجّلا الآثار المكشوفة حديثًا بتقنية 3D قبل أن يستعيدها البحر.",

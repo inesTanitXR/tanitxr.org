@@ -4731,7 +4731,7 @@ def build_home():
                         ("Logon-logo.jpg", "Logon")])
 
     body = f"""
-<div class="hero hm-hero"><video class="hm-herovid" src="{vid("tunisia-carthage.mp4")}" poster="{img("tunisia-carthage-bay-poster.jpg", 1600)}" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><div class="hm-heroscrim"></div>
+<div class="hero hm-hero"><video class="hm-herovid" poster="{img("home-hero-poster.jpg", 1600)}" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="{vid("home-hero-tall.mp4")}" type="video/mp4" media="(max-width:820px) and (orientation:portrait)"><source src="{vid("home-hero-wide.mp4")}" type="video/mp4"></video><div class="hm-heroscrim"></div>
 <div class="in">
 <h1>Heritage at Risk.<br>Technology at Hand.</h1>
 <p>The world’s archaeological sites are vanishing faster than they can be protected. Climate change brings floods,
@@ -9383,6 +9383,9 @@ header.site{display:none}
 .y26s-cap3 figure:first-child{grid-column:1/3}
 .y26s-cap4 figure:first-child{grid-column:auto}.y26s-cap4 figure:first-child img{aspect-ratio:4/3}.y26s-cap4 figure:last-child img{object-position:50% 22%}
 @media(max-width:820px){.y26s-cap4 figure:first-child img{aspect-ratio:auto}.y26s-cap4{grid-template-rows:1fr 1fr!important}}
+@media(max-width:820px),(max-height:700px){.y26s-slide[data-key=sponsor] .y26s-fp{display:none}}
+@media(max-width:820px){.y26s-slide[data-key=sponsor]{grid-template-rows:29% 1fr}.y26s-slide[data-key=sponsor] .y26s-nura{margin-top:8px}}
+@media(min-width:821px) and (max-height:700px){.y26s-slide[data-key=sponsor] .y26s-h{font-size:clamp(26px,6vh,44px)}.y26s-slide[data-key=sponsor] .y26s-p{font-size:15px;line-height:1.5}}
 .y26s-wx4{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:min(92%,520px)}
 .y26s-wx4 figure{margin:0;position:relative;border-radius:10px;overflow:hidden;background:#1b2126;box-shadow:0 18px 40px rgba(0,0,0,.5)}
 .y26s-wx4 img,.y26s-wx4 video{display:block;width:100%;height:min(33vh,280px);object-fit:cover}
@@ -10090,6 +10093,15 @@ def build_year_2026():
                  ("zaghouan-rain-run.mp4", "zaghouan-rain-run-poster.jpg", "Zaghouan", "Ines running from the rain"),
                  ("byrsa-melek-fan.mp4", "byrsa-melek-fan-poster.jpg", "Byrsa Hill", "Melek and the fan")])
              + "</div>"),
+        card("sponsor",
+             fp(("IMG_6912.jpg", "The winning team: From Mystery to History")) +
+             '<div class="y26s-kick">Backing the next builders</div><h2 class="y26s-h">This year, <em>we sponsored too</em></h2>'
+             '<p class="y26s-p">At ImmerseGT, Georgia Tech\'s XR hackathon, we sponsored a heritage track and a $300 prize. '
+             "Students built with our scans for 36 hours.</p>"
+             '<p class="y26s-p y26s-use">In September we ran two tracks at CityCamp Gainesville Hack Day, an official '
+             "Major League Hacking event.</p>"
+             + nura("Find our logo on the slide. Bottom right. I am very proud."),
+             shot("immersegt-sponsors-slide.jpg", "The ImmerseGT sponsors slide, with the Tanit XR logo among the sponsors", land=True)),
         card("made",
              '<div class="y26s-kick">Made by hand</div><h2 class="y26s-h">They modelled a country they have <em>never visited</em></h2>'
              f'<p class="y26s-p">{n_made} pieces researched, modelled and given away by volunteers, for a virtual museum '
@@ -10291,7 +10303,7 @@ def build_year_2026():
         bg=f'<video class="y26s-bgvid" src="{vid("tunisia-carthage-bay.mp4")}" poster="{img("tunisia-carthage-bay-poster.jpg", 1400)}" '
            'autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>'))
     # Ordered as one story, not by date: each card answers the question the one before it leaves.
-    _order = ["cover", "storm", "people", "thursdays", "tunisia", "film", "models", "made", "courses",
+    _order = ["cover", "storm", "people", "thursdays", "tunisia", "film", "models", "made", "courses", "sponsor",
               "beyond", "road", "weather", "online", "october", "auggie", "stage", "doors", "words", "party", "fci",
               "partners", "grant", "gift", "end"]
     cards = [c for c in cards if re.search(r'data-key="(\w+)"', c).group(1) not in ("museum",)]
