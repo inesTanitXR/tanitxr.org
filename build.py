@@ -10436,9 +10436,15 @@ LinkedIn figures are the founder's content analytics for the 365 days to 28 Dece
         # this page has its own sentence table: the site-wide word table would mix two languages here
         body = "<!--notr-->" + _y26_localize(body, LANG) + "<!--/notr-->"
     page("year-2026.html", "Our 2026", body, active="about.html", transparent=True, trending=False,
-         share_img="y26-share-card.jpg",
-         desc="Tanit XR's 2026 in review: a storm that uncovered Neapolis, an Auggie Awards final, an evening at the "
-              "Embassy of Tunisia, workshops from Oudhna to Washington and Lee, and what 100+ volunteers made.")
+         share_img={"fr": "y26-share-card-fr.jpg", "ar": "y26-share-card-ar.jpg"}.get(LANG, "y26-share-card.jpg"),
+         # a link preview prints this under the picture, so each language gets its own whole sentence
+         desc={"fr": "L'année 2026 de Tanit XR : une tempête qui a mis au jour Neapolis, une finale aux Auggie Awards, "
+                     "une soirée à l'ambassade de Tunisie, des ateliers d'Oudhna à Washington and Lee, "
+                     "et ce que plus de 100 bénévoles ont créé.",
+               "ar": "حصاد عام 2026 مع Tanit XR: عاصفة كشفت نيابوليس، ونهائي جوائز Auggie Awards، وأمسية في سفارة تونس، "
+                     "وورشات من أوذنة إلى Washington and Lee، وما صنعه أكثر من 100 متطوع."}.get(LANG,
+              "Tanit XR's 2026 in review: a storm that uncovered Neapolis, an Auggie Awards final, an evening at the "
+              "Embassy of Tunisia, workshops from Oudhna to Washington and Lee, and what 100+ volunteers made."))
 
 
 def build_drop():
