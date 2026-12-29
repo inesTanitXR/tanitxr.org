@@ -6711,7 +6711,7 @@ MANUAL_CONTRIB = {  # work Sketchfab can't record, confirmed by Ines
         ("drew", "The murex shell, source of Tyrian purple", "community.html#community-art", None, "alyssa-murex-shell.png"),
     ],
     "dr-caroline-nickerson": [
-        ("spoke", "Workshop on citizen science and XR at ImmerseGT 2026", "immersegt-2026.html", None, "IMG_6884.jpg"),
+        ("spoke", "Workshop on citizen science and XR at ImmerseGT 2026", "immersegt-2026.html", None, "immersegt-caroline-workshop.jpg"),
         ("built", "Hosting and mentoring at both of our hackathons", "immersegt-2026.html", None, "sv-IMG_1315.jpg"),
         ("spoke", "Speaking for Tanit XR at several events", "press.html", None, "sv-IMG_1232.jpg"),
     ],
@@ -8612,6 +8612,7 @@ historical sites.</p>
 workshop connected to the TanitXR track on Saturday, April 11, at 2 PM ET in ISyE Main 228.</p>
 <p>The workshop focused on citizen science, public participation, and XR. TanitXR’s model focuses on
 community empowerment, and Caroline shared best practices and lessons learned from all her involvements.</p>
+<img src="{img('immersegt-caroline-workshop.jpg', 1200)}" alt="Dr. Caroline Nickerson in front of her opening slide, TanitXR Workshop at Immerse GT" loading="lazy">
 <img src="{img('IMG_6884.jpg', 1200)}" alt="ImmerseGT 2026" loading="lazy">
 <h2>ImmerseGT 2026 Results</h2>
 <p>We were thrilled to see so many creative submissions for the TanitXR track at ImmerseGT 2026. All
@@ -10000,11 +10001,11 @@ def build_year_2026():
     crew = "".join(f'<img src="{img(p["photo"], 300)}" alt="{esc(p["name"])}">'
                    for p in [q for q in TEAM + COMMUNITY if q.get("photo")][:7])
     faces = "".join(f'<img src="{img(p["photo"], 300)}" alt="{esc(p["name"])}">' for p in TEAM + COMMUNITY if p.get("photo"))
-    cities = "".join((f'<li><img src="{img(ph, 600)}" alt=""{" style=\'object-position:78% 42%\'" if ph == "miami-xr-talk.jpg" else ""}>' if ph else '<li class="y26s-plain">')
+    cities = "".join((f'<li><img src="{img(ph, 600)}" alt=""{" style=\'object-position:78% 42%\'" if ph == "miami-xr-talk.jpg" else " style=\'object-position:30% 30%\'" if ph == "immersegt-caroline-workshop.jpg" else ""}>' if ph else '<li class="y26s-plain">')
                      + f"<span><b>{c}</b>{w}</span></li>" for c, w, ph in [
         ("Boston", "Reality Hack at MIT", "reality-hack-team.jpg"),
         ("Miami", "Miami XR, a lightning talk", "miami-xr-talk.jpg"),
-        ("Atlanta", "ImmerseGT at Georgia Tech", "IMG_6912.jpg"),
+        ("Atlanta", "Our workshop at ImmerseGT", "immersegt-caroline-workshop.jpg"),
         ("El Jem", "Our paper, in three languages", "el-jem.jpg"),
         ("San Antonio", "On stage at ETS", "ets-2026-ines-stage.jpg"),
         ("Long Beach", "AWE USA and the Auggies", "auggie-awards-2026-room.jpg"),
