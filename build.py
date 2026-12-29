@@ -9418,6 +9418,7 @@ header.site{display:none}
 .y26s-slide[data-key=partners] .y26s-badges span{font-size:0;padding:7px 11px}.y26s-slide[data-key=partners] .y26s-badges b{font-size:14px}
 .y26s-slide[data-key=partners] .y26s-go .btn-line-light,.y26s-slide[data-key=thursdays] .y26s-go{display:none}.y26s-slide[data-key=made] .y26s-chips{gap:6px;margin-top:12px}.y26s-slide[data-key=made] .y26s-chips button{padding:6px 11px;font-size:12.5px}.y26s-slide[data-key=made] .y26s-credit{margin-top:8px}.y26s-slide[data-key=partners] .y26s-badges{margin-top:14px;gap:7px}.y26s-slide[data-key=models] .y26s-fp img{height:46px}.y26s-slide[data-key=models] .y26s-fp figcaption,.y26s-slide[data-key=models] .y26s-credit,.y26s-slide[data-key=courses] .y26s-use{display:none}.y26s-slide[data-key=models] .y26s-fp{margin-bottom:6px}.y26s-use{font-size:13.5px;margin-top:6px}.y26s-q2{font-size:14px;margin-top:16px}}
 .y26s-film{width:100%;max-height:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.55);background:#161b20}
+@media(max-width:820px) and (orientation:portrait){.y26s-slide[data-key=film]{grid-template-rows:56% 1fr}.y26s-slide[data-key=film] .y26s-film{width:auto;height:100%;aspect-ratio:9/16;margin:0 auto}}
 .y26s-bgaug{object-position:50% 60%;filter:brightness(.42)}
 .y26s-aug{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:14px 0 18px}.y26s-aug span{font-size:clamp(15px,2vw,22px);letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.85)}.y26s-aug b{font-family:var(--serif);font-weight:400;font-size:clamp(56px,min(9vw,18vh),150px);line-height:.95;color:var(--gold)}.y26s-aug i{font-family:var(--serif);font-size:clamp(20px,2.6vw,38px);color:#fff;border-top:1px solid rgba(255,206,0,.5);border-bottom:1px solid rgba(255,206,0,.5);padding:8px 0;margin-top:8px}
 .y26s-fp{display:flex;justify-content:center;align-items:flex-start;gap:18px;margin:0 0 22px}
@@ -10180,8 +10181,10 @@ def build_year_2026():
              '<p class="y26s-p">Melek filmed our trips this summer: Kerkouane, Carthage and the bay. This is what a '
              "field trip looks like: sun, hats, old stones and friends.</p>"
              '<span class="y26s-credit">Filmed and edited by Melek Said</span>',
-             f'<video class="y26s-film" src="{vid("tunisia-kerkouane.mp4")}" poster="{img("tunisia-kerkouane-group.jpg", 1400)}" '
-             'autoplay muted loop playsinline preload="metadata" aria-label="Our volunteers at the Punic city of Kerkouane"></video>'),
+             f'<video class="y26s-film" poster="{img("tunisia-kerkouane-group.jpg", 1400)}" '
+             'autoplay muted loop playsinline preload="metadata" aria-label="Our volunteers at the Punic city of Kerkouane">'
+             f'<source src="{vid("tunisia-kerkouane-tall.mp4")}" type="video/mp4" media="(max-width:820px) and (orientation:portrait)">'
+             f'<source src="{vid("tunisia-kerkouane.mp4")}" type="video/mp4"></video>'),
         card("courses",
              '<div class="y26s-kick">We taught</div><h2 class="y26s-h"><em>2</em> free courses, 12 weeks, phones only</h2>'
              '<p class="y26s-p"><b>Mark Jeffcock</b> taught Photogrammetry with Phones in winter and Splats With Phones '
