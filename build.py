@@ -9380,6 +9380,8 @@ header.site{display:none}
 .y26s-cap3{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:min(90%,600px)}
 .y26s-cap3 figure{margin:0;position:relative;border-radius:10px;overflow:hidden;background:#1b2126;box-shadow:0 22px 50px rgba(0,0,0,.5);min-height:0}
 .y26s-cap3 figure:first-child{grid-column:1/3}
+.y26s-cap4 figure:first-child{grid-column:auto}.y26s-cap4 figure:first-child img{aspect-ratio:4/3}.y26s-cap4 figure:last-child img{object-position:50% 22%}
+@media(max-width:820px){.y26s-cap4 figure:first-child img{aspect-ratio:auto}.y26s-cap4{grid-template-rows:1fr 1fr!important}}
 .y26s-wx4{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:min(92%,520px)}
 .y26s-wx4 figure{margin:0;position:relative;border-radius:10px;overflow:hidden;background:#1b2126;box-shadow:0 18px 40px rgba(0,0,0,.5)}
 .y26s-wx4 img,.y26s-wx4 video{display:block;width:100%;height:min(33vh,280px);object-fit:cover}
@@ -10157,7 +10159,8 @@ def build_year_2026():
              "Nabeul and scanned it in Florida.</p>",
              trio(("oudhna-dsi-amphitheatre.jpg", "Oudhna, November", "Technology leaders learn to scan Roman stone"),
                   ("aug-PXL_0814_112926.jpg", "Summer", "Caroline, Ines and Laura in Tunisia"),
-                  ("tunisia-kerkouane-group.jpg", "Kerkouane", "A field trip to Cape Bon"))),
+                  ("tunisia-kerkouane-group.jpg", "Kerkouane", "A field trip to Cape Bon"),
+                  ("laura-caroline-after-scanning.jpg", "Florida", "Laura and Caroline after scanning the pottery")).replace("y26s-cap3", "y26s-cap3 y26s-cap4", 1)),
         card("film",
              '<div class="y26s-kick">Summer, on film</div><h2 class="y26s-h">A day at <em>Kerkouane</em></h2>'
              '<p class="y26s-p">Melek filmed our trips this summer: Kerkouane, Carthage and the bay. This is what a '
