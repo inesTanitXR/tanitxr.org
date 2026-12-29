@@ -9386,7 +9386,7 @@ header.site{display:none}
 @media(max-width:820px),(max-height:700px){.y26s-slide[data-key=sponsor] .y26s-fp{display:none}}
 @media(max-width:820px){.y26s-slide[data-key=sponsor]{grid-template-rows:29% 1fr}.y26s-slide[data-key=sponsor] .y26s-nura{margin-top:8px}}
 @media(min-width:821px) and (max-height:700px){.y26s-slide[data-key=sponsor] .y26s-h{font-size:clamp(26px,6vh,44px)}.y26s-slide[data-key=sponsor] .y26s-p{font-size:15px;line-height:1.5}}
-.y26s-fam{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:12px;width:100%;height:min(58vh,460px);align-self:center}.y26s-fam img{width:100%;height:100%;object-fit:cover;border-radius:14px;box-shadow:0 18px 44px rgba(0,0,0,.5);min-height:0}.y26s-fam img:first-child{transform:rotate(-1.2deg)}.y26s-fam img:nth-child(2){transform:rotate(1.2deg);object-position:50% 30%}.y26s-fam img:nth-child(3){transform:rotate(-1deg);object-position:50% 25%}@media(max-width:820px){.y26s-fam{height:100%;gap:8px}}
+.y26s-fam{display:grid;grid-template-columns:1.35fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:10px;width:100%;height:min(60vh,480px);align-self:center}.y26s-fam img{width:100%;height:100%;object-fit:cover;border-radius:12px;box-shadow:0 14px 36px rgba(0,0,0,.5);min-height:0;object-position:50% 28%}.y26s-fam img:first-child{grid-row:1/3;transform:rotate(-1.2deg);object-position:50% 40%}.y26s-fam img:nth-child(5){object-position:50% 60%}@media(max-width:820px){.y26s-fam{height:100%;gap:6px}}@media(max-width:820px){.y26s-slide[data-key=family]{grid-template-rows:36% 1fr}.y26s-slide[data-key=family] .y26s-p{font-size:15px;line-height:1.4;margin-top:8px}.y26s-slide[data-key=family] .y26s-nura{margin-top:8px}}
 .y26s-wx4{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:min(92%,520px)}
 .y26s-wx4 figure{margin:0;position:relative;border-radius:10px;overflow:hidden;background:#1b2126;box-shadow:0 18px 40px rgba(0,0,0,.5)}
 .y26s-wx4 img,.y26s-wx4 video{display:block;width:100%;height:min(33vh,280px);object-fit:cover}
@@ -10111,11 +10111,14 @@ def build_year_2026():
              '<div class="y26s-kick">Between the sites</div><h2 class="y26s-h">And somewhere, it became <em>family</em></h2>'
              '<p class="y26s-p">In between Carthage and Kerkouane, Caroline ended up on the beach with Ines\'s mom.</p>'
              '<p class="y26s-p">In Gainesville, Patrick, Julia, Rachel and Caroline were together again at the Digital Worlds reunion.</p>'
-             '<p class="y26s-p y26s-use">Not everything we did this year was work.</p>',
+             '<p class="y26s-p y26s-use">Not everything we did this year was work.</p>'
+             + nura("Julia's honorable mention: the Oxford Exchange mac and cheese. I cannot eat. I still agree."),
              '<div class="y26s-fam">'
              f'<img src="{img("ines-mom-and-caroline-beach.jpg", 1000)}" alt="Ines\'s mom and Caroline, smiling together on the beach">'
              f'<img src="{img("gainesville-dw-reunion-patrick-julia-caroline.png", 800)}" alt="Patrick, Julia and Caroline at the Digital Worlds reunion in Gainesville">'
              f'<img src="{img("gainesville-dw-reunion-rachel-julia.jpg", 800)}" alt="Julia and Rachel West at the Digital Worlds reunion in Gainesville">'
+             f'<img src="{img("julia-with-book.jpg", 800)}" alt="Julia laughing at a restaurant table, holding a book and a pen">'
+             f'<img src="{img("oxford-exchange-mac-and-cheese.jpg", 800)}" alt="A dish of mac and cheese at Oxford Exchange">'
              '</div>'),
         card("made",
              '<div class="y26s-kick">Made by hand</div><h2 class="y26s-h">They modelled a country they have <em>never visited</em></h2>'
