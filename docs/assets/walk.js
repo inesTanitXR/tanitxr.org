@@ -2497,6 +2497,8 @@ function start() {
     renderer.xr.addEventListener('sessionend', exitXR);
   }
   const arBtn = document.getElementById('ar-button');
+  // on a phone the row has room for two letters, not five words
+  const arShort = () => { if (arBtn && onPhone()) { arBtn.setAttribute('aria-label', arBtn.textContent); arBtn.textContent = 'AR'; } };
   // Ilano: "See it in VR" was showing on an Android phone, over Donate and Read more, because
   // Chrome there counts a cardboard viewer as VR. The button is for headsets, and for a
   // desktop with one plugged in; a phone in a hand is neither.
@@ -2522,6 +2524,7 @@ function start() {
       if (!ok || !arBtn) return;
       arOK = true;
       arBtn.hidden = false;
+      arShort();
       const startAR = async () => {
         if (renderer.xr.isPresenting) { renderer.xr.getSession().end(); return; }
         readyXR();
@@ -2545,6 +2548,7 @@ function start() {
   // iPhones have no WebXR; Apple's Quick Look shows the object in the room instead
   if (arBtn && arBtn.hidden && /iPad|iPhone|iPod/.test(navigator.userAgent)) {
     arBtn.hidden = false;
+      arShort();
     let mv = null;
     const ensureMV = () => {
       if (mv) return mv;

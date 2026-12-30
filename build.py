@@ -1574,7 +1574,7 @@ body.walk-fallback #track-switch,body.demoing #track-switch,body.in-xr #track-sw
   body .tsw.on{display:none}
   .tsw{padding:8px 12px;font-size:11.5px}
   body #more-toggle{display:flex}
-  body #wf-map,body #ar-button{display:none}
+  body #wf-map{display:none}   /* the AR button stays in the row on phones: under the dots nobody found it */
   .wf-row2{margin-top:2px}
   body #vol-cameo{top:182px;bottom:auto;inset-inline-start:12px;inset-inline-end:12px;width:auto;
     padding:8px 12px;gap:10px;align-items:center;border-radius:14px}
