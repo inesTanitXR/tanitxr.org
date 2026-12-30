@@ -839,6 +839,7 @@ body.touring #vol-cameo{display:none}
 #more-sheet .ms-act{border-top:1px solid rgba(74,53,43,.1);border-radius:0}
 #more-sheet .ms-act:first-of-type{margin-top:4px}
 #ar-button[hidden]{display:none}
+body.wf-on-splat #ar-button{display:none}
 body.in-ar #vr-button{display:none}
 .music-credit{font-size:12px;color:#8a735c;margin-top:18px}.music-credit a{color:inherit}
 .wf-stats[hidden]{display:none}

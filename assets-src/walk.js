@@ -822,6 +822,7 @@ function start() {
     }
     paintSave(it);
     paintInside(it);
+    document.body.classList.toggle('wf-on-splat', !!it.splat);   // a splat cannot go to AR, so the button steps aside
     paintMap(it);
     paintStats(it);
 
@@ -992,7 +993,7 @@ function start() {
     const snd = moreSheet.querySelector('.ms-sound');
     if (snd) snd.textContent = soundOn ? 'Sound: on' : 'Sound: off';
     const arRow = moreSheet.querySelector('.ms-ar'), arB = document.getElementById('ar-button');
-    if (arRow) arRow.hidden = !(arB && !arB.hidden);     // only where the phone can actually do it
+    if (arRow) arRow.hidden = !(arB && !arB.hidden) || document.body.classList.contains('wf-on-splat');     // only where the phone can actually do it
   }
   if (moreBtn2 && moreSheet) {
     moreBtn2.addEventListener('click', () => {
@@ -1318,7 +1319,7 @@ function start() {
   function canGoInside(it) {
     // wide enough to be a place, and tall enough to stand up in. Neapolis is 7 metres across
     // but only 1.6 high, so standing in it would put your eyes above its walls.
-    return !!(it && it.real && it.dims
+    return !!(it && (it.real || it.away) && it.dims
               && Math.max(it.dims[0], it.dims[2]) >= 6 && it.dims[1] >= 2.2);
   }
 

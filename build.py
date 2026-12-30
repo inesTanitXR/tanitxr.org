@@ -1127,6 +1127,7 @@ body.touring #vol-cameo{display:none}
 #more-sheet .ms-act{border-top:1px solid rgba(74,53,43,.1);border-radius:0}
 #more-sheet .ms-act:first-of-type{margin-top:4px}
 #ar-button[hidden]{display:none}
+body.wf-on-splat #ar-button{display:none}
 body.in-ar #vr-button{display:none}
 .music-credit{font-size:12px;color:#8a735c;margin-top:18px}.music-credit a{color:inherit}
 .wf-stats[hidden]{display:none}
@@ -6061,7 +6062,7 @@ def build_walk():
                  "place": loc(c, "place") or loc(g, "place") or "Scanned as a splat",
                  "site": loc(g, "label") or "Splats", "href": "explore.html", "thumb": None,
                  "credit": c.get("credit") or g.get("credit") or "Scanned by a Tanit XR volunteer",
-                 "hi": loc(c, "hi"), "text": loc(c, "text") or "", "in_tunisia": bool(c.get("in_tunisia")),
+                 "hi": loc(c, "hi"), "text": loc(c, "text") or "", "in_tunisia": bool(c.get("in_tunisia")), "dims": c.get("dims"),
                  **({"rotate": c["rotate"]} if c.get("rotate") else {})})
         for gk, grp in sp_per.items():
             g = sp.get("groups", {}).get(gk, {})
@@ -6153,6 +6154,8 @@ def build_walk():
             if m.get("listed"):
                 # counted with "Scanned in Tunisia" only when the list says the place is there
                 items[-1]["real"] = bool(m.get("in_tunisia"))
+                if m.get("dims"):
+                    items[-1]["dims"] = m["dims"]    # metres, as shown: wide, tall, deep. Lets a place be stood in
                 if not items[-1]["real"]:
                     items[-1]["away"] = True     # outside Tunisia: none of the three switches is lit
                 if m.get("rotate"):
