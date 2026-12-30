@@ -11,6 +11,10 @@
 "ar": "«انضممت إلى Tanit XR من أجل المجتمع. أحب الناس المشاركين فيه.»",
 "fr": "« J'ai rejoint Tanit XR pour la communauté. J'adore les personnes qui en font partie. »"
 },
+"&ldquo;I loved to see the volunteer group evolve beyond simply scanning and optimizing this year. It’s awesome to see the connections we’ve made to international organizations and collaborate on something that combines history, storytelling, and technology in a fascinating way!&rdquo;": {
+"ar": "&ldquo;أحببت أن أرى مجموعة المتطوعين تتطور هذا العام إلى ما هو أبعد من المسح والتحسين. من الرائع أن نرى الروابط التي بنيناها مع منظمات دولية، وأن نتعاون على شيء يجمع التاريخ والسرد والتكنولوجيا بطريقة آسرة!&rdquo;",
+"fr": "«&nbsp;J'ai adoré voir le groupe de bénévoles évoluer cette année, bien au-delà du scan et de l'optimisation. C'est génial de voir les liens que nous avons tissés avec des organisations internationales et de collaborer à quelque chose qui mêle histoire, récit et technologie de façon fascinante&nbsp;!&nbsp;»"
+},
 "&ldquo;It has been an amazing 6 weeks, and I have very much enjoyed scanning the local landscape and heritage and seeing the group's own offerings from around the world!&rdquo;": {
 "ar": "«كانت 6 أسابيع رائعة، واستمتعت كثيرًا بمسح المشهد والتراث المحليين وبرؤية ما قدّمه أفراد المجموعة من أنحاء العالم!»",
 "fr": "« Ce furent 6 semaines formidables, et j’ai beaucoup aimé scanner le paysage et le patrimoine locaux et découvrir ce que le groupe proposait depuis le monde entier ! »"
@@ -29,6 +33,10 @@
 },
 "&quot;Apteranthes europaea&quot; cactus": {
 "ar": "صبّار &quot;Apteranthes europaea&quot;"
+},
+", 2D Design &amp; 3D Generalist": {
+"ar": "، تصميم 2D وأعمال 3D متنوعة",
+"fr": ", design 2D &amp; généraliste 3D"
 },
 ", Creative Director and Experiential Designer": {
 "ar": "، الإدارة الإبداعية وتصميم التجارب",
@@ -734,6 +742,10 @@
 "I have never missed one. I live on the website.": {
 "ar": "لم أتغيّب عن أي واحدة منها. فأنا أسكن في الموقع.",
 "fr": "Je n'en ai jamais manqué un seul. J'habite sur le site."
+},
+"I loved to see the volunteer group evolve beyond simply scanning and optimizing this year. It’s awesome to see the connections we’ve made to international organizations and collaborate on something that combines history, storytelling, and technology in a fascinating way!": {
+"ar": "أحببت أن أرى مجموعة المتطوعين تتطور هذا العام إلى ما هو أبعد من المسح والتحسين. من الرائع أن نرى الروابط التي بنيناها مع منظمات دولية، وأن نتعاون على شيء يجمع التاريخ والسرد والتكنولوجيا بطريقة آسرة!",
+"fr": "J'ai adoré voir le groupe de bénévoles évoluer cette année, bien au-delà du scan et de l'optimisation. C'est génial de voir les liens que nous avons tissés avec des organisations internationales et de collaborer à quelque chose qui mêle histoire, récit et technologie de façon fascinante&nbsp;!"
 },
 "Ideas": {
 "ar": "أفكار",
