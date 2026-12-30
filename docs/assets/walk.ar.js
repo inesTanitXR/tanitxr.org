@@ -822,7 +822,8 @@ function start() {
     }
     paintSave(it);
     paintInside(it);
-    document.body.classList.toggle('wf-on-splat', !!it.splat);   // a splat cannot go to AR, so the button steps aside
+    document.body.classList.toggle('wf-on-splat', !!it.splat);
+    document.body.classList.toggle('wf-away', !!it.away);   // phones: no track is lit, so all three pills would show   // a splat cannot go to AR, so the button steps aside
     paintMap(it);
     paintStats(it);
 

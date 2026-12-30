@@ -1669,7 +1669,10 @@ body #saved-chip{top:146px}
   body:has(#walk-stage) header.site .logo img{height:36px}
   body #more-toggle{top:8px;inset-inline-start:auto;inset-inline-end:54px;width:32px;height:32px;z-index:61;gap:3px}
   body #more-sheet{top:48px;inset-inline-start:auto;inset-inline-end:12px;z-index:61}
-  body #chip-row{display:flex;position:fixed;top:54px;inset-inline-start:12px;inset-inline-end:12px;z-index:5;
+  /* the row of counts sits under the switch, not beside it: with a third track the switch is
+     two pills wide and ran underneath the view count */
+  body.wf-away .tsw[data-track="class"]{display:none}
+  body #chip-row{display:flex;position:fixed;top:102px;inset-inline-start:12px;inset-inline-end:12px;z-index:5;
     gap:6px;align-items:center;justify-content:flex-end;pointer-events:none}
   body #chip-row>*{position:static;pointer-events:auto}
   body #exp-views{pointer-events:none}
