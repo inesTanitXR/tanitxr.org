@@ -7,7 +7,7 @@
 > Innovation, a US 501(c)(3). Founded and led by Ines Said.
 
 Everything on this site is free to read, quote and link. Please credit Tanit XR and link back
-to https://tanitxr.org/. Last updated 2026-12-29.
+to https://tanitxr.org/. Last updated 2026-12-30.
 
 ## What people usually want
 
@@ -113,6 +113,7 @@ How to cite an object: Tanit XR volunteers, "<title>", 3D scan, <site>, <year>, 
 - [Cam Kania](https://tanitxr.org/team/cam-kania/): Nice to meet you, I'm Cam. I love telling stories through motion. I've spent over ten years designing rides and shows in the themed entertainment…
 - [Dr. Caroline Nickerson](https://tanitxr.org/team/dr-caroline-nickerson/): Caroline Nickerson leads Partnerships and Community at Tanit XR, where she helps shape collaborations with museums, universities, and cultural heritage…
 - [Dr. Laura Harrison](https://tanitxr.org/team/dr-laura-harrison/): Dr. Laura Harrison is the Chief Scientist at TanitXR, where she leads the organization’s scientific vision and digital heritage research program to…
+- [Eva Perez Chirinos](https://tanitxr.org/team/eva-perez-chirinos/): Eva is originally from Spain and studied Archaeology and Anthropology at UCL (UK), where she found her passion for 3D Digital Heritage.
 - [Fatma Slama](https://tanitxr.org/team/fatma-slama/): Fatma supports local partnerships and community connection at Tanit XR. With deep roots in Tunisia, she plays an important role in grounding the project…
 - [Ines Said](https://tanitxr.org/team/ines-said/): Ines Said is a Tunisian immersive artist and XR technologist whose work combines art, technology, and sustainability to preserve heritage and confront…
 - [Julia Moreno-Molen](https://tanitxr.org/team/julia-moreno-molen/): Julia Moreno-Molen serves as the operations and project management support, enabling the founder to execute her vision effectively.

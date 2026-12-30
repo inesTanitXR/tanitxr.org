@@ -262,6 +262,20 @@
    "photo": "youssef-lakdhar.jpg",
    "links": [],
    "approved": true
+  },
+  {
+   "name": "Eva Perez Chirinos",
+   "role": "3D Modelling & Scan Optimisation",
+   "slug": "eva-perez-chirinos",
+   "group": "community",
+   "bio": "Eva is originally from Spain and studied Archaeology and Anthropology at UCL (UK), where she found her passion for 3D Digital Heritage. She has since worked in SaaS (software), and is now bringing the two worlds together through photogrammetry, 3D heritage reconstruction and friendly interactive web experiences.\n\nAt TanitXR, Eva focuses on creating 3D models from historical references and research, and optimising our volunteers' photogrammetry scans to make them ready for reuse in XR environments.",
+   "photo": "eva-perez-chirinos.jpg",
+   "links": [
+    "https://www.linkedin.com/in/eva-perez-chirinos",
+    "https://github.com/evapchiri",
+    "https://sketchfab.com/evapch"
+   ],
+   "approved": true
   }
  ]
 }
