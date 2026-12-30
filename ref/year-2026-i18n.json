@@ -652,6 +652,10 @@
 "ar": "كل خميس عند 12 ظهرًا بتوقيت شرق أمريكا استمرت مكالمة المتطوعين كما كانت طوال العام، وفي 30 ديسمبر نختم بحفل عند 2 صباحًا بتوقيت شرق أمريكا، 8 صباحًا في تونس العاصمة و4 مساءً في طوكيو، ليتمكن الجميع من الحضور.",
 "fr": "Chaque jeudi à midi, heure de l'Est, l'appel des bénévoles a continué comme toute l'année, et le 30 décembre nous terminons par une fête à 2 h du matin, heure de l'Est, 8 h à Tunis et 16 h à Tokyo, pour que tout le monde puisse venir."
 },
+"Every Thursday at 12 pm Eastern the volunteer call went on as it has all year, and on 30 December we ended with a party at 2 am Eastern, 8 am in Tunis and 4 pm in Tokyo, so everyone could come.": {
+"ar": "كل خميس عند 12 ظهرًا بتوقيت شرق أمريكا استمرت مكالمة المتطوعين كما كانت طوال العام، وفي 30 ديسمبر ختمنا بحفل عند 2 صباحًا بتوقيت شرق أمريكا، 8 صباحًا في تونس العاصمة و4 مساءً في طوكيو، ليتمكن الجميع من الحضور.",
+"fr": "Chaque jeudi à midi, heure de l'Est, l'appel des bénévoles a continué comme toute l'année, et le 30 décembre nous avons terminé par une fête à 2 h du matin, heure de l'Est, 8 h à Tunis et 16 h à Tokyo, pour que tout le monde puisse venir."
+},
 "Every one of these was earned by volunteers.": {
 "ar": "كل واحدة من هذه نالها متطوعون.",
 "fr": "Chacune de ces distinctions a été obtenue par des bénévoles."
@@ -1038,6 +1042,10 @@
 "On 30 December we close the year together. It is 2 am in Washington, 8 am in Tunis and 4 pm in Tokyo, because our people join from all over the world, Japan included.": {
 "ar": "في 30 ديسمبر نختم العام معًا. تكون الساعة 2 صباحًا في واشنطن، 8 صباحًا في تونس العاصمة و4 مساءً في طوكيو، لأن أهلنا ينضمون من كل أنحاء العالم، ومنها اليابان.",
 "fr": "Le 30 décembre, nous clôturons l'année ensemble. Il sera 2 h du matin à Washington, 8 h à Tunis et 16 h à Tokyo, car notre communauté se connecte du monde entier, Japon compris."
+},
+"On 30 December we closed the year together. It was 2 am in Washington, 8 am in Tunis and 4 pm in Tokyo, because our people join from all over the world, Japan included.": {
+"ar": "في 30 ديسمبر ختمنا العام معًا. كانت الساعة 2 صباحًا في واشنطن، 8 صباحًا في تونس العاصمة و4 مساءً في طوكيو، لأن أهلنا ينضمون من كل أنحاء العالم، ومنها اليابان.",
+"fr": "Le 30 décembre, nous avons clôturé l'année ensemble. Il était 2 h du matin à Washington, 8 h à Tunis et 16 h à Tokyo, car notre communauté se connecte du monde entier, Japon compris."
 },
 "On stage at ETS": {
 "ar": "على المسرح في ETS",
@@ -1426,6 +1434,10 @@
 "The Embassy of Tunisia": {
 "ar": "سفارة تونس",
 "fr": "L'ambassade de Tunisie"
+},
+"The Tanit party started at": {
+"ar": "حفل Tanit بدأ عند",
+"fr": "La fête Tanit a commencé à"
 },
 "The Tanit party starts at": {
 "ar": "حفل Tanit يبدأ عند",

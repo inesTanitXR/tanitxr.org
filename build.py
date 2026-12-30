@@ -10009,7 +10009,7 @@ def build_year_2026():
               "<p>Then a gift to end the year: the <b>Awesome Foundation</b> in Washington, DC funded <i>Scan What "
               "Matters</i>, where families will bring their own treasures to scan in 3D.</p>"
               "<p>Every Thursday at 12 pm Eastern the volunteer call went on as it has all year, and on 30 December "
-              "we end with a party at 2 am Eastern, 8 am in Tunis and 4 pm in Tokyo, so everyone can come.</p>"
+              "we ended with a party at 2 am Eastern, 8 am in Tunis and 4 pm in Tokyo, so everyone could come.</p>"
               '<p><a href="volunteer.html">Join the Thursday call</a></p>',
               pic("sv-IMG_4213.jpg", "One object at a time, with a phone")),
     ]
@@ -10325,8 +10325,8 @@ def build_year_2026():
                   "Splats With Phones participant")]) + "</div>", wide=True))
     cards.append(card("party",
              fp(("y26-thursday-call.jpg", "This is what it looks like")) +
-             '<div class="y26s-kick">One more before midnight</div><h2 class="y26s-h">The Tanit party starts at <em>2 am</em></h2>'
-             '<p class="y26s-p">On 30 December we close the year together. It is 2 am in Washington, 8 am in Tunis and '
+             '<div class="y26s-kick">One more before midnight</div><h2 class="y26s-h">The Tanit party started at <em>2 am</em></h2>'
+             '<p class="y26s-p">On 30 December we closed the year together. It was 2 am in Washington, 8 am in Tunis and '
              "4 pm in Tokyo, because our people join from all over the world, Japan included.</p>"
              '<div class="y26s-trio" style="margin-top:26px">'
              '<div><b>2 am</b><span>Washington</span></div><div><b>8 am</b><span>Tunis</span></div>'
