@@ -7264,14 +7264,14 @@ def dump_board():
 
 def build_opportunities():
     LBL = {
-        "en": {"dl": "Deadline: ", "closed": "Closed", "days": " days left", "day": " day left",
+        "en": {"dl": "Deadline: ", "closed": "Closed", "days": " days left", "day": " day left", "today": "closes today",
                "none": "No opportunities match those filters.", "det": "See details",
                "apply": "Apply / Info →", "more": "▾ More", "less": "▴ Less",
                "feat": "★ Featured", "helpful": "👍 Helpful", "applied": "✅ I applied",
                "share": "Share", "passon": "Pass it on", "shsub": "Every share helps the right person find this call. Pick where it goes, the note comes along.", "note": "Note", "edit": "(you can edit it)", "native": "Share…", "copy": "Copy link", "copied": "Copied, paste it anywhere.", "email": "Email", "pastehint": "Note copied. Paste it into your post when it opens.", "mailhint": "Note copied too. If no email app opens, paste it into a new email.", "opening": "Opening with the note filled in.",
                "found": "Found on the Tanit XR opportunities board, curated by Ines Said. New calls every two weeks, free:",
                "vol": "Volunteer with us →", "closedh": "Closed opportunities", "showall": "Show all {n} closed opportunities", "showless": "Show fewer", "open": "open", "closedl": "closed", "clear": "Clear all", "terms": {}},
-        "fr": {"dl": "Date limite : ", "closed": "Clôturé", "days": " jours restants", "day": " jour restant",
+        "fr": {"dl": "Date limite : ", "closed": "Clôturé", "days": " jours restants", "day": " jour restant", "today": "dernier jour",
                "none": "Aucune opportunité ne correspond à ces filtres.", "det": "Voir les détails",
                "apply": "Postuler / Infos →", "more": "▾ Plus", "less": "▴ Moins",
                "feat": "★ À la une", "helpful": "👍 Utile", "applied": "✅ J’ai postulé",
@@ -7279,7 +7279,7 @@ def build_opportunities():
                "found": "Trouvé sur le tableau des opportunités de Tanit XR, tenu par Ines Said. De nouveaux appels toutes les deux semaines, gratuit :",
                "vol": "Devenez bénévole →", "closedh": "Opportunités clôturées", "showall": "Voir les {n} opportunités clôturées", "showless": "Voir moins", "open": "ouvertes", "closedl": "clôturées", "clear": "Tout effacer",
                "terms": TERMS["fr"]},
-        "ar": {"dl": "الموعد النهائي: ", "closed": "مغلق", "days": " أيام متبقية", "day": " يوم متبقٍ",
+        "ar": {"dl": "الموعد النهائي: ", "closed": "مغلق", "days": " أيام متبقية", "day": " يوم متبقٍ", "today": "آخر يوم",
                "none": "لا توجد فرص مطابقة لهذه المرشحات.", "det": "انظر التفاصيل",
                "apply": "قدّم / التفاصيل ←", "more": "▾ المزيد", "less": "▴ أقل",
                "feat": "★ مميّزة", "helpful": "👍 مفيدة", "applied": "✅ لقد قدّمت",
@@ -7526,7 +7526,11 @@ function reactsHtml(o){{
   }};
   return '<div class="reacts">'+mk('thumbs',LBL.helpful)+mk('applied',LBL.applied)+'</div>';
 }}
-function parseDate(s){{return s?new Date(s):null}}
+// a call stays open through the whole of its last day: the bare date means midnight at the START
+// of that day, which marked every call closed on the very day people rush to apply
+function parseDate(s){{if(!s)return null;const d=new Date(s);if(isNaN(d))return null;d.setHours(23,59,59,999);return d;}}
+// whole calendar days left, 0 on the last day
+function daysLeft(d,now){{const a=new Date(d),b=new Date(now);a.setHours(0,0,0,0);b.setHours(0,0,0,0);return Math.round((a-b)/864e5);}}
 const F={{ty:new Set(),el:new Set(),md:new Set()}};
 const ACT=document.getElementById('active');
 document.querySelectorAll('.fdrop input[type=checkbox]').forEach(cb=>cb.addEventListener('change',()=>{{
@@ -7563,14 +7567,15 @@ document.querySelectorAll('.qbtn').forEach(b=>b.addEventListener('click',()=>{{
 let showAllClosed=false;
 document.getElementById('moreclosed').addEventListener('click',()=>{{showAllClosed=!showAllClosed;if(showAllClosed)ev('opp_closed_list');render();if(!showAllClosed)document.getElementById('closedwrap').scrollIntoView({{behavior:'smooth',block:'start'}});}});
 function render(){{
-  const q=document.getElementById('q').value.toLowerCase();
+  // every word, in any order: "MIT reality hack" has to find "Reality Hack at MIT"
+  const words=document.getElementById('q').value.toLowerCase().split(/\s+/).filter(Boolean);
   const ft=F.ty, fe=F.el, fm=F.md;
   const sort=document.getElementById('sort').value;
   const now=new Date();
   let list=OPPS.filter(o=>
-    (!q||(o.t+' '+o.d).toLowerCase().includes(q)) &&
+    words.every(w=>(o.t+' '+o.d).toLowerCase().includes(w)) &&
     (!ft.size||ft.has(o.ty)) && (!fe.size||o.el.some(x=>fe.has(x))) && (!fm.size||fm.has(o.md)));
-  if(soonOnly){{ const wk=now.getTime()+7*864e5; list=list.filter(o=>{{const d=parseDate(o.dd);return d&&d>=now&&d.getTime()<=wk;}}); }}
+  if(soonOnly){{ list=list.filter(o=>{{const d=parseDate(o.dd);return d&&d>=now&&daysLeft(d,now)<=7;}}); }}
   list.forEach(o=>{{
     o._d=parseDate(o.dd);
     o._closed = !!(o.dt==='Closed' || (o._d && o._d < now));
@@ -7587,8 +7592,8 @@ function render(){{
   function dlOf(o){{
     if(o._closed)return [LBL.closed,'closed'];
     if(o._d){{
-      const days=Math.ceil((o._d-now)/864e5);
-      return [LBL.dl+o.dd+(days<=14?' · '+days+(days===1?LBL.day:LBL.days):''), days<=14?'soon':''];
+      const days=daysLeft(o._d,now);
+      return [LBL.dl+o.dd+(days<=14?' · '+(days===0?LBL.today:days+(days===1?LBL.day:LBL.days)):''), days<=14?'soon':''];
     }}
     if(o.dt&&o.dt!=='Fixed')return [LBL.dl+(LBL.terms[o.dt]||o.dt),''];
     return [LBL.dl+LBL.det,''];

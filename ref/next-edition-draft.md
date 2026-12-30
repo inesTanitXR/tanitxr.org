@@ -1747,7 +1747,7 @@ edition is always ready to assemble. (Edition 18's full draft: newsletter-editio
 
 ✏️ A five-day XR and AI hackathon at MIT.
 
-👉 https://www.realityhackatmit.com/faqs
+👉 https://www.realityhackatmit.com/
 
 ### 🎨 ren AiR 2027, a digital residency
 
