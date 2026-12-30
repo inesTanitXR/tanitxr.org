@@ -2502,9 +2502,10 @@ function start() {
   // desktop with one plugged in; a phone in a hand is neither.
   const phoneNotHeadset = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent)
     && !/OculusBrowser|Quest|Pico|Wolvic|VisionOS|Vision Pro|XR/i.test(navigator.userAgent);
-  if (navigator.xr && navigator.xr.isSessionSupported && !phoneNotHeadset) {
+  if (navigator.xr && navigator.xr.isSessionSupported) {
+    // the VR button stays off phones; camera AR below is exactly what a phone is for
     navigator.xr.isSessionSupported('immersive-vr').then(ok => {
-      if (!ok) return;
+      if (!ok || phoneNotHeadset) return;
       return import('three/addons/webxr/VRButton.js').then(mod => {
         readyXR();
         const btn = mod.VRButton.createButton(renderer);
