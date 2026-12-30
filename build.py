@@ -404,6 +404,15 @@ header.site.solid #nav-toggle span,header.site.scrolled #nav-toggle span{backgro
     --scrim:linear-gradient(rgba(11,14,17,.8),rgba(11,14,17,.62) 55%,rgba(11,14,17,.86))}
 }
 .hm-herovid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hm26-pill{display:inline-flex;align-items:center;gap:10px;margin-bottom:18px;padding:7px 16px 7px 7px;border-radius:999px;background:rgba(10,14,18,.72);border:1px solid rgba(255,205,5,.7);color:#fff;font-size:15px;font-weight:500;text-decoration:none;backdrop-filter:blur(4px)}
+.hm26-pill b{background:#ffcd05;color:#111;border-radius:999px;padding:3px 11px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.hm26-pill:hover{background:rgba(10,14,18,.9);color:#ffcd05}
+.hm26-band{background:#0e1216;padding:54px 0}
+.hm26-in{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:center}
+.hm26-pic img{display:block;width:100%;border-radius:14px;box-shadow:0 18px 44px rgba(0,0,0,.5);transition:transform .25s}
+.hm26-pic:hover img{transform:scale(1.015)}
+.hm26-txt .sec-title{color:#fff;margin-top:6px}.hm26-txt .sec-sub{color:#d5d9dd}
+@media(max-width:820px){.hm26-in{grid-template-columns:1fr;gap:22px}.hm26-band{padding:34px 0}.hm26-txt{text-align:center}.hm26-pill{font-size:13.5px}}
 .hm-heroscrim{position:absolute;inset:0;background:linear-gradient(rgba(11,14,17,.6),rgba(11,14,17,.3) 45%,rgba(11,14,17,.74))}.hm-hero h1,.hm-hero p{text-shadow:0 2px 18px rgba(0,0,0,.55)}
 .hm-herocredit{display:block;margin-top:22px;font-size:12.5px;letter-spacing:.04em;color:rgba(255,255,255,.7)}
 .hero h1{font-size:clamp(44px,7.5vw,84px);margin-bottom:26px}
@@ -4791,6 +4800,7 @@ def build_home():
     body = f"""
 <div class="hero hm-hero"><video class="hm-herovid" poster="{img("home-hero-poster.jpg", 1600)}" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="{vid("home-hero-tall.mp4")}" type="video/mp4" media="(max-width:820px) and (orientation:portrait)"><source src="{vid("home-hero-wide.mp4")}" type="video/mp4"></video><div class="hm-heroscrim"></div>
 <div class="in">
+<a class="hm26-pill" href="year-2026.html" onclick="window.tx&amp;&amp;tx('home_click/our-2026-pill')"><b>New</b> Our 2026, the year in review &rarr;</a>
 <h1>Heritage at Risk.<br>Technology at Hand.</h1>
 <p>The world’s archaeological sites are vanishing faster than they can be protected. Climate change brings floods,
 storms and heat that accelerate erosion. Without urgent action, pieces of world history could disappear. With every
@@ -4800,6 +4810,15 @@ schools, museums and future generations.</p>
 <a class="btn btn-dark" href="explore.html">Explore in 3D</a></div>
 <span class="hm-herocredit">Our volunteers in Carthage, summer 2026. Filmed by Melek Said.</span>
 </div></div>
+
+<section class="hm26-band"><div class="wrap hm26-in">
+<a class="hm26-pic" href="year-2026.html" onclick="window.tx&amp;&amp;tx('home_click/our-2026-picture')"><img src="{img({"fr": "y26-share-card-fr.jpg", "ar": "y26-share-card-ar.jpg"}.get(LANG, "y26-share-card.jpg"), 1200)}" alt="Our 2026" loading="lazy"></a>
+<div class="hm26-txt">
+<div class="eyebrow">Year in review</div>
+<h2 class="sec-title">Our 2026</h2>
+<p class="sec-sub" style="margin:0 0 24px">A storm, a museum, an embassy, a classroom, and a hundred people with phones. Tap through our year, with the objects in 3D.</p>
+<a class="btn btn-gold" href="year-2026.html" onclick="window.tx&amp;&amp;tx('home_click/our-2026-button')">See our 2026</a>
+</div></div></section>
 
 <section class="pad-sm cream"><div class="wrap center">
 <div class="eyebrow">Recognized by</div>
@@ -4849,13 +4868,6 @@ open archive of Tunisia’s heritage, which we hope will be a model for other un
 </div></section>
 
 {reels_block()}
-<section class="band pad"><div class="wrap center" style="max-width:760px">
-<div class="eyebrow">Year in review</div>
-<h2 class="sec-title">Our 2026</h2>
-<p class="sec-sub" style="margin:0 auto 26px">A storm, a museum, an embassy, a classroom, and a hundred people with phones. Tap through our year, with the objects in 3D.</p>
-<a class="btn btn-gold" href="year-2026.html">See our 2026</a>
-</div></section>
-
 {events_block(cloud=True)}
 <section class="pad collection-band"><div class="wrap">
 <div class="cb-grid">
@@ -9673,6 +9685,13 @@ stage.addEventListener('click', e => {
     : /donors\.tuesday|donate/i.test(l.href || '') ? 'donate'
     : (l.getAttribute('href') || '').replace(/^https?:\/\/(www\.)?/, '').replace(/^mailto:.*/, 'email').replace(/\.html.*$|[?#].*$/g, '').replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '').slice(0, 40);
   tx('year_2026/click/' + card + '/' + what);
+}, true);
+// Does anyone turn the objects? Counted once per card per visit, when a drag starts on a 3D view.
+const turned = {};
+stage.addEventListener('pointerdown', e => {
+  if (!window.tx || !e.target.closest('model-viewer,canvas')) return;
+  const card = (stage.querySelector('.y26s-now') || {dataset:{}}).dataset.key || 'bar';
+  if (!turned[card]) { turned[card] = 1; tx('year_2026/turn/' + card); }
 }, true);
 (function(){
   const t0 = Date.now(), marks = [[30,'30s'],[60,'1min'],[180,'3min'],[300,'5min']];
