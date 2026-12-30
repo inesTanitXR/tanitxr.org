@@ -10120,6 +10120,7 @@ def build_year_2026():
         ("Auggie Awards", "Finalist, Best Societal Impact"),
         ("AWE USA 2026", "On stage in Long Beach"),
         ("Voices of VR", "Episode #1728 with Kent Bye"),
+        ("Niantic Spatial", "Interview with Nathan Bowser"),
         ("Al Jazeera", "Quoted on AI and antiquities"),
         ("Spatial Creator Spotlight", "A full episode"),
         ("A new tanitxr.org", "Rebuilt in English, French and Arabic"),
