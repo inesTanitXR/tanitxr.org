@@ -4285,6 +4285,64 @@ else:                                    # first run, before the file exists
     TEAM = [person_record(n, r) for n, r in CORE_TEAM]
     COMMUNITY = [person_record(n, r) for n, r in CONTRIBUTORS]
 TEAM_BY_SLUG = {p["slug"]: p for p in TEAM + COMMUNITY}
+_pi18n = os.path.join(HERE, "ref", "people-i18n.json")
+PEOPLE_I18N = json.load(open(_pi18n))["people"] if os.path.exists(_pi18n) else {}
+
+
+def person_card(p):
+    """The link preview for a profile: the person's own photo beside their name, 1200x630.
+    Returns a media file name, or None (no photo, or the card could not be drawn) so the page
+    falls back to the site's default preview."""
+    if not p.get("photo"):
+        return None
+    name = f"person-card-{p['slug']}.jpg"
+    dest = os.path.join(HERE, "media", name)
+    try:
+        src = _source_for(p["photo"])
+        _media_files[name.lower()] = dest
+        if os.path.exists(dest) and os.path.getmtime(dest) >= os.path.getmtime(src):
+            return name
+        from PIL import Image, ImageDraw, ImageFont, ImageOps
+        W, H = 1200, 630
+        card = Image.new("RGB", (W, H), (14, 18, 22))
+        ph = ImageOps.fit(ImageOps.exif_transpose(Image.open(src)).convert("RGB"), (H, H),
+                          centering=(0.5, 0.3))
+        card.paste(ph, (0, 0))
+        d = ImageDraw.Draw(card)
+        d.rectangle((H, 0, H + 8, H), fill=(255, 205, 5))
+        logo = Image.open(os.path.join(HERE, "media", "TanitXR-Logo_red_vertical.png")).convert("RGBA")
+        logo.thumbnail((120, 120))
+        card.paste(logo, (H + 60, 56), logo)
+        serif = "/System/Library/Fonts/Supplemental/Georgia Bold.ttf"
+        sans = "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
+        words, lines, size = p["name"].split(), [], 64
+        while True:
+            f = ImageFont.truetype(serif, size)
+            lines, cur = [], ""
+            for w in words:
+                t = (cur + " " + w).strip()
+                if cur and d.textlength(t, font=f) > W - H - 110:
+                    lines.append(cur); cur = w
+                else:
+                    cur = t
+            lines.append(cur)
+            if (len(lines) <= 3 and max(d.textlength(l, font=f) for l in lines) <= W - H - 110) or size <= 36:
+                break
+            size -= 4
+        y = 250
+        for l in lines:
+            d.text((H + 60, y), l, font=f, fill=(255, 255, 255)); y += int(size * 1.18)
+        d.text((H + 60, y + 18), "TANIT XR", font=ImageFont.truetype(sans, 24), fill=(255, 205, 5))
+        d.text((H + 60, H - 70), "tanitxr.org", font=ImageFont.truetype(sans, 22), fill=(200, 200, 200))
+        card.save(dest, quality=90)
+        # a redrawn card must replace the cropped copy made from the old one
+        old = os.path.join(IMG_OUT, f"{slugify(name[:-4])}-card.jpg")
+        if os.path.exists(old):
+            os.remove(old)
+        return name
+    except Exception as e:
+        print(f"  ! {p['name']}: preview card not drawn ({str(e)[:70]})")
+        return None
 
 if "--dump-people" in sys.argv:   # one-off: write the consolidated list, then stop
     _out = []
@@ -7105,7 +7163,13 @@ fetch('profiles-live.json').then(r=>r.ok?r.json():[]).then(list=>{{
             f'{link_icon(u)[0]}</a>' for u in p["links"]) + '</div>') if p["links"] else ""
         photo = (f'<img src="{img(p["photo"], 700)}" alt="{esc(p["name"])}" '
                  f'style="border-radius:14px;max-width:340px;width:100%">') if p["photo"] else ""
-        bio = esc(p["bio"]) if p["bio"] else "Part of the Tanit XR volunteer network."
+        # French and Arabic pages show the translated bio (ref/people-i18n.json); the table must
+        # not run over it again, so it is marked as already in its own language
+        _tr_p = PEOPLE_I18N.get(p["slug"], {}).get(LANG, {}) if LANG != "en" else {}
+        _bio_txt = _tr_p.get("bio") or p["bio"]
+        _quote_txt = _tr_p.get("quote") or p.get("quote")
+        _nt = (lambda h: f"<!--notr-->{h}<!--/notr-->") if _tr_p.get("bio") else (lambda h: h)
+        bio = _nt(esc(_bio_txt)) if p["bio"] else "Part of the Tanit XR volunteer network."
         # contributions this person made (scans, optimizations, models, articles)
         c = CONTRIB.get(p["slug"], {})
         blocks = []
@@ -7145,7 +7209,7 @@ fetch('profiles-live.json').then(r=>r.ok?r.json():[]).then(list=>{{
 <div>{photo}</div>
 <div>
 <div class="eyebrow">{esc(p["role"])}</div>
-<p style="font-size:17px;color:#2c343b">{bio}</p>{f'<div class="quote" style="margin-top:22px;padding:22px 24px"><p>“{esc(p["quote"])}”</p></div>' if p.get("quote") else ""}
+<p style="font-size:17px;color:#2c343b">{bio}</p>{f'<div class="quote" style="margin-top:22px;padding:22px 24px"><p>{_nt("“" + esc(_quote_txt) + "”")}</p></div>' if p.get("quote") else ""}
 <div style="margin-top:26px">{links}</div>
 </div></div>
 </div></section>
@@ -7155,7 +7219,7 @@ fetch('profiles-live.json').then(r=>r.ok?r.json():[]).then(list=>{{
 </div></section>"""
         _person = {"@context": "https://schema.org", "@type": "Person", "name": p["name"],
                    "url": SITE_URL + p["href"][:-5] + "/",
-                   "description": p["bio"][:300] if p["bio"] else "Volunteer with Tanit XR.",
+                   "description": _bio_txt[:300] if p["bio"] else "Volunteer with Tanit XR.",
                    "memberOf": {"@type": "NGO", "name": "Tanit XR", "url": SITE_URL}}
         if p.get("role"):
             _person["jobTitle"] = p["role"]
@@ -7169,8 +7233,8 @@ fetch('profiles-live.json').then(r=>r.ok?r.json():[]).then(list=>{{
         page(p["href"], p["name"], body, active="team.html",
              nura_next=((None, _mine["href"] if _mine["href"].startswith("http")
                          else "/" + LANG_DIRS[LANG] + _mine["href"][:-5] + "/") if _mine else None),
-             desc=(_desc(p["bio"]) or f'{p["name"]}, {p.get("role") or "volunteer"} with Tanit XR, preserving Tunisian heritage in 3D.'),
-             jsonld=[_person])
+             desc=(_desc(_bio_txt) or f'{p["name"]}, {p.get("role") or "volunteer"} with Tanit XR, preserving Tunisian heritage in 3D.'),
+             jsonld=[_person], **({"share_img": _pc} if (_pc := person_card(p)) else {}))
 
 
 def dump_board():
