@@ -9342,6 +9342,8 @@ Y26_CSS = """
 .y26-end img{width:min(340px,70%);margin:0 auto 26px}
 .y26-end h2{font-size:clamp(36px,6vw,76px);line-height:1.02}
 .y26-end p{max-width:620px;margin:20px auto 30px;color:rgba(255,255,255,.8)}
+.y26-end p.y26-seen{margin:34px auto 0;font-size:14px;letter-spacing:.04em;color:rgba(255,255,255,.6)}
+.y26-end p.y26-seen b{color:var(--gold);font-weight:700}
 .y26-recap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;margin:0 auto 34px;max-width:900px}
 .y26-recap div{font-size:15px;color:rgba(255,255,255,.75)}
 .y26-recap b{font-family:var(--serif);font-weight:400;font-size:30px;color:var(--gold);margin-inline-end:8px}
@@ -9710,6 +9712,21 @@ stage.addEventListener('pointerdown', e => {
   setInterval(() => { if (document.hidden || i >= marks.length) return;
     if ((Date.now() - t0) / 1000 >= marks[i][0]) { if (window.tx) tx('year_2026/time/' + marks[i][1]); i++; } }, 5000);
   if (window.tx) tx('year_2026/open/' + (document.documentElement.lang || 'en') + '/' + (innerWidth < 821 ? 'phone' : 'desktop'));
+})();
+// How many times this page has been opened, in all three languages, from GoatCounter's public counter.
+(function(){
+  const el = document.querySelector('.y26-seen'), tag = document.querySelector('script[data-goatcounter]');
+  if (!el || !tag) return;
+  const base = tag.dataset.goatcounter.replace(/\/count$/, '/counter/');
+  Promise.all(['/year-2026', '/fr/year-2026', '/ar/year-2026'].map(p =>
+    fetch(base + encodeURIComponent(p) + '.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))))
+  .then(a => {
+    const n = a.reduce((t, x) => t + (parseInt(String(x.count || '').replace(/\D/g, ''), 10) || 0), 0);
+    if (!n) return;
+    const L = {fr: ['Cette page a \u00e9t\u00e9 ouverte ', ' fois'], ar: ['\u0641\u064f\u062a\u062d\u062a \u0647\u0630\u0647 \u0627\u0644\u0635\u0641\u062d\u0629 ', ' \u0645\u0631\u0629']}[document.documentElement.lang]
+      || ['This page has been opened ', ' times'];
+    el.innerHTML = L[0] + '<b>' + n.toLocaleString('en') + '</b>' + L[1]; el.hidden = false;
+  });
 })();
 stage.querySelectorAll('.y26s-share').forEach(b => b.addEventListener('click', async () => {
   const url = location.href.split('#')[0], title = 'Tanit XR: our 2026';
@@ -10535,6 +10552,7 @@ There is a place for you here too, whether you scan, model, write, draw or trans
 <a class="btn btn-gold" href="{DONATE_FORM}" target="_blank" rel="noopener">Donate to Tanit XR</a> &nbsp;
 <a class="btn btn-line-light" href="volunteer.html">Volunteer with us</a> &nbsp;
 <a class="btn btn-line-light" href="explore.html">Explore in 3D</a>
+<p class="y26-seen" hidden></p>
 <p class="y26-src">Illustrations by Alyssa George. Photographs by Tanit XR volunteers. Where the numbers come from:
 models are the public models on our Sketchfab profile; community is the 108 member accounts in our Slack workspace on 28 December 2026;
 website figures are from GoatCounter, 1 September to 28 December 2026, with no cookies and no personal data;
