@@ -55,6 +55,18 @@ One reminder: I don't always send this newsletter as often as I'd like, but I up
 
 ## 🏆 AWARDS
 
+### 🏆 The Polys 2027, the 7th Annual Immersive Awards
+
+📅 Deadline: January 31, 2027
+
+📍 Online nominations; ceremony Sunday, April 18, 2027
+
+👥 Makers of immersive work designed headset-first and released in 2026. It must be stereoscopic 3D, and 6DoF if it is not a video; phone apps and desktop-only pieces are not accepted. No fee shown
+
+✏️ Nominate your own project with a WebXR link or an app store link, and it is considered for every category it fits. Projects are judged in a headset; Meta Quest links are preferred, Pico and Apple Vision Pro are accepted.
+
+👉 https://tanitxr.org/go/the-polys-2027-7th-polys-webxr-and-immersive-awards/?ref=nl22
+
 ### 🚀 MIT Technology Review Innovators Under 35, 2027
 
 📅 Deadline: January 19, 2027, 11:59 pm Eastern
@@ -119,7 +131,6 @@ One reminder: I don't always send this newsletter as often as I'd like, but I up
 
 ## ⏰ ALSO OPEN
 
-- 🏆 The Polys, the immersive awards: nominations are open through January 31 for headset-first work released in 2026, no fee shown. Ceremony April 18. https://tanitxr.org/go/the-polys-2027-7th-polys-webxr-and-immersive-awards/?ref=nl22
 - 🎬 Raindance Immersive, regular deadline January 18 (GBP 49). https://tanitxr.org/go/raindance-film-festival-2027-immersive/?ref=nl22
 - 👓 Learn AR with SPECS, round 3, USD 2,500 in prizes, January 25, 5 pm Eastern. https://tanitxr.org/go/learn-ar-with-specs-devpost-hackathon-with-snap/?ref=nl22
 - 🎡 SXSW London XR, late deadline January 31 (GBP 30). https://tanitxr.org/go/sxsw-london-2027-xr-submissions/?ref=nl22
@@ -146,6 +157,7 @@ This newsletter is part of the work Tanit XR is doing, and our 2026 recap is out
 🟡 Jan 21: Mifa Pitches at Annecy, immersive projects in development
 🟢 Jan 30: Reality Design Research Fellowship, up to USD 5,000
 🟢 Jan 30: Harvestworks, USD 5,000 commission in New York
+🟢 Jan 31: The Polys, immersive awards for headset-first work
 🟢 Feb 2: SIGGRAPH 2027 Art Gallery, no submission fee
 🟢 Feb 23: SIGGRAPH 2027 Immersive Pavilion and Real-Time Live!
 
@@ -153,7 +165,6 @@ This newsletter is part of the work Tanit XR is doing, and our 2026 recap is out
 Jan 18: Raindance Immersive, regular deadline
 Jan 25: Learn AR with SPECS, USD 2,500 in prizes
 Jan 31: SXSW London XR, late deadline
-Jan 31: The Polys, immersive awards nominations
 
 🔗 The opportunities page is updated every day, even between editions. The link is in the comments too.
 
