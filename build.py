@@ -9633,7 +9633,7 @@ function show(n){
   const m = s.dataset.model;
   canvas.classList.toggle('y26s-on', !!m);
   if (m) view(m, s.dataset.cam || '', s.dataset.around || '');
-  stage.querySelector('.y26s-tap').textContent = n === slides.length - 1 ? 'Scroll down for the whole year' : 'Tap to continue';
+  stage.querySelector('.y26s-tap').textContent = n === slides.length - 1 ? 'Scroll down for the whole year' : 'Tap to continue' + (n === 0 && window.y26Seen ? ' \u00b7 ' + window.y26Seen : '');
   // On a touch screen a swipe belongs to the story until its last card: only there does the page scroll on.
   stage.classList.toggle('y26s-lock', n < slides.length - 1);
   // The same on a computer: the page stays put under a wheel or trackpad until the last card.
@@ -9739,6 +9739,11 @@ stage.addEventListener('pointerdown', e => {
     const L = {fr: ['Cette page a \u00e9t\u00e9 ouverte ', ' fois'], ar: ['\u0641\u064f\u062a\u062d\u062a \u0647\u0630\u0647 \u0627\u0644\u0635\u0641\u062d\u0629 ', ' \u0645\u0631\u0629']}[document.documentElement.lang]
       || ['This page has been opened ', ' times'];
     el.innerHTML = L[0] + '<b>' + n.toLocaleString('en') + '</b>' + L[1]; el.hidden = false;
+    // and on the first story card, where it can be seen without going through the whole year
+    const S = {fr: ['ouverte ', ' fois'], ar: ['\u0641\u064f\u062a\u062d\u062a ', ' \u0645\u0631\u0629']}[document.documentElement.lang] || ['opened ', ' times'];
+    window.y26Seen = S[0] + n.toLocaleString('en') + S[1];
+    const tap = document.querySelector('.y26s-tap'), now = document.querySelector('.y26s-now');
+    if (tap && now && now.dataset.key === 'cover' && tap.textContent.indexOf(window.y26Seen) < 0) tap.textContent += ' \u00b7 ' + window.y26Seen;
   });
 })();
 stage.querySelectorAll('.y26s-share').forEach(b => b.addEventListener('click', async () => {
