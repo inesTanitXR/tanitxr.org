@@ -178,14 +178,6 @@ Full details + links to all opportunities are there 👇
 
 First comment: Our 2026 recap: https://tanitxr.org/year-2026/?ref=nl22post · Opportunities page: https://tanitxr.org/opportunities?ref=newsletter22
 
-## 🏷 Pages to tag
+## 🏷 Pages tagged in the post
 
-| Mention | LinkedIn page |
-|---|---|
-| Tanit XR | the Tanit XR company page |
-| MIT Technology Review | not looked up for this edition |
-| SIGGRAPH | not looked up for this edition |
-| Annecy Festival / Mifa | not looked up for this edition |
-| Harvestworks | not looked up for this edition |
-| Raindance Film Festival | linkedin.com/company/raindance-film-festival (check the page exists before tagging) |
-| Snap (SPECS) | linkedin.com/showcase/snap-ar (showcase page) |
+Scheduled in LinkedIn on Dec 30 for Thu Dec 31, 9:00 am Eastern, with these eight company pages tagged (picked from LinkedIn's own suggestions): MIT Technology Review, Annecy Festival (showcase page), Harvestworks Digital Media Art, The Polys - Immersive Awards, ACM SIGGRAPH, Tanit XR, Raindance Film Festival, SXSW London. In the post the tagged names replace the short names in the lines above. Not tagged: Reality Design (two similar pages, not sure which is the fellowship's) and Snap (no clear page in the suggestions).
