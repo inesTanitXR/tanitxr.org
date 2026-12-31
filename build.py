@@ -5588,60 +5588,32 @@ def next_event():
 
 
 def home_events():
-    """Home page, right under the hero (Ines, 31 Dec 2026: upcoming and recent events should be
-    clear to someone visiting). The next event as a big card with its picture and button, and
-    beside it the last three we did, each with its link. With nothing coming up, only the
-    recent ones show. All classes are hme-, kept in this block."""
-    today = _dt.date.today().isoformat()
-    live = sorted([e for e in EVENTS if e["date"] >= today], key=lambda e: e["date"])
-    gone = sorted([e for e in EVENTS if e["date"] < today], key=lambda e: e["date"], reverse=True)[:3]
-    if not live and not gone:
+    """Home page, right under the hero: the next event as one slim row (small picture, date,
+    title, button). Ines, 31 Dec 2026: the first version was way too big, and past events do
+    not belong here. Nothing shows when no event is coming up. Classes are hme-."""
+    e = next_event()
+    if not e:
         return ""
-    up = ""
-    for e in live[:2]:
-        d = _dt.date.fromisoformat(e["date"])
-        t, u = e["links"][0] if e.get("links") else ("See the event", "events.html")
-        ext = ' target="_blank" rel="noopener"' if u.startswith("http") else ""
-        up += f"""<a class="hme-next" href="{u}"{ext} onclick="window.tx&amp;&amp;tx('home_click/next-event')">
-<img src="{img(e["img"], 1000)}" alt="" loading="lazy">
-<div class="hme-nb"><div class="hme-when"><b>{d.strftime('%b')} {d.day}</b> {esc(e["when"])} &nbsp;·&nbsp; {esc(e["where"])}</div>
-<h3>{esc(e["title"])}</h3>
-<span class="btn btn-gold">{esc(t)}</span></div></a>"""
-    rows = ""
-    for e in gone:
-        d = _dt.date.fromisoformat(e["date"])
-        t, u = (e.get("past_links") or e.get("links") or [("See the event", "events.html")])[0]
-        ext = ' target="_blank" rel="noopener"' if u.startswith("http") else ""
-        rows += (f'<a class="hme-past" href="{u}"{ext}><img src="{img(e["img"], 400)}" alt="" loading="lazy">'
-                 f'<span><small>{d.strftime("%b")} {d.day}, {d.year}</small><b>{esc(e["title"])}</b></span></a>')
+    d = _dt.date.fromisoformat(e["date"])
+    t, u = e["links"][0] if e.get("links") else ("See the event", "events.html")
+    ext = ' target="_blank" rel="noopener"' if u.startswith("http") else ""
     return f"""<style>
-.hme-sec{{background:#fdf8f0;padding:54px 0}}
-.hme-grid{{display:grid;grid-template-columns:{'1.25fr 1fr' if up and rows else '1fr'};gap:36px;align-items:start;margin-top:26px}}
-.hme-col h4{{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#8a6200;margin:0 0 12px;font-weight:700}}
-.hme-next{{display:block;background:#fff;border:1px solid rgba(74,53,43,.14);border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;
-  box-shadow:0 10px 28px rgba(74,53,43,.1);transition:transform .2s;margin-bottom:16px}}
-.hme-next:hover{{transform:translateY(-3px)}}
-.hme-next img{{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover}}
-.hme-nb{{padding:18px 22px 22px}}
-.hme-when{{font-size:14px;color:#6d5a49;margin-bottom:6px}}
-.hme-when b{{background:#ffcd05;color:#111;border-radius:999px;padding:3px 11px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-inline-end:6px}}
-.hme-nb h3{{font-family:var(--serif);font-weight:400;font-size:25px;line-height:1.2;margin:0 0 14px;color:#2e2118}}
-.hme-past{{display:grid;grid-template-columns:84px 1fr;gap:14px;align-items:center;padding:10px;border-radius:12px;text-decoration:none;color:inherit;
-  background:#fff;border:1px solid rgba(74,53,43,.12);margin-bottom:10px}}
-.hme-past:hover{{border-color:#c9a227}}
-.hme-past img{{width:84px;height:64px;object-fit:cover;border-radius:8px;display:block}}
-.hme-past small{{display:block;font-size:12.5px;color:#7a6756;margin-bottom:2px}}
-.hme-past b{{font-weight:500;font-size:15.5px;line-height:1.3;color:#2e2118}}
-.hme-all{{font-size:14.5px}}
-@media(max-width:820px){{.hme-sec{{padding:36px 0}}.hme-grid{{grid-template-columns:1fr;gap:26px}}.hme-nb h3{{font-size:22px}}}}
+.hme-sec{{background:#fdf8f0;padding:18px 0;border-bottom:1px solid rgba(74,53,43,.1)}}
+.hme-row{{display:flex;align-items:center;gap:18px;max-width:900px;margin:0 auto;text-decoration:none;color:inherit}}
+.hme-row img{{width:112px;height:62px;object-fit:cover;border-radius:8px;display:block;flex:0 0 auto;border:1px solid rgba(74,53,43,.14)}}
+.hme-txt{{flex:1 1 auto;min-width:0}}
+.hme-when{{font-size:13px;color:#6d5a49;margin-bottom:2px}}
+.hme-when b{{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#8a6200;margin-inline-end:8px}}
+.hme-txt strong{{display:block;font-family:var(--serif);font-weight:400;font-size:19px;line-height:1.25;color:#2e2118}}
+.hme-row .btn{{flex:0 0 auto;padding:9px 18px;font-size:14px}}
+@media(max-width:640px){{.hme-row{{gap:12px}}.hme-row img{{display:none}}.hme-txt strong{{font-size:16.5px}}.hme-row .btn{{padding:8px 12px;font-size:13px}}}}
 </style>
 <section class="hme-sec" id="events"><div class="wrap">
-<div class="center"><div class="eyebrow">Events</div>
-<h2 class="sec-title">{'Join us' if up else 'Where we have been'}</h2></div>
-<div class="hme-grid">
-{f'<div class="hme-col"><h4>Coming up</h4>{up}</div>' if up else ''}
-{f'<div class="hme-col"><h4>Recently</h4>{rows}<a class="hme-all" href="events.html">All events &rarr;</a></div>' if rows else ''}
-</div>
+<a class="hme-row" href="{u}"{ext} onclick="window.tx&amp;&amp;tx('home_click/next-event')">
+<img src="{img(e["img"], 400)}" alt="" loading="lazy">
+<span class="hme-txt"><span class="hme-when"><b>Coming up</b>{esc(e["when"])} &nbsp;·&nbsp; {esc(e["where"])}</span>
+<strong>{esc(e["title"])}</strong></span>
+<span class="btn btn-gold">{esc(t)}</span></a>
 </div></section>"""
 
 
