@@ -9090,6 +9090,14 @@ VISION_CSS = """<style>
 .vbd-w3{right:20%;bottom:4%;transform:rotate(3deg);background:#fff;font-size:19px}
 .vbd-w4{left:23%;bottom:6%;transform:rotate(-4deg);background:#3d2a5c;color:#fff;font-size:19px}
 .vbd-credit{text-align:center;font-size:13px;color:#7a6756;margin:26px 0 0}
+.vbd-qr{display:block;position:relative;width:206px;margin:22px auto 20px;padding:14px 14px 12px;background:#fff;border-radius:4px;text-align:center;
+  text-decoration:none;box-shadow:0 10px 26px rgba(74,53,43,.22);transform:rotate(-2.5deg);transition:transform .2s}
+.vbd-qr:hover{transform:rotate(1deg) scale(1.04)}
+.vbd-qr::before{content:"";position:absolute;top:-12px;left:50%;width:84px;height:24px;margin-left:-42px;background:rgba(240,190,60,.78);transform:rotate(3deg)}
+.vbd-qr svg{width:100%;height:auto;display:block}
+.vbd-qr b{display:block;font-family:var(--serif);font-weight:400;font-size:21px;color:#2e2118;margin-top:8px}
+.vbd-qr span{display:block;font-size:12.5px;line-height:1.35;color:#6d5a49;margin-top:2px}
+.vbd-qr i{position:absolute;top:-10px;right:-22px;font-style:normal;background:#cb5c3e;color:#fff;font-family:var(--serif);font-size:14px;padding:5px 10px;transform:rotate(9deg);box-shadow:0 3px 8px rgba(74,53,43,.2)}
 .vbd-bring{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:8px}
 .vbd-way{background:#fff;border:1px solid rgba(74,53,43,.14);border-radius:14px;padding:20px 22px}
 .vbd-way h3{font-family:var(--serif);font-size:22px;margin:0 0 8px;color:#2e2118}
@@ -9118,6 +9126,12 @@ def build_vision_board():
     give_form = DONATE_FORM_URL
     sheet = FORM_SHEET
     art = ALYSSA_ART
+    # the QR goes to the same gift form as the buttons; people like scanning one (Ines, 31 Dec)
+    qr_svg = open(os.path.join(HERE, "ref", "donate-qr.svg")).read()
+    def qr(where):
+        return (f'<a class="vbd-qr" href="{DONATE_FORM}" target="_blank" rel="noopener" aria-label="Donate to Tanit XR" '
+                f'onclick="window.tx&&tx(\'vision_donate_qr_{where}\')">{qr_svg}<i>thank you!</i>'
+                f'<b>Scan me</b><span>or tap, if you are on your phone</span></a>')
     pins = "".join(
         f'<figure class="vbd-pin vbd-p{n}"><img src="{img(f, 600)}" alt="{esc(alt)}" loading="lazy"></figure>'
         for n, (f, alt) in enumerate(art, 1))
@@ -9150,6 +9164,7 @@ def build_vision_board():
 <p style="margin:0 0 12px">While you are here: this workshop is free, like everything Tanit XR makes. Everyone on the
 team is a volunteer, so a gift goes straight to preserving Tunisia’s heritage. Donations go through our fiscal sponsor,
 Florida Community Innovation, a U.S. 501(c)(3), so they are tax-deductible. Even $10 helps.</p>
+{qr("after_signup")}
 <a class="btn btn-gold" href="{give_form}" target="_blank" rel="noopener" onclick="window.tx&&tx('vision_donate_after_signup')">Make a tax-deductible gift</a>
 </div>
 <noscript><p class="fhint">This form needs JavaScript. Please email
@@ -9268,7 +9283,8 @@ preserve Tunisia’s heritage, together with its fiscal sponsor, Florida Communi
 <h2 class="sec-title">This event is free. Help us keep it that way.</h2>
 <p class="sec-sub" style="margin:0 auto 22px">Everything Tanit XR makes is free for anyone, and it runs on donations. A gift of any size helps.
 Donations go through our fiscal sponsor, Florida Community Innovation, a U.S. 501(c)(3), so they are tax-deductible. Even $10 helps.</p>
-<p><a class="btn btn-gold" href="{give_form}" target="_blank" rel="noopener" onclick="window.tx&&tx('vision_donate_footer')">Make a tax-deductible gift</a></p>
+{qr("footer")}
+<p style="margin-top:20px"><a class="btn btn-gold" href="{give_form}" target="_blank" rel="noopener" onclick="window.tx&&tx('vision_donate_footer')">Make a tax-deductible gift</a></p>
 </div></section>"""
     page("vision-board.html", "Start the Year Strong, Together", body,
          active="community.html", share_img="vision-board-share.jpg",
