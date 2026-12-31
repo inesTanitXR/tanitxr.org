@@ -1,6 +1,6 @@
 # 🌐 Art, XR & Impact Opportunities, Edition 22
 
-*Assembled Wed Dec 30, 2026, a short year-end edition at Ines's request: her thank-you first, Tanit XR volunteering as the number one opportunity, then a few important calls. LinkedIn shows Edition 21 as the last one posted, so this is 22; the Dec 3 file that carried the same number was never posted and is kept as ref/newsletter-draft-dec4-unposted.md. Read at the official page on Dec 30: Prince Claus, Reality Design, MIT Technology Review, the three SIGGRAPH calls, Mifa Pitches, Harvestworks, The Polys. The Polys nomination form shows no closing date today, so it is a line without a date. Mifa's page gives the fee and deadline; the reduced amount for Animation du Monde countries and the exact June dates are not on it, so they are left out. Not re-read today (last read on the Dec 22 to 28 checks): Learn AR with SPECS (Devpost refused the request), SXSW London, Raindance.*
+*Assembled Wed Dec 30, 2026, a short year-end edition at Ines's request: her thank-you and the 2026 recap first, a reminder that the opportunities page is updated daily, Tanit XR volunteering as the number one opportunity, then a few important calls. Prince Claus Seed Awards taken out on Dec 30 at her word: it does not apply to people in the US. LinkedIn shows Edition 21 as the last one posted, so this is 22; the Dec 3 file that carried the same number was never posted and is kept as ref/newsletter-draft-dec4-unposted.md. Read at the official page on Dec 30: Reality Design, MIT Technology Review, the three SIGGRAPH calls, Mifa Pitches, Harvestworks, The Polys. The Polys nomination form shows no closing date today, so it is a line without a date. Mifa's page gives the fee and deadline; the reduced amount for Animation du Monde countries and the exact June dates are not on it, so they are left out. Not re-read today (last read on the Dec 22 to 28 checks): Learn AR with SPECS (Devpost refused the request), SXSW London, Raindance.*
 
 ---
 
@@ -8,20 +8,20 @@ Hi everyone 👋
 
 Thank you all for subscribing to this newsletter and for sharing it with your communities. We grew a lot this year, and I'm excited to keep sharing more opportunities in 2027!
 
-This newsletter is part of the work Tanit XR is doing, so the first opportunity in this edition is ours. After that, a few important calls to start the year.
+This newsletter is part of the work Tanit XR is doing, and our 2026 recap is out 🎉 You tap through it like a story, and you can turn the 3D models:
 
-A lot more opportunities, including ones that close later, are on tanitxr.org/opportunities, and that page is updated every day.
+👉 https://tanitxr.org/year-2026/?ref=nl22
+
+One reminder: I don't always send this newsletter as often as I'd like, but I update the opportunities page on the Tanit XR website every day. If you are looking for something between editions, it is all there: tanitxr.org/opportunities
 
 ## 🔥 HIGHLIGHTS
 
-- 🧡 Volunteer with Tanit XR, from anywhere, and see our 2026 recap in 3D. Open all year
-- 🌱 Prince Claus Seed Awards, EUR 5,000 for early-career artists. Deadline Jan 11
+- 🧡 Volunteer with Tanit XR, from anywhere. Open all year
 - 🥽 Reality Design Research Fellowship, up to USD 5,000 for XR, AR and AI work. Deadline Jan 30
 - 🧵 SIGGRAPH 2027, three open calls for immersive work, art and live demos. Deadlines Feb 2 and Feb 23
+- 🎛 Harvestworks, a USD 5,000 commission in New York. Deadline Jan 30
 
 ───────────────────────────────────────
-
-## 🧡 FIRST, FROM US
 
 ### 🧡 Volunteer with Tanit XR
 
@@ -31,27 +31,13 @@ A lot more opportunities, including ones that close later, are on tanitxr.org/op
 
 👥 Anyone. No experience needed. We work with 3D artists, scanners, writers, illustrators, translators, developers and researchers
 
-✏️ Tanit XR is a nonprofit organization whose volunteers scan Tunisian heritage in 3D and share it for free. If you are trying to find a creative outlet, or you want to work on history preservation, join us! We are always looking for volunteers and community contributors. You can see what we did together this year in our 2026 recap. You tap through it like a story, and you can turn the 3D models.
+✏️ Tanit XR is a nonprofit organization whose volunteers scan Tunisian heritage in 3D and share it for free. We are always looking for volunteers and community contributors. If you are trying to find a creative outlet, or you want to work on history preservation, join us!
 
-👉 Our 2026 recap: https://tanitxr.org/year-2026/?ref=nl22
-
-👉 Volunteer: https://tanitxr.org/volunteer/?ref=nl22
+👉 https://tanitxr.org/volunteer/?ref=nl22
 
 ───────────────────────────────────────
 
 ## 💰 GRANTS, PRIZES & PAID WORK
-
-### 🌱 Prince Claus Seed Awards 2027
-
-📅 Deadline: January 11, 2027, 17:00 Amsterdam time, or earlier if 2,000 applications come in first
-
-📍 Remote; apply online
-
-👥 Artists in the first one to five years of their professional career, living and working in an eligible country in Africa, Asia, Latin America, the Caribbean or Eastern Europe. Tunisia is eligible. No fee stated. Past recipients cannot reapply
-
-✏️ EUR 5,000 for each Seed Award recipient, for early-career artists with little institutional support so far.
-
-👉 https://tanitxr.org/go/prince-claus-seed-awards-2027/?ref=nl22
 
 ### 🥽 Reality Design Research Fellowship 2027
 
@@ -151,10 +137,11 @@ If you apply to any of these, tell me. Happy new year, and see you in 2027! 🌟
 
 🎯 Opportunities for XR creators, artists & impact makers
 
-A short edition to close the year. Thank you all for subscribing and for sharing this newsletter with your communities! We grew a lot this year, and I'm excited to keep sharing more in 2027.
+Thank you all for subscribing and for sharing this newsletter with your communities! We grew a lot this year, and I'm excited to keep sharing more in 2027.
+
+This newsletter is part of the work Tanit XR is doing, and our 2026 recap is out 🎉 You can turn the objects in 3D! The link is in the comments.
 
 🧡 Open all year: Tanit XR, volunteer with us from anywhere
-🟠 Jan 11: Prince Claus Seed Awards, EUR 5,000 for early-career artists
 🟡 Jan 19: MIT Technology Review Innovators Under 35, free nominations
 🟡 Jan 21: Mifa Pitches at Annecy, immersive projects in development
 🟢 Jan 30: Reality Design Research Fellowship, up to USD 5,000
@@ -168,9 +155,7 @@ Jan 25: Learn AR with SPECS, USD 2,500 in prizes
 Jan 31: SXSW London XR, late deadline
 Open now: The Polys, immersive awards nominations
 
-🧡 And our 2026 recap is out. You can turn the objects in 3D!
-
-🔗 The link to the opportunities page is in the comments.
+🔗 The opportunities page is updated every day, even between editions. The link is in the comments too.
 
 Full details + links to all opportunities are there 👇
 
@@ -178,14 +163,13 @@ Full details + links to all opportunities are there 👇
 
 #XR #ImmersiveArt #Grants #VR #CreativeTech #SocialImpact #Tunisia
 
-First comment: https://tanitxr.org/opportunities?ref=newsletter22
+First comment: Our 2026 recap: https://tanitxr.org/year-2026/?ref=nl22post · Opportunities page: https://tanitxr.org/opportunities?ref=newsletter22
 
 ## 🏷 Pages to tag
 
 | Mention | LinkedIn page |
 |---|---|
 | Tanit XR | the Tanit XR company page |
-| Prince Claus Fund | not looked up for this edition |
 | MIT Technology Review | not looked up for this edition |
 | SIGGRAPH | not looked up for this edition |
 | Annecy Festival / Mifa | not looked up for this edition |
