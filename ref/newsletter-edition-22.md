@@ -1,6 +1,6 @@
 # 🌐 Art, XR & Impact Opportunities, Edition 22
 
-*Assembled Wed Dec 30, 2026, a short year-end edition at Ines's request: her thank-you and the 2026 recap first, a reminder that the opportunities page is updated daily, Tanit XR volunteering as the number one opportunity, then a few important calls. Prince Claus Seed Awards taken out on Dec 30 at her word: it does not apply to people in the US. LinkedIn shows Edition 21 as the last one posted, so this is 22; the Dec 3 file that carried the same number was never posted and is kept as ref/newsletter-draft-dec4-unposted.md. Read at the official page on Dec 30: Reality Design, MIT Technology Review, the three SIGGRAPH calls, Mifa Pitches, Harvestworks, The Polys. The Polys nomination form shows no closing date today, so it is a line without a date. Mifa's page gives the fee and deadline; the reduced amount for Animation du Monde countries and the exact June dates are not on it, so they are left out. Not re-read today (last read on the Dec 22 to 28 checks): Learn AR with SPECS (Devpost refused the request), SXSW London, Raindance.*
+*Assembled Wed Dec 30, 2026, a short year-end edition at Ines's request: her thank-you and the 2026 recap first, a reminder that the opportunities page is updated daily, Tanit XR volunteering as the number one opportunity, then a few important calls. Prince Claus Seed Awards taken out on Dec 30 at her word: it does not apply to people in the US. LinkedIn shows Edition 21 as the last one posted, so this is 22; the Dec 3 file that carried the same number was never posted and is kept as ref/newsletter-draft-dec4-unposted.md. Read at the official page on Dec 30: Reality Design, MIT Technology Review, the three SIGGRAPH calls, Mifa Pitches, Harvestworks, The Polys. The Polys: the nomination form shows no closing date, the home page says "Now through January 31st" and gives the ceremony as April 18, 2027 (read Dec 30). Mifa's page gives the fee and deadline; the reduced amount for Animation du Monde countries and the exact June dates are not on it, so they are left out. Not re-read today (last read on the Dec 22 to 28 checks): Learn AR with SPECS (Devpost refused the request), SXSW London, Raindance.*
 
 ---
 
@@ -119,7 +119,7 @@ One reminder: I don't always send this newsletter as often as I'd like, but I up
 
 ## ⏰ ALSO OPEN
 
-- 🏆 The Polys, the immersive awards: nominations are open for work released in 2026, no fee shown. https://tanitxr.org/go/the-polys-2027-7th-polys-webxr-and-immersive-awards/?ref=nl22
+- 🏆 The Polys, the immersive awards: nominations are open through January 31 for headset-first work released in 2026, no fee shown. Ceremony April 18. https://tanitxr.org/go/the-polys-2027-7th-polys-webxr-and-immersive-awards/?ref=nl22
 - 🎬 Raindance Immersive, regular deadline January 18 (GBP 49). https://tanitxr.org/go/raindance-film-festival-2027-immersive/?ref=nl22
 - 👓 Learn AR with SPECS, round 3, USD 2,500 in prizes, January 25, 5 pm Eastern. https://tanitxr.org/go/learn-ar-with-specs-devpost-hackathon-with-snap/?ref=nl22
 - 🎡 SXSW London XR, late deadline January 31 (GBP 30). https://tanitxr.org/go/sxsw-london-2027-xr-submissions/?ref=nl22
@@ -153,7 +153,7 @@ This newsletter is part of the work Tanit XR is doing, and our 2026 recap is out
 Jan 18: Raindance Immersive, regular deadline
 Jan 25: Learn AR with SPECS, USD 2,500 in prizes
 Jan 31: SXSW London XR, late deadline
-Open now: The Polys, immersive awards nominations
+Jan 31: The Polys, immersive awards nominations
 
 🔗 The opportunities page is updated every day, even between editions. The link is in the comments too.
 
