@@ -2799,9 +2799,46 @@
    "date": "2026-12-30",
    "source": "research",
    "status": "skipped: application must be in Japanese, closes Jan 8, no prize money"
+  },
+  {
+   "key": "art we support international open call for queer art hsiung",
+   "date": "2026-12-31",
+   "source": "site form",
+   "status": "raised in the hold queue: a shop's year-round consignment call (30% commission), not XR; sent by its owner"
+  },
+  {
+   "key": "digicrea erasmus mundus joint master in digital creativity 2027 2029",
+   "date": "2026-12-31",
+   "source": "site form",
+   "status": "raised: suggestion pending (funded master's degree, Feb 17, 2027; sent by an aggregator)"
+  },
+  {
+   "key": "roamhere org city reconstruction news leptis magna",
+   "date": "2026-12-31",
+   "source": "slack",
+   "status": "skipped: a news site about AI city reconstructions, not an opportunity",
+   "shared_by": "a volunteer in Slack"
+  },
+  {
+   "key": "mit reality hack deadline is today slack post",
+   "date": "2026-12-31",
+   "source": "slack",
+   "status": "already on the board; closed Dec 30"
+  },
+  {
+   "key": "laval virtual 2027 tech talks conference speaker call",
+   "date": "2026-12-31",
+   "source": "research",
+   "status": "raised: suggestion pending"
+  },
+  {
+   "key": "do not research open call 2027",
+   "date": "2026-12-31",
+   "source": "research",
+   "status": "raised: suggestion pending (wildcard)"
   }
  ],
- "slack_last_ts": "1796912697.353849",
+ "slack_last_ts": "1798650706.000000",
  "personal_left_in_place": [
   {
    "date": "2026-09-23",

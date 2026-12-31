@@ -76,6 +76,8 @@ for f in editions:
                 problems_early.append(f"BROKEN COUNTED LINK  {u}   (in {os.path.basename(f)}, no forwarding page)")
                 continue
             u = gm.group(1)
+        elif re.search(r"https?://(www\.)?tanitxr\.org/", u):
+            continue  # the site's own pages (recap, volunteer) are not board items
         in_newsletter.setdefault(norm(u), os.path.basename(f))
 
 problems = list(problems_early)
