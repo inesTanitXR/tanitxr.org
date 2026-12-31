@@ -258,6 +258,7 @@ header.site{display:none}
  .y26s-slide[data-key=models] .y26s-fp{margin-bottom:8px}.y26s-slide[data-key=models] .y26s-fp img{height:64px}
 }
 .y26s.y26s-lock{touch-action:none}
+html.y26s-noscroll{overflow:hidden}
 .y26s-tap.y26s-tap-end{pointer-events:auto;cursor:pointer;left:50%;right:auto;transform:translateX(-50%);background:var(--gold);color:#111518;font-weight:700;padding:11px 20px;border-radius:999px;bottom:12px;white-space:nowrap;box-shadow:0 8px 22px rgba(0,0,0,.5)}
 .y26s-tap.y26s-tap-end::after{content:" \2193"}
 @media (prefers-reduced-motion:reduce){.y26s *{animation:none!important}}
@@ -291,6 +292,8 @@ function show(n){
   stage.querySelector('.y26s-tap').textContent = n === slides.length - 1 ? 'Faites défiler pour toute l’année' : 'Touchez pour continuer';
   // On a touch screen a swipe belongs to the story until its last card: only there does the page scroll on.
   stage.classList.toggle('y26s-lock', n < slides.length - 1);
+  // The same on a computer: the page stays put under a wheel or trackpad until the last card.
+  document.documentElement.classList.toggle('y26s-noscroll', n < slides.length - 1 && scrollY < 40 && !location.hash);
   // The tap line steps aside when a card's words reach down to it.
   setTimeout(() => { const tx_ = s.querySelector('.y26s-text'), tap = stage.querySelector('.y26s-tap');
     const end = n === slides.length - 1; tap.classList.toggle('y26s-tap-end', end);
@@ -314,6 +317,14 @@ stage.addEventListener('pointerdown', e => { px = e.clientX; py = e.clientY; mov
 stage.addEventListener('pointermove', e => { if (Math.abs(e.clientX - px) + Math.abs(e.clientY - py) > 10) { moved = true; if (held && onCanvas) stay = true; } });
 // once someone turns or zooms an object the card waits for them
 canvas.addEventListener('wheel', () => { stay = true; }, {passive: true});
+// a wheel or trackpad moves through the cards instead of sliding past the story
+let wheelAt = 0;
+stage.addEventListener('wheel', e => {
+  if (!stage.classList.contains('y26s-lock') || scrollY >= 40) return;
+  e.preventDefault();
+  if (e.target === canvas || Math.abs(e.deltaY) < 14 || Date.now() - wheelAt < 900) return;
+  wheelAt = Date.now(); show(at + (e.deltaY > 0 ? 1 : -1));
+}, {passive: false});
 stage.querySelectorAll('.y26s-zoom button').forEach(b => b.addEventListener('click', () => {
   if (!G) return; stay = true;
   const f = b.dataset.z === 'in' ? .62 : 1.6, c = G.cam, t = G.ctl.target, d0 = c.position.distanceTo(t);
@@ -342,7 +353,9 @@ addEventListener('keydown', e => {
 stage.querySelector('.y26s-pause').addEventListener('click', e => { paused = !paused; e.currentTarget.textContent = paused ? '\u25B6' : '\u275A\u275A'; });
 stage.querySelector('.y26s-prev').addEventListener('click', () => show(at - 1));
 stage.querySelector('.y26s-next').addEventListener('click', () => show(at + 1));
-stage.querySelector('.y26s-tap').addEventListener('click', e => { e.stopPropagation(); scrollTo({top: stage.getBoundingClientRect().bottom + scrollY, behavior: 'smooth'}); });
+stage.querySelector('.y26s-tap').addEventListener('click', e => { e.stopPropagation();
+  if (at < slides.length - 1) { show(at + 1); return; }
+  scrollTo({top: stage.getBoundingClientRect().bottom + scrollY, behavior: 'smooth'}); });
 stage.querySelectorAll('.y26s-replay').forEach(b => b.addEventListener('click', () => show(0)));
 // What we learn for next year: which button on which card gets pressed, who finishes, who replays,
 // and how long people stay. Each is one counted event, with no personal data.
