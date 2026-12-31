@@ -148,11 +148,8 @@ If you apply to any of these, tell me. Happy new year, and see you in 2027! 🌟
 
 🎯 Opportunities for XR creators, artists & impact makers
 
-Thank you all for subscribing and for sharing this newsletter with your communities! We grew a lot this year, and I'm excited to keep sharing more in 2027.
+A new edition to start 2027, with awards, a fellowship and three SIGGRAPH calls.
 
-This newsletter is part of the work Tanit XR is doing, and our 2026 recap is out 🎉 You can turn the objects in 3D! The link is in the comments.
-
-🧡 Open all year: Tanit XR, volunteer with us from anywhere
 🟡 Jan 19: MIT Technology Review Innovators Under 35, free nominations
 🟡 Jan 21: Mifa Pitches at Annecy, immersive projects in development
 🟢 Jan 30: Reality Design Research Fellowship, up to USD 5,000
@@ -160,11 +157,16 @@ This newsletter is part of the work Tanit XR is doing, and our 2026 recap is out
 🟢 Jan 31: The Polys, immersive awards for headset-first work
 🟢 Feb 2: SIGGRAPH 2027 Art Gallery, no submission fee
 🟢 Feb 23: SIGGRAPH 2027 Immersive Pavilion and Real-Time Live!
+🧡 Open all year: Tanit XR, volunteer with us from anywhere
 
 ⏰ Also open
 Jan 18: Raindance Immersive, regular deadline
 Jan 25: Learn AR with SPECS, USD 2,500 in prizes
 Jan 31: SXSW London XR, late deadline
+
+Thank you all for subscribing and for sharing this newsletter with your communities! We grew a lot this year, and I'm excited to keep sharing more in 2027.
+
+This newsletter is part of the work Tanit XR is doing, and our 2026 recap is out 🎉 You can turn the objects in 3D! The link is in the comments.
 
 🔗 The opportunities page is updated every day, even between editions. The link is in the comments too.
 
