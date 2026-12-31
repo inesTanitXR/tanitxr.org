@@ -5300,6 +5300,15 @@ EVENTS = [
               "changed with each teller, what archaeology suggests about how Carthage began, and what "
               "her story means in Tunisia today. Our first online history session.",
      "past_links": [("The session page", "elissa.html")]},
+    {"date": "2027-01-06", "when": "Wednesday, January 6, 6pm ET",
+     "start": "2027-01-06T18:00:00-05:00", "end": "2027-01-06T19:00:00-05:00",
+     "online": True, "img": "vision-board-share.jpg", "announced": "2026-12-31",
+     "title": "Start the Year Strong, Together: a virtual vision board day",
+     "where": "Online",
+     "desc": "We all say we want to make a vision board, then the blank page makes it hard to start. "
+             "So we are making them together, on Zoom, with prompts to guide us and a space to share "
+             "our hopes for 2027. On paper or on a screen. Free, hosted with Florida Community Innovation.",
+     "links": [("Save my spot", "vision-board.html")]},
     {"date": "2026-10-27", "when": "Tuesday, October 27",
      "start": "2026-10-27", "end": "2026-10-27",
      "city": "Lexington", "region": "VA", "country": "US",
@@ -5785,6 +5794,8 @@ def walk_credit(m):
     game-ready file; where that maps to a real person we name them, and where it is only a
     username we say a volunteer rather than printing the username as if it were a name.
     """
+    if m.get("credit"):                         # living heritage: the scanners are known by name
+        return m["credit"]
     if m.get("made"):
         return f'Modelled by {m["by"]}' if m.get("by") else "Modelled by a Tanit XR volunteer"
     if m.get("cls"):
@@ -6035,6 +6046,28 @@ def build_walk():
     os.makedirs(out_dir, exist_ok=True)
     shipped, items, blocks = set(), [], ""
     rooms = [(l, sb, None, None) for l, sb, _ in WALK_ROOMS] + [("Other objects", "", None, None)]
+    # Living heritage: scans of things still made and used today (Sejnane pottery first). A room
+    # of its own after the archaeology, counted with the scans. Fails closed like the workshop
+    # scans: an item shows only once approved is explicitly true and its file is on disk.
+    lh_path = os.path.join(HERE, "ref", "living-heritage.json")
+    if os.path.exists(lh_path):
+        with open(lh_path) as f:
+            lh = json.load(f)
+        lh_per = {}
+        for c in lh.get("items", []):
+            if not c.get("approved", False) or c["slug"] not in on_disk:
+                continue
+            if os.path.getsize(os.path.join(models_dir, c["slug"] + ".glb")) > WALK_MAX_BYTES:
+                continue
+            g = lh.get("groups", {}).get(c.get("group"), {})
+            lh_per.setdefault(c.get("group"), []).append(
+                {"title": c["title"], "file_slug": c["slug"], "place": g.get("place") or "Living heritage",
+                 "site": "Living heritage", "href": "explore.html", "thumb": None,
+                 "credit": c.get("credit") or g.get("credit"), "hi": c.get("hi"), "text": c.get("text", ""),
+                 "sketchfab": f"https://sketchfab.com/models/{c['uid']}/embed" if c.get("uid") else None})
+        for gk, grp in lh_per.items():
+            g = lh.get("groups", {}).get(gk, {})
+            rooms.append((g.get("label") or "Living heritage", g.get("sub") or "", grp, None))
     # Gaussian splats: a capture kept as millions of soft points instead of a solid surface, so a
     # place keeps its light and its surroundings. Listed in ref/splats.json, files in media/splats
     # (.spz, .ply, .splat or .ksplat). Fails closed like every room fed by a list: shown only once
@@ -8992,6 +9025,220 @@ sponsor, Florida Community Innovation, a U.S. 501(c)(3), so they are tax-deducti
               "the founding myth of Carthage, what archaeology suggests, and why Elissa, Dido to Rome, "
               "still matters 3,000 years on.")
 
+# The vision board day with FCI. Caroline asked for a public RSVP on 31 Dec 2026. Ines: it is not
+# about our work, it is a guided group activity to start the year together; not to be called
+# "Our 2027 vision board"; the page should look like a vision board, with volunteer art on it.
+# The page is built only once "when" is filled in, so nothing goes live before Ines sets the
+# date. To look at it before then: VISION_PREVIEW=1 python3 build.py
+VISION = {
+    "when": "Wednesday 6 January",     # Ines, 31 Dec: the first Wednesday of the year, virtual
+    "time": "2027, 6pm ET",            # the Wednesday FCI meeting hour
+    "where": "Virtual",
+    "where_sub": "On Zoom, from anywhere.<br>The link comes by email",
+    "photo": "",           # Ines with a vision board she made, once she sends it (file in media/)
+}
+
+VISION_CSS = """<style>
+.vbd-hero{background:#f6ecd9;background-image:radial-gradient(rgba(120,84,50,.13) 1px,transparent 1.4px);background-size:22px 22px;
+  padding:150px 0 54px;overflow:hidden}
+.vbd-board{position:relative;max-width:1180px;margin:0 auto;padding:0 24px;min-height:560px;display:flex;align-items:center;justify-content:center}
+.vbd-mid{position:relative;z-index:2;text-align:center;max-width:540px;background:#fffdf8;padding:38px 34px 34px;border-radius:6px;
+  box-shadow:0 10px 30px rgba(74,53,43,.16);transform:rotate(-.6deg)}
+.vbd-mid::before{content:"";position:absolute;top:-14px;left:50%;width:120px;height:28px;margin-left:-60px;background:rgba(240,190,60,.72);transform:rotate(-2deg)}
+.vbd-mid h1{font-family:var(--serif);font-size:clamp(34px,4.6vw,54px);line-height:1.08;color:#2e2118;margin:8px 0 14px}
+.vbd-mid p{font-size:17px;line-height:1.55;color:#5b4a3c;margin:0 0 20px}
+.vbd-kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:#8a6200}
+.vbd-pin{position:absolute;z-index:1;margin:0;background:#fff;padding:10px 10px 12px;border-radius:3px;box-shadow:0 8px 22px rgba(74,53,43,.2)}
+.vbd-pin img{display:block;width:100%;height:auto}
+.vbd-pin::before{content:"";position:absolute;top:-11px;left:50%;width:74px;height:22px;margin-left:-37px;background:rgba(203,92,62,.55);transform:rotate(3deg)}
+.vbd-p1{left:2%;top:0;width:210px;transform:rotate(-7deg);background:#fde9dc}
+.vbd-p2{right:2%;top:10px;width:230px;transform:rotate(6deg);background:#efe6f7}
+.vbd-p2::before,.vbd-p4::before{background:rgba(120,90,170,.45)}
+.vbd-p3{left:5%;bottom:0;width:220px;transform:rotate(5deg);background:#fff}
+.vbd-p4{right:4%;bottom:6px;width:200px;transform:rotate(-6deg);background:#fff6d8}
+.vbd-p5{left:20%;top:38%;width:150px;transform:rotate(-3deg)}
+.vbd-word{position:absolute;z-index:1;font-family:var(--serif);color:#2e2118;background:#ffd95e;padding:7px 16px 8px;font-size:22px;
+  box-shadow:0 4px 12px rgba(74,53,43,.18)}
+.vbd-w1{left:20%;top:7%;transform:rotate(4deg)}
+.vbd-w2{right:21%;top:3%;transform:rotate(-5deg);background:#cb5c3e;color:#fff}
+.vbd-w3{right:20%;bottom:4%;transform:rotate(3deg);background:#fff;font-size:19px}
+.vbd-w4{left:23%;bottom:6%;transform:rotate(-4deg);background:#3d2a5c;color:#fff;font-size:19px}
+.vbd-credit{text-align:center;font-size:13px;color:#7a6756;margin:26px 0 0}
+.vbd-bring{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:8px}
+.vbd-way{background:#fff;border:1px solid rgba(74,53,43,.14);border-radius:14px;padding:20px 22px}
+.vbd-way h3{font-family:var(--serif);font-size:22px;margin:0 0 8px;color:#2e2118}
+.vbd-way p{margin:0;font-size:15.5px;line-height:1.55;color:#5b4a3c}
+@media(max-width:1020px){
+  .vbd-board{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 12px;min-height:0;align-items:center}
+  .vbd-mid{grid-column:1/-1;order:-1;margin:0 auto 18px}
+  .vbd-pin{position:relative;left:auto;right:auto;top:auto;bottom:auto;width:auto}
+  .vbd-p5,.vbd-word{display:none}
+}
+@media(max-width:560px){.vbd-hero{padding-top:120px}.vbd-mid{padding:30px 20px 26px}.vbd-pin{padding:6px 6px 8px}.vbd-pin::before{width:44px;margin-left:-22px;height:16px;top:-8px}
+  .vbd-bring{grid-template-columns:1fr}}
+</style>"""
+
+
+def build_vision_board():
+    """The vision board day with FCI: a guided group activity, nothing to do with the project's
+    work. Sign-ups go to their own "vision-board" tab of the submissions sheet, like the Elissa
+    session. No meeting link on the page: it is emailed to the list beforehand. All the CSS is
+    in the page and prefixed vbd-, so nothing here can touch the rest of the site."""
+    preview = bool(os.environ.get("VISION_PREVIEW"))
+    if not VISION["when"] and not preview:
+        return
+    when = VISION["when"] or "Date to be announced"
+    time_ = VISION["time"] or "January 2027"
+    give_form = DONATE_FORM_URL
+    sheet = FORM_SHEET
+    art = ALYSSA_ART
+    pins = "".join(
+        f'<figure class="vbd-pin vbd-p{n}"><img src="{img(f, 600)}" alt="{esc(alt)}" loading="lazy"></figure>'
+        for n, (f, alt) in enumerate(art, 1))
+    if VISION["photo"]:
+        pins += (f'<figure class="vbd-pin vbd-p5"><img src="{img(VISION["photo"], 600)}" '
+                 f'alt="Ines Said holding a vision board she made" loading="lazy"></figure>')
+    form = f"""
+<form id="vb-rsvp" class="nice" novalidate>
+<input type="hidden" name="_form" value="vision-board">
+<input type="hidden" name="_t" value=""><input type="hidden" name="_js" value="">
+<p class="hp" aria-hidden="true"><label>Leave this empty<input name="url" tabindex="-1" autocomplete="off"></label></p>
+<label for="vb-name">Your name <span>*</span></label>
+<input id="vb-name" name="name" required autocomplete="name">
+<label for="vb-email">Email address, where we send the link <span>*</span></label>
+<input id="vb-email" name="email" type="email" required autocomplete="email">
+<label for="vb-heard">How did you hear about this workshop?</label>
+<input id="vb-heard" name="heard_via" placeholder="Optional">
+<label for="vb-how">How will you make yours?</label>
+<select id="vb-how" name="making">
+<option value="">Not sure yet</option>
+<option value="paper">On paper, with scissors and glue</option>
+<option value="screen">On my iPad or computer</option>
+</select>
+<label for="vb-q">One thing you hope 2027 brings</label>
+<textarea id="vb-q" name="hope" rows="2" placeholder="Optional"></textarea>
+<label class="fcheck"><input type="checkbox" name="updates" value="yes"> I would like to receive updates from Tanit XR</label>
+<button type="submit" class="btn btn-gold">Save my spot</button>
+<p id="vb-said" class="fm-err" hidden role="status"></p>
+<div id="vb-give" hidden style="margin-top:16px;padding:18px 20px;border-radius:14px;background:var(--cloud)">
+<p style="margin:0 0 12px">While you are here: this workshop is free, like everything Tanit XR makes. Everyone on the
+team is a volunteer, so a gift goes straight to preserving Tunisia’s heritage. Donations go through our fiscal sponsor,
+Florida Community Innovation, a U.S. 501(c)(3), so they are tax-deductible. Even $10 helps.</p>
+<a class="btn btn-gold" href="{give_form}" target="_blank" rel="noopener" onclick="window.tx&&tx('vision_donate_after_signup')">Make a tax-deductible gift</a>
+</div>
+<noscript><p class="fhint">This form needs JavaScript. Please email
+<a href="mailto:info@tanitxr.org?subject=Vision%20board%20workshop">info@tanitxr.org</a> to save your spot.</p></noscript>
+</form>
+<script>
+(function(){{
+  var f = document.getElementById('vb-rsvp'), said = document.getElementById('vb-said');
+  if (!f) return;
+  var SHEET = {sheet!r};
+  var opened = Date.now();
+  // these three messages live in the script, which the page translation never touches
+  var W = ({{
+    fr: {{sending: 'Envoi…', saved: 'Place réservée',
+          thanks: 'Merci, votre place est réservée ! Nous vous enverrons par e-mail le lien pour rejoindre la séance avant l’atelier.'}},
+    ar: {{sending: 'جارٍ الإرسال…', saved: 'تم حجز مكانك',
+          thanks: 'شكرًا لك، أنت على القائمة! سنرسل إليك رابط الانضمام عبر البريد الإلكتروني قبل الورشة.'}}
+  }})[(document.documentElement.lang || 'en').slice(0, 2)] || {{sending: 'Sending...', saved: 'Spot saved',
+    thanks: 'Thank you, you are on the list! We will email you the link to join before the workshop.'}};
+  f.addEventListener('submit', function(e){{
+    e.preventDefault();
+    if (!f.reportValidity()) return;
+    // the sheet drops anything that looks automated; these two say a person sat on the page
+    f.querySelector('[name=_t]').value = String(Date.now() - opened);
+    f.querySelector('[name=_js]').value = String(Date.now()).split('').reverse().join('').slice(0, 8);
+    var btn = f.querySelector('button[type=submit]');
+    btn.disabled = true; btn.textContent = W.sending;
+    var body = new URLSearchParams(new FormData(f));
+    var sent = false;
+    try {{ sent = navigator.sendBeacon(SHEET, body); }} catch (err) {{ sent = false; }}
+    if (!sent) {{ try {{ fetch(SHEET, {{method:'POST', body: body, mode:'no-cors', keepalive:true}}); }} catch (err) {{}} }}
+    f.querySelectorAll('input,textarea,select').forEach(function(el){{ el.disabled = true; }});
+    btn.textContent = W.saved;
+    said.hidden = false;
+    said.textContent = W.thanks;
+    var give = document.getElementById('vb-give');
+    if (give) give.hidden = false;
+    // bring the thank-you and the gift box into view, gently, without jumping past them
+    var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var top = said.getBoundingClientRect().top + window.scrollY - 96;  // clear the sticky header
+    try {{ window.scrollTo({{top: top, behavior: still ? 'instant' : 'smooth'}}); }} catch (err) {{ window.scrollTo(0, top); }}
+    if (window.tx) tx('vision_rsvp');
+  }});
+}})();
+</script>
+<p class="fhint">The event is virtual and free. The link to join comes by email before it starts.
+Questions: <a href="mailto:info@tanitxr.org">info@tanitxr.org</a>.</p>"""
+    body = f"""{VISION_CSS}
+<section class="vbd-hero">
+<div class="vbd-board">
+{pins}
+<span class="vbd-word vbd-w1">2027</span>
+<span class="vbd-word vbd-w2">together</span>
+<span class="vbd-word vbd-w3">dream big</span>
+<span class="vbd-word vbd-w4">make it real</span>
+<div class="vbd-mid">
+<div class="vbd-kicker">A virtual vision board day with Tanit XR and FCI</div>
+<h1>Start the Year Strong, Together</h1>
+<p>We all say we want to make a vision board. Then we sit in front of a blank page and it is hard to start. So let’s make them together, online, on Wednesday 6 January!</p>
+<a class="btn btn-gold" href="#vb-rsvp">Save my spot</a>
+</div>
+</div>
+<p class="vbd-credit">Illustrations: <a href="team/alyssa-george.html">Alyssa George</a>, Tanit XR volunteer</p>
+</section>
+
+<section class="pad" style="padding-top:38px"><div class="wrap">
+<div class="dcv-facts">
+<div class="dcv-fact"><small>When</small><b>{when}</b><span>{time_}</span></div>
+<div class="dcv-fact"><small>Where</small><b>{VISION["where"]}</b><span>{VISION["where_sub"]}</span></div>
+<div class="dcv-fact"><small>For</small><b>Everyone</b><span>Volunteers, friends<br>and anyone curious</span></div>
+<div class="dcv-fact"><small>Cost</small><b>Free</b><span>Hosted by Tanit XR and<br>Florida Community Innovation</span></div>
+</div>
+<div class="dcv-grid">
+<div>
+<div class="eyebrow">No more blank page</div>
+<h2 class="sec-title" style="margin-bottom:10px">The vision board you keep meaning to make</h2>
+<p class="sec-sub" style="margin:0 0 14px">We all say we want to make a vision board. But sometimes it is daunting when you sit in front of a blank page, and it is hard to start. That is what this event is for.</p>
+<p class="sec-sub" style="margin:0 0 14px">We will have prompts to create our boards together, and a space to share our hopes and desires for 2027. Sharing is always optional.</p>
+<p class="sec-sub" style="margin:0 0 14px">And maybe you will find an accountability buddy!</p>
+<p class="sec-sub" style="margin:0 0 20px">The event is virtual: we meet on Zoom, so you can join from anywhere. This is not a work meeting, and you do not need to be a volunteer or an artist.</p>
+<div class="eyebrow">Two ways to make yours</div>
+<div class="vbd-bring">
+<div class="vbd-way"><h3>On paper</h3><p>Bring old magazines or pictures you printed, scissors, glue, and a board or a big sheet of paper.</p></div>
+<div class="vbd-way"><h3>On a screen</h3><p>Join with only your iPad or your computer and build your board there.</p></div>
+</div>
+</div>
+<div>
+<div class="eyebrow">Save my spot</div>
+{form}
+</div>
+</div>
+</div></section>
+
+<section class="pad dcv-band"><div class="wrap">
+<div class="center"><div class="eyebrow">How it goes</div><h2 class="sec-title">Three simple steps</h2></div>
+<div class="dcv-cards">
+<div class="dcv-card"><div class="dcv-n">1</div><h3>Settle in</h3>
+<p>We start with prompts, so nobody has to face a blank page alone.</p></div>
+<div class="dcv-card"><div class="dcv-n">2</div><h3>Create together</h3>
+<p>Everyone makes their board at the same time, on paper or on a screen, one prompt after another.</p></div>
+<div class="dcv-card"><div class="dcv-n">3</div><h3>Share, if you want</h3>
+<p>A space to share your hopes and desires for 2027, and maybe leave with an accountability buddy.</p></div>
+</div>
+</div></section>
+
+<section class="pad"><div class="wrap center" style="max-width:760px">
+<p class="sec-sub" style="margin:0 auto 18px">Hosted by Tanit XR, a nonprofit organization working to digitally
+preserve Tunisia’s heritage, together with its fiscal sponsor, Florida Community Innovation (FCI).</p>
+<p><a class="btn btn-gold" href="#vb-rsvp">Save my spot</a> &nbsp; <a class="btn btn-line" href="volunteer.html">Volunteer with us</a></p>
+</div></section>"""
+    page("vision-board.html", "Start the Year Strong, Together", body,
+         active="community.html", share_img="vision-board-share.jpg",
+         desc="A free virtual vision board day with Tanit XR and Florida Community Innovation: a guided group "
+              "session with prompts to get past the blank page, on paper or on a screen, and a space to share your hopes for 2027.")
+
 
 def build_about():
     """Laura, Oct 2026: impact, purpose, the goddess and the founder's story, in that order,
@@ -11315,6 +11562,7 @@ def main():
         build_immersegt()
         build_dc_evening()
         build_elissa_talk()
+        build_vision_board()
         build_about()
         build_contact()
         build_drop()
