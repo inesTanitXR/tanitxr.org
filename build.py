@@ -4731,6 +4731,17 @@ and workshops, and better equipment. Here is what a donation does:</p>
 
 
 
+def _home_pill():
+    """The pill above the home headline: the next event while one is coming, else Our 2026."""
+    e = next_event()
+    if e and e.get("links"):
+        d = _dt.date.fromisoformat(e["date"])
+        return (f'<a class="hm26-pill" href="{e["links"][0][1]}" onclick="window.tx&amp;&amp;tx(\'home_click/next-event-pill\')">'
+                f'<b>{d.strftime("%b")} {d.day}</b> {esc(e["title"].split(":")[0])}, {esc(e["where"]).lower()} and free &rarr;</a>')
+    return ('<a class="hm26-pill" href="year-2026.html" onclick="window.tx&amp;&amp;tx(\'home_click/our-2026-pill\')">'
+            '<b>New</b> Our 2026, the year in review &rarr;</a>')
+
+
 def build_home():
     pillars = [
         ("archive.png", "Scan &amp; Preserve",
@@ -4804,7 +4815,7 @@ def build_home():
     body = f"""
 <div class="hero hm-hero"><video class="hm-herovid" poster="{img("home-hero-poster.jpg", 1600)}" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="{vid("home-hero-tall.mp4")}" type="video/mp4" media="(max-width:820px) and (orientation:portrait)"><source src="{vid("home-hero-wide.mp4")}" type="video/mp4"></video><div class="hm-heroscrim"></div>
 <div class="in">
-<a class="hm26-pill" href="year-2026.html" onclick="window.tx&amp;&amp;tx('home_click/our-2026-pill')"><b>New</b> Our 2026, the year in review &rarr;</a>
+{_home_pill()}
 <h1>Heritage at Risk.<br>Technology at Hand.</h1>
 <p>The world’s archaeological sites are vanishing faster than they can be protected. Climate change brings floods,
 storms and heat that accelerate erosion. Without urgent action, pieces of world history could disappear. With every
@@ -4815,6 +4826,7 @@ schools, museums and future generations.</p>
 <span class="hm-herocredit">Our volunteers in Carthage, summer 2026. Filmed by Melek Said.</span>
 </div></div>
 
+{home_events()}
 <section class="hm26-band"><div class="wrap hm26-in">
 <a class="hm26-pic" href="year-2026.html" onclick="window.tx&amp;&amp;tx('home_click/our-2026-picture')"><img src="{img({"fr": "y26-share-card-fr.jpg", "ar": "y26-share-card-ar.jpg"}.get(LANG, "y26-share-card.jpg"), 1200)}" alt="Our 2026" loading="lazy"></a>
 <div class="hm26-txt">
@@ -4872,7 +4884,6 @@ open archive of Tunisia’s heritage, which we hope will be a model for other un
 </div></section>
 
 {reels_block()}
-{events_block(cloud=True)}
 <section class="pad collection-band"><div class="wrap">
 <div class="cb-grid">
 <div>
@@ -5308,6 +5319,7 @@ EVENTS = [
      "desc": "We all say we want to make a vision board, then the blank page makes it hard to start. "
              "So we are making them together, on Zoom, with prompts to guide us and a space to share "
              "our hopes for 2027. On paper or on a screen. Free, hosted with Florida Community Innovation.",
+     "blurb": "Make your vision board with us, live on Zoom. Everyone is welcome.",
      "links": [("Save my spot", "vision-board.html")]},
     {"date": "2026-10-27", "when": "Tuesday, October 27",
      "start": "2026-10-27", "end": "2026-10-27",
@@ -5566,6 +5578,118 @@ def event_jsonld():
                        "validFrom": e.get("announced", e["date"]), "url": offer_url},
         })
     return out
+
+
+def next_event():
+    """The soonest event that has not happened yet, or None."""
+    today = _dt.date.today().isoformat()
+    live = sorted([e for e in EVENTS if e["date"] >= today], key=lambda e: e["date"])
+    return live[0] if live else None
+
+
+def home_events():
+    """Home page, right under the hero (Ines, 31 Dec 2026: upcoming and recent events should be
+    clear to someone visiting). The next event as a big card with its picture and button, and
+    beside it the last three we did, each with its link. With nothing coming up, only the
+    recent ones show. All classes are hme-, kept in this block."""
+    today = _dt.date.today().isoformat()
+    live = sorted([e for e in EVENTS if e["date"] >= today], key=lambda e: e["date"])
+    gone = sorted([e for e in EVENTS if e["date"] < today], key=lambda e: e["date"], reverse=True)[:3]
+    if not live and not gone:
+        return ""
+    up = ""
+    for e in live[:2]:
+        d = _dt.date.fromisoformat(e["date"])
+        t, u = e["links"][0] if e.get("links") else ("See the event", "events.html")
+        ext = ' target="_blank" rel="noopener"' if u.startswith("http") else ""
+        up += f"""<a class="hme-next" href="{u}"{ext} onclick="window.tx&amp;&amp;tx('home_click/next-event')">
+<img src="{img(e["img"], 1000)}" alt="" loading="lazy">
+<div class="hme-nb"><div class="hme-when"><b>{d.strftime('%b')} {d.day}</b> {esc(e["when"])} &nbsp;·&nbsp; {esc(e["where"])}</div>
+<h3>{esc(e["title"])}</h3>
+<span class="btn btn-gold">{esc(t)}</span></div></a>"""
+    rows = ""
+    for e in gone:
+        d = _dt.date.fromisoformat(e["date"])
+        t, u = (e.get("past_links") or e.get("links") or [("See the event", "events.html")])[0]
+        ext = ' target="_blank" rel="noopener"' if u.startswith("http") else ""
+        rows += (f'<a class="hme-past" href="{u}"{ext}><img src="{img(e["img"], 400)}" alt="" loading="lazy">'
+                 f'<span><small>{d.strftime("%b")} {d.day}, {d.year}</small><b>{esc(e["title"])}</b></span></a>')
+    return f"""<style>
+.hme-sec{{background:#fdf8f0;padding:54px 0}}
+.hme-grid{{display:grid;grid-template-columns:{'1.25fr 1fr' if up and rows else '1fr'};gap:36px;align-items:start;margin-top:26px}}
+.hme-col h4{{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#8a6200;margin:0 0 12px;font-weight:700}}
+.hme-next{{display:block;background:#fff;border:1px solid rgba(74,53,43,.14);border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;
+  box-shadow:0 10px 28px rgba(74,53,43,.1);transition:transform .2s;margin-bottom:16px}}
+.hme-next:hover{{transform:translateY(-3px)}}
+.hme-next img{{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover}}
+.hme-nb{{padding:18px 22px 22px}}
+.hme-when{{font-size:14px;color:#6d5a49;margin-bottom:6px}}
+.hme-when b{{background:#ffcd05;color:#111;border-radius:999px;padding:3px 11px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-inline-end:6px}}
+.hme-nb h3{{font-family:var(--serif);font-weight:400;font-size:25px;line-height:1.2;margin:0 0 14px;color:#2e2118}}
+.hme-past{{display:grid;grid-template-columns:84px 1fr;gap:14px;align-items:center;padding:10px;border-radius:12px;text-decoration:none;color:inherit;
+  background:#fff;border:1px solid rgba(74,53,43,.12);margin-bottom:10px}}
+.hme-past:hover{{border-color:#c9a227}}
+.hme-past img{{width:84px;height:64px;object-fit:cover;border-radius:8px;display:block}}
+.hme-past small{{display:block;font-size:12.5px;color:#7a6756;margin-bottom:2px}}
+.hme-past b{{font-weight:500;font-size:15.5px;line-height:1.3;color:#2e2118}}
+.hme-all{{font-size:14.5px}}
+@media(max-width:820px){{.hme-sec{{padding:36px 0}}.hme-grid{{grid-template-columns:1fr;gap:26px}}.hme-nb h3{{font-size:22px}}}}
+</style>
+<section class="hme-sec" id="events"><div class="wrap">
+<div class="center"><div class="eyebrow">Events</div>
+<h2 class="sec-title">{'Join us' if up else 'Where we have been'}</h2></div>
+<div class="hme-grid">
+{f'<div class="hme-col"><h4>Coming up</h4>{up}</div>' if up else ''}
+{f'<div class="hme-col"><h4>Recently</h4>{rows}<a class="hme-all" href="events.html">All events &rarr;</a></div>' if rows else ''}
+</div>
+</div></section>"""
+
+
+def event_corner():
+    """A small invitation to the next event, for the busiest page (the opportunities board, about
+    as many visits as the home page). Bottom corner, slides in after a few seconds, closes with
+    one tap and stays closed for that visitor, and removes itself once the event has started.
+    Nothing shows when no event is coming up. Classes and ids are evc-, kept in this block."""
+    e = next_event()
+    if not e or not e.get("links"):
+        return ""
+    d = _dt.date.fromisoformat(e["date"])
+    t, u = e["links"][0]
+    key = "evc-" + e["date"]
+    title = e["title"].split(":")[0]
+    return f"""<style>
+#evc{{position:fixed;inset-inline-end:22px;bottom:22px;z-index:50;width:310px;max-width:calc(100vw - 28px);background:#fffdf8;border:1px solid rgba(74,53,43,.18);
+  border-radius:14px;box-shadow:0 14px 38px rgba(28,20,14,.22);padding:16px 18px 16px;transform:translateY(20px);opacity:0;pointer-events:none;
+  transition:transform .35s,opacity .35s}}
+#evc.evc-on{{transform:none;opacity:1;pointer-events:auto}}
+#evc .evc-tag{{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#8a6200;margin:0 22px 6px 0}}
+#evc .evc-t{{font-family:var(--serif);font-size:20px;line-height:1.2;color:#2e2118;margin:0 0 6px}}
+#evc p{{font-size:14px;line-height:1.45;color:#5b4a3c;margin:0 0 12px}}
+#evc .evc-go{{display:inline-block;background:#ffcd05;color:#111;font-weight:700;font-size:14px;padding:8px 16px;border-radius:6px;text-decoration:none}}
+#evc .evc-x{{position:absolute;top:8px;inset-inline-end:8px;width:30px;height:30px;border:0;background:none;font-size:20px;line-height:1;color:#7a6756;cursor:pointer;border-radius:50%}}
+#evc .evc-x:hover{{background:rgba(74,53,43,.08)}}
+@media(max-width:560px){{#evc{{inset-inline:10px;bottom:10px;width:auto;max-width:none;padding:12px 14px}}#evc p{{display:none}}#evc .evc-t{{font-size:17px;margin-bottom:10px}}}}
+@media(prefers-reduced-motion:reduce){{#evc{{transition:none}}}}
+</style>
+<aside id="evc" aria-label="Upcoming event" data-start="{e.get("start", e["date"])}" data-key="{key}">
+<button class="evc-x" type="button" aria-label="Close">&times;</button>
+<div class="evc-tag">{d.strftime('%b')} {d.day} &nbsp;·&nbsp; {esc(e["where"])} &nbsp;·&nbsp; Free</div>
+<div class="evc-t">{esc(title)}</div>
+<p>{esc(e.get("blurb") or e["desc"].split(". ")[0] + ".")}</p>
+<a class="evc-go" href="{u}" onclick="window.tx&amp;&amp;tx('board_click/next-event')">{esc(t)} &rarr;</a>
+</aside>
+<script>
+(function(){{
+  var b=document.getElementById('evc'); if(!b) return;
+  var gone=false; try{{gone=localStorage.getItem(b.dataset.key)==='x';}}catch(e){{}}
+  if(gone||Date.now()>new Date(b.dataset.start).getTime()){{b.remove();return;}}
+  setTimeout(function(){{b.classList.add('evc-on');}},4000);
+  b.querySelector('.evc-x').addEventListener('click',function(){{
+    b.classList.remove('evc-on'); try{{localStorage.setItem(b.dataset.key,'x');}}catch(e){{}}
+    setTimeout(function(){{b.remove();}},400);
+  }});
+}})();
+</script>"""
 
 
 def events_block(heading="Coming up", cloud=False):
@@ -7755,6 +7879,7 @@ if(RX){{
   fetch(RX+'/stats').then(r=>r.json()).then(s=>{{STATS=s&&typeof s==='object'?s:{{}};render();}}).catch(()=>{{}});
 }}
 </script>"""
+    body += event_corner()
     page("opportunities.html", "Art, XR & Impact Opportunities", body, active="opportunities.html",
          jsonld=opp_jsonld,
          desc="A free curated board of grants, residencies, fellowships, open calls and events for artists, "

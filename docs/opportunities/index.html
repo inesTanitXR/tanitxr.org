@@ -393,6 +393,38 @@ if(RX){
   track('view','board');
   fetch(RX+'/stats').then(r=>r.json()).then(s=>{STATS=s&&typeof s==='object'?s:{};render();}).catch(()=>{});
 }
+</script><style>
+#evc{position:fixed;inset-inline-end:22px;bottom:22px;z-index:50;width:310px;max-width:calc(100vw - 28px);background:#fffdf8;border:1px solid rgba(74,53,43,.18);
+  border-radius:14px;box-shadow:0 14px 38px rgba(28,20,14,.22);padding:16px 18px 16px;transform:translateY(20px);opacity:0;pointer-events:none;
+  transition:transform .35s,opacity .35s}
+#evc.evc-on{transform:none;opacity:1;pointer-events:auto}
+#evc .evc-tag{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#8a6200;margin:0 22px 6px 0}
+#evc .evc-t{font-family:var(--serif);font-size:20px;line-height:1.2;color:#2e2118;margin:0 0 6px}
+#evc p{font-size:14px;line-height:1.45;color:#5b4a3c;margin:0 0 12px}
+#evc .evc-go{display:inline-block;background:#ffcd05;color:#111;font-weight:700;font-size:14px;padding:8px 16px;border-radius:6px;text-decoration:none}
+#evc .evc-x{position:absolute;top:8px;inset-inline-end:8px;width:30px;height:30px;border:0;background:none;font-size:20px;line-height:1;color:#7a6756;cursor:pointer;border-radius:50%}
+#evc .evc-x:hover{background:rgba(74,53,43,.08)}
+@media(max-width:560px){#evc{inset-inline:10px;bottom:10px;width:auto;max-width:none;padding:12px 14px}#evc p{display:none}#evc .evc-t{font-size:17px;margin-bottom:10px}}
+@media(prefers-reduced-motion:reduce){#evc{transition:none}}
+</style>
+<aside id="evc" aria-label="Upcoming event" data-start="2027-01-06T18:00:00-05:00" data-key="evc-2027-01-06">
+<button class="evc-x" type="button" aria-label="Close">&times;</button>
+<div class="evc-tag">Jan 6 &nbsp;·&nbsp; Online &nbsp;·&nbsp; Free</div>
+<div class="evc-t">Start the Year Strong, Together</div>
+<p>Make your vision board with us, live on Zoom. Everyone is welcome.</p>
+<a class="evc-go" href="../vision-board/" onclick="window.tx&amp;&amp;tx('board_click/next-event')">Save my spot &rarr;</a>
+</aside>
+<script>
+(function(){
+  var b=document.getElementById('evc'); if(!b) return;
+  var gone=false; try{gone=localStorage.getItem(b.dataset.key)==='x';}catch(e){}
+  if(gone||Date.now()>new Date(b.dataset.start).getTime()){b.remove();return;}
+  setTimeout(function(){b.classList.add('evc-on');},4000);
+  b.querySelector('.evc-x').addEventListener('click',function(){
+    b.classList.remove('evc-on'); try{localStorage.setItem(b.dataset.key,'x');}catch(e){}
+    setTimeout(function(){b.remove();},400);
+  });
+})();
 </script>
 
 
