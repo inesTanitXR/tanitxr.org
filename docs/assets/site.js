@@ -384,7 +384,12 @@ const PAGE_OPENED = Date.now();
   // what she has to say here, in order of how much it has been earned. Thanks come before
   // the ask, and "a few of these" has to be true when she says it
   let pick = 'hello';
-  if (lines.ask && st.pages >= 5 && st.praised && !st.asked && Date.now() - asked() > MONTH) pick = 'ask';
+  // an event coming up beats everything else, once per visit, until it starts; closing her
+  // by hand on it means not hearing about that event again
+  const EKEY = 'tanitxr.nura.event.' + (box.dataset.event || '');
+  let evOff = false; try { evOff = localStorage.getItem(EKEY) === 'x'; } catch (e) { /* private mode */ }
+  if (lines.event && !st.evt && !evOff && Date.now() < new Date(box.dataset.eventStart).getTime()) pick = 'event';
+  else if (lines.ask && st.pages >= 5 && st.praised && !st.asked && Date.now() - asked() > MONTH) pick = 'ask';
   else if (lines.praise && st.pages >= 3 && !st.praised) pick = 'praise';
 
   // each page has a few things she could say. Pick one she has not already used this visit,
@@ -429,16 +434,18 @@ const PAGE_OPENED = Date.now();
     const s2 = sess();
     if (pick === 'ask') { s2.asked = 1; noteAsk(); }
     if (pick === 'praise') s2.praised = 1;
+    if (pick === 'event') s2.evt = 1;
     s2.said = (Array.isArray(s2.said) ? s2.said : []).concat([line.t]).slice(-12);
     keep(s2);
     if (window.tx) tx('nura_said', { ask: pick });
-    setTimeout(() => { if (open) shut(false); }, pick === 'ask' ? 20000 : 14000);
+    setTimeout(() => { if (open) shut(false); }, pick === 'ask' || pick === 'event' ? 20000 : 14000);
   }
   function shut(byHand) {
     open = false;
     box.classList.remove('say');
     setTimeout(() => { say.hidden = true; }, 400);
     if (byHand) {
+      if (pick === 'event') { try { localStorage.setItem(EKEY, 'x'); } catch (e) { /* private mode */ } }
       const s2 = sess();
       s2.shut = (s2.shut || 0) + 1;
       if (s2.shut >= 2) { s2.hushed = 1; box.hidden = true; }

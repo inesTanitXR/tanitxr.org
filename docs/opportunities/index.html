@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&family=Roboto+Slab:wght@400;500&display=swap" rel="stylesheet">
 <link rel="apple-touch-icon" href="../assets/img/cropped-tanitxr-logo-red-vertical-180.png">
-<link rel="stylesheet" href="../assets/style.css?v=9feb7695">
+<link rel="stylesheet" href="../assets/style.css?v=262364db">
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"}}</script>
 </head>
 <body>
@@ -393,42 +393,10 @@ if(RX){
   track('view','board');
   fetch(RX+'/stats').then(r=>r.json()).then(s=>{STATS=s&&typeof s==='object'?s:{};render();}).catch(()=>{});
 }
-</script><style>
-#evc{position:fixed;inset-inline-end:22px;bottom:22px;z-index:50;width:310px;max-width:calc(100vw - 28px);background:#fffdf8;border:1px solid rgba(74,53,43,.18);
-  border-radius:14px;box-shadow:0 14px 38px rgba(28,20,14,.22);padding:16px 18px 16px;transform:translateY(20px);opacity:0;pointer-events:none;
-  transition:transform .35s,opacity .35s}
-#evc.evc-on{transform:none;opacity:1;pointer-events:auto}
-#evc .evc-tag{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#8a6200;margin:0 22px 6px 0}
-#evc .evc-t{font-family:var(--serif);font-size:20px;line-height:1.2;color:#2e2118;margin:0 0 6px}
-#evc p{font-size:14px;line-height:1.45;color:#5b4a3c;margin:0 0 12px}
-#evc .evc-go{display:inline-block;background:#ffcd05;color:#111;font-weight:700;font-size:14px;padding:8px 16px;border-radius:6px;text-decoration:none}
-#evc .evc-x{position:absolute;top:8px;inset-inline-end:8px;width:30px;height:30px;border:0;background:none;font-size:20px;line-height:1;color:#7a6756;cursor:pointer;border-radius:50%}
-#evc .evc-x:hover{background:rgba(74,53,43,.08)}
-@media(max-width:560px){#evc{inset-inline:10px;bottom:10px;width:auto;max-width:none;padding:12px 14px}#evc p{display:none}#evc .evc-t{font-size:17px;margin-bottom:10px}}
-@media(prefers-reduced-motion:reduce){#evc{transition:none}}
-</style>
-<aside id="evc" aria-label="Upcoming event" data-start="2027-01-06T18:00:00-05:00" data-key="evc-2027-01-06">
-<button class="evc-x" type="button" aria-label="Close">&times;</button>
-<div class="evc-tag">Jan 6 &nbsp;·&nbsp; Online &nbsp;·&nbsp; Free</div>
-<div class="evc-t">Start the Year Strong, Together</div>
-<p>Make your vision board with us, live on Zoom. Everyone is welcome.</p>
-<a class="evc-go" href="../vision-board/" onclick="window.tx&amp;&amp;tx('board_click/next-event')">Save my spot &rarr;</a>
-</aside>
-<script>
-(function(){
-  var b=document.getElementById('evc'); if(!b) return;
-  var gone=false; try{gone=localStorage.getItem(b.dataset.key)==='x';}catch(e){}
-  if(gone||Date.now()>new Date(b.dataset.start).getTime()){b.remove();return;}
-  setTimeout(function(){b.classList.add('evc-on');},4000);
-  b.querySelector('.evc-x').addEventListener('click',function(){
-    b.classList.remove('evc-on'); try{localStorage.setItem(b.dataset.key,'x');}catch(e){}
-    setTimeout(function(){b.remove();},400);
-  });
-})();
 </script>
 
 
-<div id="nura" hidden data-lines="{&quot;hello&quot;: [{&quot;t&quot;: &quot;You came for the board. We are Tanit XR: volunteers scanning Tunisian heritage before it goes, and giving it away free.&quot;, &quot;cta&quot;: [&quot;See what we do&quot;, &quot;/explore/&quot;]}, {&quot;t&quot;: &quot;This board is free, and so is everything else we make. We are a nonprofit run by volunteers.&quot;, &quot;cta&quot;: [&quot;Who we are&quot;, &quot;/about/&quot;]}, {&quot;t&quot;: &quot;While you are here: we scan heritage in 3D and put all of it online for anyone.&quot;, &quot;cta&quot;: [&quot;Have a look&quot;, &quot;/archive/&quot;]}], &quot;praise&quot;: [{&quot;t&quot;: &quot;You have been through a few of these now. Thank you for looking properly.&quot;, &quot;cta&quot;: [&quot;There is more in the Collection&quot;, &quot;/explore/&quot;]}, {&quot;t&quot;: &quot;Most people leave before this. You did not.&quot;, &quot;cta&quot;: [&quot;Let me show you the rest&quot;, &quot;/explore/&quot;]}], &quot;ask&quot;: [{&quot;t&quot;: &quot;None of this sits behind a paywall, and it never will. A small gift keeps the scanning going.&quot;, &quot;cta&quot;: [&quot;Donate&quot;, &quot;/support.html&quot;]}, {&quot;t&quot;: &quot;Everyone who made this is a volunteer. What money there is goes on scanning, not on us.&quot;, &quot;cta&quot;: [&quot;Chip in&quot;, &quot;/support.html&quot;]}, {&quot;t&quot;: &quot;If you have got something out of this, that is what a donation is for.&quot;, &quot;cta&quot;: [&quot;Give something&quot;, &quot;/support.html&quot;]}]}">
+<div id="nura" hidden data-lines="{&quot;hello&quot;: [{&quot;t&quot;: &quot;You came for the board. We are Tanit XR: volunteers scanning Tunisian heritage before it goes, and giving it away free.&quot;, &quot;cta&quot;: [&quot;See what we do&quot;, &quot;/explore/&quot;]}, {&quot;t&quot;: &quot;This board is free, and so is everything else we make. We are a nonprofit run by volunteers.&quot;, &quot;cta&quot;: [&quot;Who we are&quot;, &quot;/about/&quot;]}, {&quot;t&quot;: &quot;While you are here: we scan heritage in 3D and put all of it online for anyone.&quot;, &quot;cta&quot;: [&quot;Have a look&quot;, &quot;/archive/&quot;]}], &quot;praise&quot;: [{&quot;t&quot;: &quot;You have been through a few of these now. Thank you for looking properly.&quot;, &quot;cta&quot;: [&quot;There is more in the Collection&quot;, &quot;/explore/&quot;]}, {&quot;t&quot;: &quot;Most people leave before this. You did not.&quot;, &quot;cta&quot;: [&quot;Let me show you the rest&quot;, &quot;/explore/&quot;]}], &quot;ask&quot;: [{&quot;t&quot;: &quot;None of this sits behind a paywall, and it never will. A small gift keeps the scanning going.&quot;, &quot;cta&quot;: [&quot;Donate&quot;, &quot;/support.html&quot;]}, {&quot;t&quot;: &quot;Everyone who made this is a volunteer. What money there is goes on scanning, not on us.&quot;, &quot;cta&quot;: [&quot;Chip in&quot;, &quot;/support.html&quot;]}, {&quot;t&quot;: &quot;If you have got something out of this, that is what a donation is for.&quot;, &quot;cta&quot;: [&quot;Give something&quot;, &quot;/support.html&quot;]}], &quot;event&quot;: [{&quot;t&quot;: &quot;We are making vision boards together on January 6, live on Zoom. It is free and everyone is welcome. Want to come?&quot;, &quot;cta&quot;: [&quot;Save my spot&quot;, &quot;/vision-board.html&quot;]}]}" data-event="2027-01-06" data-event-start="2027-01-06T18:00:00-05:00">
   <button id="nura-tab" type="button" aria-label="Nura has something to say">
     <img id="nura-face" src="../assets/img/nura-companion-258.webp" alt="" width="86" height="111" loading="lazy" decoding="async">
     <canvas id="nura-live" hidden></canvas>
@@ -476,7 +444,7 @@ public everywhere.</p>
 <span>© 2026 Tanit XR. All rights reserved.</span>
 <span><a href="../privacy/">Privacy Policy</a></span>
 </div></div></footer>
-<script src="../assets/site.js?v=9feb7695"></script>
+<script src="../assets/site.js?v=262364db"></script>
 <script data-goatcounter="https://tanitxr.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

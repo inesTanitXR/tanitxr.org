@@ -2432,7 +2432,12 @@ const PAGE_OPENED = Date.now();
   // what she has to say here, in order of how much it has been earned. Thanks come before
   // the ask, and "a few of these" has to be true when she says it
   let pick = 'hello';
-  if (lines.ask && st.pages >= 5 && st.praised && !st.asked && Date.now() - asked() > MONTH) pick = 'ask';
+  // an event coming up beats everything else, once per visit, until it starts; closing her
+  // by hand on it means not hearing about that event again
+  const EKEY = 'tanitxr.nura.event.' + (box.dataset.event || '');
+  let evOff = false; try { evOff = localStorage.getItem(EKEY) === 'x'; } catch (e) { /* private mode */ }
+  if (lines.event && !st.evt && !evOff && Date.now() < new Date(box.dataset.eventStart).getTime()) pick = 'event';
+  else if (lines.ask && st.pages >= 5 && st.praised && !st.asked && Date.now() - asked() > MONTH) pick = 'ask';
   else if (lines.praise && st.pages >= 3 && !st.praised) pick = 'praise';
 
   // each page has a few things she could say. Pick one she has not already used this visit,
@@ -2477,16 +2482,18 @@ const PAGE_OPENED = Date.now();
     const s2 = sess();
     if (pick === 'ask') { s2.asked = 1; noteAsk(); }
     if (pick === 'praise') s2.praised = 1;
+    if (pick === 'event') s2.evt = 1;
     s2.said = (Array.isArray(s2.said) ? s2.said : []).concat([line.t]).slice(-12);
     keep(s2);
     if (window.tx) tx('nura_said', { ask: pick });
-    setTimeout(() => { if (open) shut(false); }, pick === 'ask' ? 20000 : 14000);
+    setTimeout(() => { if (open) shut(false); }, pick === 'ask' || pick === 'event' ? 20000 : 14000);
   }
   function shut(byHand) {
     open = false;
     box.classList.remove('say');
     setTimeout(() => { say.hidden = true; }, 400);
     if (byHand) {
+      if (pick === 'event') { try { localStorage.setItem(EKEY, 'x'); } catch (e) { /* private mode */ } }
       const s2 = sess();
       s2.shut = (s2.shut || 0) + 1;
       if (s2.shut >= 2) { s2.hushed = 1; box.hidden = true; }
@@ -3557,10 +3564,18 @@ def nura_html(fname, nxt=None):
     # somebody is in the middle of filling in
     if kind != "support" and fname not in NURA_NO_ASK:
         lines["ask"] = some("ask")
+    # an event coming up: she mentions it once per visit, anywhere on the site except the
+    # event's own page and pages built around a form (Ines, 31 Dec 2026)
+    ev = next_event()
+    ev_attr = ""
+    if ev and ev.get("nura") and ev.get("links") and fname not in NURA_NO_ASK and fname != ev["links"][0][1]:
+        t, label = ev["nura"].get(LANG) or ev["nura"]["en"]
+        lines["event"] = [{"t": t, "cta": [label, root + ev["links"][0][1]]}]
+        ev_attr = f' data-event="{ev["date"]}" data-event-start="{ev.get("start", ev["date"])}"'
     blob = esc(json.dumps(lines, ensure_ascii=False))
     face = img("nura-companion.png", 258, as_jpeg=False)
     return f"""
-<div id="nura" hidden data-lines="{blob}">
+<div id="nura" hidden data-lines="{blob}"{ev_attr}>
   <button id="nura-tab" type="button" aria-label="{esc(L['tab'])}">
     <img id="nura-face" src="{face}" alt="" width="86" height="111" loading="lazy" decoding="async">
     <canvas id="nura-live" hidden></canvas>
@@ -4731,17 +4746,6 @@ and workshops, and better equipment. Here is what a donation does:</p>
 
 
 
-def _home_pill():
-    """The pill above the home headline: the next event while one is coming, else Our 2026."""
-    e = next_event()
-    if e and e.get("links"):
-        d = _dt.date.fromisoformat(e["date"])
-        return (f'<a class="hm26-pill" href="{e["links"][0][1]}" onclick="window.tx&amp;&amp;tx(\'home_click/next-event-pill\')">'
-                f'<b>{d.strftime("%b")} {d.day}</b> {esc(e["title"].split(":")[0])}, {esc(e["where"]).lower()} and free &rarr;</a>')
-    return ('<a class="hm26-pill" href="year-2026.html" onclick="window.tx&amp;&amp;tx(\'home_click/our-2026-pill\')">'
-            '<b>New</b> Our 2026, the year in review &rarr;</a>')
-
-
 def build_home():
     pillars = [
         ("archive.png", "Scan &amp; Preserve",
@@ -4815,7 +4819,7 @@ def build_home():
     body = f"""
 <div class="hero hm-hero"><video class="hm-herovid" poster="{img("home-hero-poster.jpg", 1600)}" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="{vid("home-hero-tall.mp4")}" type="video/mp4" media="(max-width:820px) and (orientation:portrait)"><source src="{vid("home-hero-wide.mp4")}" type="video/mp4"></video><div class="hm-heroscrim"></div>
 <div class="in">
-{_home_pill()}
+<a class="hm26-pill" href="year-2026.html" onclick="window.tx&amp;&amp;tx('home_click/our-2026-pill')"><b>New</b> Our 2026, the year in review &rarr;</a>
 <h1>Heritage at Risk.<br>Technology at Hand.</h1>
 <p>The world’s archaeological sites are vanishing faster than they can be protected. Climate change brings floods,
 storms and heat that accelerate erosion. Without urgent action, pieces of world history could disappear. With every
@@ -4826,7 +4830,6 @@ schools, museums and future generations.</p>
 <span class="hm-herocredit">Our volunteers in Carthage, summer 2026. Filmed by Melek Said.</span>
 </div></div>
 
-{home_events()}
 <section class="hm26-band"><div class="wrap hm26-in">
 <a class="hm26-pic" href="year-2026.html" onclick="window.tx&amp;&amp;tx('home_click/our-2026-picture')"><img src="{img({"fr": "y26-share-card-fr.jpg", "ar": "y26-share-card-ar.jpg"}.get(LANG, "y26-share-card.jpg"), 1200)}" alt="Our 2026" loading="lazy"></a>
 <div class="hm26-txt">
@@ -4884,6 +4887,7 @@ open archive of Tunisia’s heritage, which we hope will be a model for other un
 </div></section>
 
 {reels_block()}
+{events_block(cloud=True)}
 <section class="pad collection-band"><div class="wrap">
 <div class="cb-grid">
 <div>
@@ -5319,7 +5323,10 @@ EVENTS = [
      "desc": "We all say we want to make a vision board, then the blank page makes it hard to start. "
              "So we are making them together, on Zoom, with prompts to guide us and a space to share "
              "our hopes for 2027. On paper or on a screen. Free, hosted with Florida Community Innovation.",
-     "blurb": "Make your vision board with us, live on Zoom. Everyone is welcome.",
+     # what Nura says about it around the site, and her button
+     "nura": {"en": ("We are making vision boards together on January 6, live on Zoom. It is free and everyone is welcome. Want to come?", "Save my spot"),
+              "fr": ("Le 6 janvier, nous créons nos tableaux de visualisation ensemble, en direct sur Zoom. C’est gratuit et ouvert à tous. Vous venez ?", "Réserver ma place"),
+              "ar": ("في 6 يناير نصنع لوحات أحلامنا معًا، مباشرة على زوم. الحضور مجاني ومفتوح للجميع. هل تنضم إلينا؟", "احجز مكاني")},
      "links": [("Save my spot", "vision-board.html")]},
     {"date": "2026-10-27", "when": "Tuesday, October 27",
      "start": "2026-10-27", "end": "2026-10-27",
@@ -5585,83 +5592,6 @@ def next_event():
     today = _dt.date.today().isoformat()
     live = sorted([e for e in EVENTS if e["date"] >= today], key=lambda e: e["date"])
     return live[0] if live else None
-
-
-def home_events():
-    """Home page, right under the hero: the next event as one slim row (small picture, date,
-    title, button). Ines, 31 Dec 2026: the first version was way too big, and past events do
-    not belong here. Nothing shows when no event is coming up. Classes are hme-."""
-    e = next_event()
-    if not e:
-        return ""
-    d = _dt.date.fromisoformat(e["date"])
-    t, u = e["links"][0] if e.get("links") else ("See the event", "events.html")
-    ext = ' target="_blank" rel="noopener"' if u.startswith("http") else ""
-    return f"""<style>
-.hme-sec{{background:#fdf8f0;padding:18px 0;border-bottom:1px solid rgba(74,53,43,.1)}}
-.hme-row{{display:flex;align-items:center;gap:18px;max-width:900px;margin:0 auto;text-decoration:none;color:inherit}}
-.hme-row img{{width:112px;height:62px;object-fit:cover;border-radius:8px;display:block;flex:0 0 auto;border:1px solid rgba(74,53,43,.14)}}
-.hme-txt{{flex:1 1 auto;min-width:0}}
-.hme-when{{font-size:13px;color:#6d5a49;margin-bottom:2px}}
-.hme-when b{{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#8a6200;margin-inline-end:8px}}
-.hme-txt strong{{display:block;font-family:var(--serif);font-weight:400;font-size:19px;line-height:1.25;color:#2e2118}}
-.hme-row .btn{{flex:0 0 auto;padding:9px 18px;font-size:14px}}
-@media(max-width:640px){{.hme-row{{gap:12px}}.hme-row img{{display:none}}.hme-txt strong{{font-size:16.5px}}.hme-row .btn{{padding:8px 12px;font-size:13px}}}}
-</style>
-<section class="hme-sec" id="events"><div class="wrap">
-<a class="hme-row" href="{u}"{ext} onclick="window.tx&amp;&amp;tx('home_click/next-event')">
-<img src="{img(e["img"], 400)}" alt="" loading="lazy">
-<span class="hme-txt"><span class="hme-when"><b>Coming up</b>{esc(e["when"])} &nbsp;·&nbsp; {esc(e["where"])}</span>
-<strong>{esc(e["title"])}</strong></span>
-<span class="btn btn-gold">{esc(t)}</span></a>
-</div></section>"""
-
-
-def event_corner():
-    """A small invitation to the next event, for the busiest page (the opportunities board, about
-    as many visits as the home page). Bottom corner, slides in after a few seconds, closes with
-    one tap and stays closed for that visitor, and removes itself once the event has started.
-    Nothing shows when no event is coming up. Classes and ids are evc-, kept in this block."""
-    e = next_event()
-    if not e or not e.get("links"):
-        return ""
-    d = _dt.date.fromisoformat(e["date"])
-    t, u = e["links"][0]
-    key = "evc-" + e["date"]
-    title = e["title"].split(":")[0]
-    return f"""<style>
-#evc{{position:fixed;inset-inline-end:22px;bottom:22px;z-index:50;width:310px;max-width:calc(100vw - 28px);background:#fffdf8;border:1px solid rgba(74,53,43,.18);
-  border-radius:14px;box-shadow:0 14px 38px rgba(28,20,14,.22);padding:16px 18px 16px;transform:translateY(20px);opacity:0;pointer-events:none;
-  transition:transform .35s,opacity .35s}}
-#evc.evc-on{{transform:none;opacity:1;pointer-events:auto}}
-#evc .evc-tag{{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#8a6200;margin:0 22px 6px 0}}
-#evc .evc-t{{font-family:var(--serif);font-size:20px;line-height:1.2;color:#2e2118;margin:0 0 6px}}
-#evc p{{font-size:14px;line-height:1.45;color:#5b4a3c;margin:0 0 12px}}
-#evc .evc-go{{display:inline-block;background:#ffcd05;color:#111;font-weight:700;font-size:14px;padding:8px 16px;border-radius:6px;text-decoration:none}}
-#evc .evc-x{{position:absolute;top:8px;inset-inline-end:8px;width:30px;height:30px;border:0;background:none;font-size:20px;line-height:1;color:#7a6756;cursor:pointer;border-radius:50%}}
-#evc .evc-x:hover{{background:rgba(74,53,43,.08)}}
-@media(max-width:560px){{#evc{{inset-inline:10px;bottom:10px;width:auto;max-width:none;padding:12px 14px}}#evc p{{display:none}}#evc .evc-t{{font-size:17px;margin-bottom:10px}}}}
-@media(prefers-reduced-motion:reduce){{#evc{{transition:none}}}}
-</style>
-<aside id="evc" aria-label="Upcoming event" data-start="{e.get("start", e["date"])}" data-key="{key}">
-<button class="evc-x" type="button" aria-label="Close">&times;</button>
-<div class="evc-tag">{d.strftime('%b')} {d.day} &nbsp;·&nbsp; {esc(e["where"])} &nbsp;·&nbsp; Free</div>
-<div class="evc-t">{esc(title)}</div>
-<p>{esc(e.get("blurb") or e["desc"].split(". ")[0] + ".")}</p>
-<a class="evc-go" href="{u}" onclick="window.tx&amp;&amp;tx('board_click/next-event')">{esc(t)} &rarr;</a>
-</aside>
-<script>
-(function(){{
-  var b=document.getElementById('evc'); if(!b) return;
-  var gone=false; try{{gone=localStorage.getItem(b.dataset.key)==='x';}}catch(e){{}}
-  if(gone||Date.now()>new Date(b.dataset.start).getTime()){{b.remove();return;}}
-  setTimeout(function(){{b.classList.add('evc-on');}},4000);
-  b.querySelector('.evc-x').addEventListener('click',function(){{
-    b.classList.remove('evc-on'); try{{localStorage.setItem(b.dataset.key,'x');}}catch(e){{}}
-    setTimeout(function(){{b.remove();}},400);
-  }});
-}})();
-</script>"""
 
 
 def events_block(heading="Coming up", cloud=False):
@@ -7851,7 +7781,6 @@ if(RX){{
   fetch(RX+'/stats').then(r=>r.json()).then(s=>{{STATS=s&&typeof s==='object'?s:{{}};render();}}).catch(()=>{{}});
 }}
 </script>"""
-    body += event_corner()
     page("opportunities.html", "Art, XR & Impact Opportunities", body, active="opportunities.html",
          jsonld=opp_jsonld,
          desc="A free curated board of grants, residencies, fellowships, open calls and events for artists, "
@@ -9267,7 +9196,9 @@ Florida Community Innovation, a U.S. 501(c)(3), so they are tax-deductible. Even
 }})();
 </script>
 <p class="fhint">The event is virtual and free. The link to join comes by email before it starts.
-Questions: <a href="mailto:info@tanitxr.org">info@tanitxr.org</a>.</p>"""
+Questions: <a href="mailto:info@tanitxr.org">info@tanitxr.org</a>.</p>
+<p class="fhint" style="margin-top:10px">Tanit XR runs on donations. If you would like to help us keep events like this free,
+<a href="{give_form}" target="_blank" rel="noopener" onclick="window.tx&&tx('vision_donate_under_form')">you can make a tax-deductible gift here</a>.</p>"""
     body = f"""{VISION_CSS}
 <section class="vbd-hero">
 <div class="vbd-board">
@@ -9330,6 +9261,14 @@ Questions: <a href="mailto:info@tanitxr.org">info@tanitxr.org</a>.</p>"""
 <p class="sec-sub" style="margin:0 auto 18px">Hosted by Tanit XR, a nonprofit organization working to digitally
 preserve Tunisia’s heritage, together with its fiscal sponsor, Florida Community Innovation (FCI).</p>
 <p><a class="btn btn-gold" href="#vb-rsvp">Save my spot</a> &nbsp; <a class="btn btn-line" href="volunteer.html">Volunteer with us</a></p>
+</div></section>
+
+<section class="pad dcv-band"><div class="wrap center" style="max-width:760px">
+<div class="eyebrow">Keep it free</div>
+<h2 class="sec-title">This event is free. Help us keep it that way.</h2>
+<p class="sec-sub" style="margin:0 auto 22px">Everything Tanit XR makes is free for anyone, and it runs on donations. A gift of any size helps.
+Donations go through our fiscal sponsor, Florida Community Innovation, a U.S. 501(c)(3), so they are tax-deductible. Even $10 helps.</p>
+<p><a class="btn btn-gold" href="{give_form}" target="_blank" rel="noopener" onclick="window.tx&&tx('vision_donate_footer')">Make a tax-deductible gift</a></p>
 </div></section>"""
     page("vision-board.html", "Start the Year Strong, Together", body,
          active="community.html", share_img="vision-board-share.jpg",
