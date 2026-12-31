@@ -9437,6 +9437,11 @@ header.site{display:none}
   color:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:6px 14px;white-space:nowrap;animation:y26s-nudge 2.2s ease-in-out infinite}
 @keyframes y26s-nudge{50%{transform:translateX(-50%) translateX(8px)}}
 .y26s-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.y26s-lang{position:relative;display:flex;align-items:center;gap:5px;height:38px;padding:0 12px;border-radius:19px;border:1px solid rgba(255,255,255,.28);background:rgba(13,17,20,.5);color:#fff;font-size:13px;font-weight:700;letter-spacing:.04em;cursor:pointer}
+.y26s-lang:hover,.y26s-lang:focus-within{border-color:var(--gold);color:var(--gold)}
+.y26s-lang svg{width:15px;height:15px;flex:none}
+.y26s-lang select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
+@media(max-width:480px){.y26s-btns{gap:5px}.y26s-btns button{width:34px;height:34px}.y26s-give,.y26s-lang{height:34px;padding:0 10px}.y26s-give{margin-right:0}.y26s-ctl a.y26s-logo img{height:50px}}
 .y26s-chips button{pointer-events:auto;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:99px;padding:8px 16px;font-size:14px;cursor:pointer;font-family:var(--sans)}
 .y26s-chips button.y26s-sel{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:700}
 .y26s-photo{width:min(86%,560px);aspect-ratio:4/5;object-fit:cover;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.5);transform:rotate(-2deg)}
@@ -9721,6 +9726,12 @@ stage.addEventListener('pointerdown', e => {
 }, true);
 (function(){
   const t0 = Date.now(), marks = [[30,'30s'],[60,'1min'],[180,'3min'],[300,'5min']];
+// language choice inside the story: go to the same card in the other language
+stage.querySelector('.y26s-lang select').addEventListener('change', e => {
+  const to = {en: '/year-2026/', fr: '/fr/year-2026/', ar: '/ar/year-2026/'}[e.target.value];
+  if (window.tx) tx('y26_lang', { to: e.target.value });
+  if (to) location.href = to + '#s' + Math.max(at, 0);
+});
   let i = 0;
   setInterval(() => { if (document.hidden || i >= marks.length) return;
     if ((Date.now() - t0) / 1000 >= marks[i][0]) { if (window.tx) tx('year_2026/time/' + marks[i][1]); i++; } }, 5000);
@@ -9834,7 +9845,7 @@ async function view(url, camHint, around){
     }).catch(() => {});
   });
 }
-show(0);
+show(Math.min(+((location.hash.match(/^#s(\\d+)$/) || [0, 0])[1]), slides.length - 1));
 requestAnimationFrame(tick);
 </script>"""
 
@@ -9953,6 +9964,14 @@ def build_year_2026():
     n_signups = 49      # rows dated 2026 in the volunteer interest form (76 in all), read 2026-12-28
 
     def pic(name, cap="", px=1400, tall=False, alt=""):
+# the language choice inside the story: short code on the pill, full names in the list.
+# Entities, so the sentence-by-sentence translation leaves them alone.
+_Y26_LANG_SHORT = {"en": "EN", "fr": "FR", "ar": "&#1593;"}
+_Y26_LANG_FULL = {"en": "English", "fr": "Fran&ccedil;ais", "ar": "&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;"}
+_Y26_GLOBE = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">'
+              '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.800 0 18M12 3c-3 3.200-3 14.800 0 18"/></svg>')
+
+
         c = f"<figcaption>{cap}</figcaption>" if cap else ""
         return (f'<figure class="y26-pic{" y26-tall" if tall else ""}">'
                 f'<img src="{img(name, px)}" alt="{esc(alt or cap)}" loading="lazy">{c}</figure>')
@@ -10468,7 +10487,12 @@ def build_year_2026():
              '<button data-z="out" aria-label="Zoom out">&minus;</button></div>'
              '<div class="y26s-top"><div class="y26s-bars"></div><div class="y26s-ctl">'
              f'<a class="y26s-logo" href="index.html"><img src="{img("tanitxr-logo_red_vertical.png", 258, as_jpeg=False)}" alt="Tanit XR"></a>'
-             f'<div class="y26s-btns"><a class="y26s-give" href="{DONATE_FORM}" target="_blank" rel="noopener">Donate</a>'
+             '<div class="y26s-btns"><label class="y26s-lang">' + _Y26_GLOBE + f'<span>{_Y26_LANG_SHORT[LANG]}</span>'
+             '<select aria-label="Language">'
+             + "".join(f'<option value="{c}" lang="{c}"{" selected" if c == LANG else ""}>{n}</option>'
+                       for c, n in _Y26_LANG_FULL.items())
+             + '</select></label>'
+             f'<a class="y26s-give" href="{DONATE_FORM}" target="_blank" rel="noopener">Donate</a>'
              '<button class="y26s-prev" aria-label="Back">&#8592;</button>'
              '<button class="y26s-pause" aria-label="Pause">&#10074;&#10074;</button>'
              '<button class="y26s-replay" aria-label="Replay">&#8634;</button>'
