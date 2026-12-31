@@ -9413,6 +9413,11 @@ header.site{display:none}
 .y26s-give:hover{background:var(--gold-dark)}
 .y26s-btns button{width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(13,17,20,.5);color:#fff;font-size:15px;cursor:pointer}
 .y26s-btns button:hover{border-color:var(--gold);color:var(--gold)}
+.y26s-lang{position:relative;display:flex;align-items:center;gap:5px;height:38px;padding:0 12px;border-radius:19px;border:1px solid rgba(255,255,255,.28);background:rgba(13,17,20,.5);color:#fff;font-size:13px;font-weight:700;letter-spacing:.04em;cursor:pointer}
+.y26s-lang:hover,.y26s-lang:focus-within{border-color:var(--gold);color:var(--gold)}
+.y26s-lang svg{width:15px;height:15px;flex:none}
+.y26s-lang select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
+@media(max-width:480px){.y26s-btns{gap:5px}.y26s-btns button{width:34px;height:34px}.y26s-give,.y26s-lang{height:34px;padding:0 10px}.y26s-give{margin-right:0}.y26s-ctl a.y26s-logo img{height:50px}}
 .y26s-canvas{position:absolute;z-index:1;right:0;top:0;width:54%;height:100%;opacity:0;transition:opacity .5s;cursor:grab;touch-action:none}
 .y26s-canvas.y26s-on{opacity:1}
 .y26s-zoom{position:absolute;z-index:4;right:22px;bottom:84px;display:none;flex-direction:column;gap:8px}
@@ -9437,11 +9442,6 @@ header.site{display:none}
   color:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:6px 14px;white-space:nowrap;animation:y26s-nudge 2.2s ease-in-out infinite}
 @keyframes y26s-nudge{50%{transform:translateX(-50%) translateX(8px)}}
 .y26s-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.y26s-lang{position:relative;display:flex;align-items:center;gap:5px;height:38px;padding:0 12px;border-radius:19px;border:1px solid rgba(255,255,255,.28);background:rgba(13,17,20,.5);color:#fff;font-size:13px;font-weight:700;letter-spacing:.04em;cursor:pointer}
-.y26s-lang:hover,.y26s-lang:focus-within{border-color:var(--gold);color:var(--gold)}
-.y26s-lang svg{width:15px;height:15px;flex:none}
-.y26s-lang select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
-@media(max-width:480px){.y26s-btns{gap:5px}.y26s-btns button{width:34px;height:34px}.y26s-give,.y26s-lang{height:34px;padding:0 10px}.y26s-give{margin-right:0}.y26s-ctl a.y26s-logo img{height:50px}}
 .y26s-chips button{pointer-events:auto;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:99px;padding:8px 16px;font-size:14px;cursor:pointer;font-family:var(--sans)}
 .y26s-chips button.y26s-sel{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:700}
 .y26s-photo{width:min(86%,560px);aspect-ratio:4/5;object-fit:cover;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.5);transform:rotate(-2deg)}
@@ -9702,6 +9702,12 @@ addEventListener('keydown', e => {
 stage.querySelector('.y26s-pause').addEventListener('click', e => { paused = !paused; e.currentTarget.textContent = paused ? '\\u25B6' : '\\u275A\\u275A'; });
 stage.querySelector('.y26s-prev').addEventListener('click', () => show(at - 1));
 stage.querySelector('.y26s-next').addEventListener('click', () => show(at + 1));
+// language choice inside the story: go to the same card in the other language
+stage.querySelector('.y26s-lang select').addEventListener('change', e => {
+  const to = {en: '/year-2026/', fr: '/fr/year-2026/', ar: '/ar/year-2026/'}[e.target.value];
+  if (window.tx) tx('y26_lang', { to: e.target.value });
+  if (to) location.href = to + '#s' + Math.max(at, 0);
+});
 stage.querySelector('.y26s-tap').addEventListener('click', e => { e.stopPropagation();
   if (at < slides.length - 1) { show(at + 1); return; }
   scrollTo({top: stage.getBoundingClientRect().bottom + scrollY, behavior: 'smooth'}); });
@@ -9726,12 +9732,6 @@ stage.addEventListener('pointerdown', e => {
 }, true);
 (function(){
   const t0 = Date.now(), marks = [[30,'30s'],[60,'1min'],[180,'3min'],[300,'5min']];
-// language choice inside the story: go to the same card in the other language
-stage.querySelector('.y26s-lang select').addEventListener('change', e => {
-  const to = {en: '/year-2026/', fr: '/fr/year-2026/', ar: '/ar/year-2026/'}[e.target.value];
-  if (window.tx) tx('y26_lang', { to: e.target.value });
-  if (to) location.href = to + '#s' + Math.max(at, 0);
-});
   let i = 0;
   setInterval(() => { if (document.hidden || i >= marks.length) return;
     if ((Date.now() - t0) / 1000 >= marks[i][0]) { if (window.tx) tx('year_2026/time/' + marks[i][1]); i++; } }, 5000);
@@ -9940,6 +9940,14 @@ def _y26_localize(body, lang):
     return out
 
 
+# the language choice inside the story: short code on the pill, full names in the list.
+# Entities, so the sentence-by-sentence translation leaves them alone.
+_Y26_LANG_SHORT = {"en": "EN", "fr": "FR", "ar": "&#1593;"}
+_Y26_LANG_FULL = {"en": "English", "fr": "Fran&ccedil;ais", "ar": "&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;"}
+_Y26_GLOBE = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">'
+              '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.800 0 18M12 3c-3 3.200-3 14.800 0 18"/></svg>')
+
+
 def build_year_2026():
     """Our 2026: the year in review, in our own photos and our volunteers' work.
 
@@ -9964,14 +9972,6 @@ def build_year_2026():
     n_signups = 49      # rows dated 2026 in the volunteer interest form (76 in all), read 2026-12-28
 
     def pic(name, cap="", px=1400, tall=False, alt=""):
-# the language choice inside the story: short code on the pill, full names in the list.
-# Entities, so the sentence-by-sentence translation leaves them alone.
-_Y26_LANG_SHORT = {"en": "EN", "fr": "FR", "ar": "&#1593;"}
-_Y26_LANG_FULL = {"en": "English", "fr": "Fran&ccedil;ais", "ar": "&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;"}
-_Y26_GLOBE = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">'
-              '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.800 0 18M12 3c-3 3.200-3 14.800 0 18"/></svg>')
-
-
         c = f"<figcaption>{cap}</figcaption>" if cap else ""
         return (f'<figure class="y26-pic{" y26-tall" if tall else ""}">'
                 f'<img src="{img(name, px)}" alt="{esc(alt or cap)}" loading="lazy">{c}</figure>')
