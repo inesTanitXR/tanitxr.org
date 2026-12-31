@@ -2567,8 +2567,21 @@ function start() {
     const syncMV = () => { const s0 = slots[shown]; if (s0 && mv && !s0.it.splat) mv.setAttribute('src', MODEL_BASE + s0.it.slug + '.glb'); };
     ensureMV(); syncMV();
     addEventListener('hashchange', syncMV);
+    // a ready-made USDZ opens Quick Look straight from the tap; converting the model on the
+    // phone first takes long enough that iOS drops the tap and nothing opens
+    let arReady = new Set();
+    fetch(MODEL_BASE + 'ar/index.json').then(r => r.ok ? r.json() : []).then(l => { arReady = new Set(l); }).catch(() => {});
     arBtn.addEventListener('click', () => {
       if (slots[shown] && slots[shown].it.splat) return;   // Quick Look opens solid models only
+      const slugAR = slots[shown] && slots[shown].it.slug;
+      if (slugAR && arReady.has(slugAR)) {
+        const a = document.createElement('a');
+        a.rel = 'ar'; a.href = MODEL_BASE + 'ar/' + slugAR + '.usdz';
+        a.appendChild(document.createElement('img'));
+        a.click();
+        if (window.tx) tx('ar_quicklook', { object: slugAR });
+        return;
+      }
       syncMV();
       const go = () => { try { mv.activateAR(); } catch (e) { /* not ready yet */ } };
       if (mv.loaded) go(); else mv.addEventListener('load', go, { once: true });
