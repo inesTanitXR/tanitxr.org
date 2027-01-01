@@ -1,12 +1,12 @@
 {
  "_what": "State for the tanitxr-site-freshness scheduled task. last_ts = newest top-level message timestamp read per channel (next run starts after it). filed = Drive file ids / Slack file ids already handled, so nothing is copied or published twice.",
- "last_run": "2026-12-25",
+ "last_run": "2027-01-01",
  "last_ts": {
-  "C0983LHM7K8": "1798129849.388999",
-  "C0983L047V4": "1796243152.000000",
+  "C0983LHM7K8": "1798734619.705889",
+  "C0983L047V4": "1798598109.420179",
   "C09CZV4B0SW": "1797870614.371409",
   "C0AD71FAT7Y": "1797870562.228039",
-  "C09F84HV8J1": "1798132748.768679",
+  "C09F84HV8J1": "1798766622.092789",
   "C09JATYDLF7": "1797870630.316099",
   "C0B89BWR5S9": "1790360530.999999",
   "C09FKJWCVKJ": "1789266670.767275"
@@ -251,6 +251,41 @@
    "id": "1CBzpy880sfOoWJ0n9b2ndsXS9oCR7-hTrDtSO8l89co",
    "what": "Slack digest - week of 2026-12-21",
    "action": "created in 01 Notes by the 2026-12-25 run"
+  },
+  {
+   "id": "1Go7bf7tWkirn28Sp3blW7XZ3-VN1_XKf",
+   "what": "Dec. 30, 2026 Tanit Party - Museum Foundations.mp4 (call recording, #vr-app 2026-12-30)",
+   "action": "already in Tanit tree - left in place"
+  },
+  {
+   "id": "1LpAgr8EwkgARNCqgNmXeqOgRTkY2I97as3cKdmJ8wTI",
+   "what": "Dec. 30, 2026 Meeting Transcript - Museum Foundations, #vr-app 2026-12-30",
+   "action": "already in Tanit tree - left in place"
+  },
+  {
+   "id": "1U__7DcoEV2dWaWWMKyMfYBPMV3M2JNJD",
+   "what": "TanitXR_history_wing_narrative.pptx (Drive copy), #vr-app 2026-12-30",
+   "action": "already in Tanit tree - left in place"
+  },
+  {
+   "id": "1qxED0hCgF3yskJ18NRfwZdSF2e3UthwD",
+   "what": "Treatments folder (Museum Design), #vr-app 2026-12-30",
+   "action": "already in Tanit tree - left in place"
+  },
+  {
+   "id": "1jrL6amrVNxJNpmWNgfX4_LAV_7s42afZ",
+   "what": "ReferenceBoard_Templates folder (Museum Design), #vr-app 2026-12-26",
+   "action": "already in Tanit tree - left in place"
+  },
+  {
+   "id": "F0D0THU8LTT",
+   "what": "image.png, ACHAA virtual museum screenshot (Eva, #vr-app 2026-12-28)",
+   "action": "Slack-hosted attachment - listed for manual filing in the 2026-12-28 digest"
+  },
+  {
+   "id": "1Ja-CctKmSl6uO8tqTkP2_GL2HHZt2uV_GokVYCcyEvs",
+   "what": "Slack digest - week of 2026-12-28",
+   "action": "created in 01 Notes by the 2027-01-01 run"
   }
  ],
  "digests": [
