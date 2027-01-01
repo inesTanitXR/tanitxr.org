@@ -2836,6 +2836,27 @@
    "date": "2026-12-31",
    "source": "research",
    "status": "raised: suggestion pending (wildcard)"
+  },
+  {
+   "key": "the holy art gallery new york open call physical digital art show feb 27 mar 2 2027",
+   "date": "2027-01-01",
+   "source": "screenshot",
+   "raw": "shot.png (Instagram ad, @theholyartgallery) -> https://www.theholyart.com/new-york-open-art",
+   "status": "skipped: pay-to-exhibit gallery show, general art, no deadline written. Free to apply; if selected GBP 119 to 249 for screen works, GBP 435 to 815 for wall works (read on the official page 2027-01-01). Third Holy Art save, same answer."
+  },
+  {
+   "key": "tanit xr notre 2026 le bilan de l annee carousel slide french",
+   "date": "2027-01-01",
+   "source": "screenshot",
+   "raw": "shot.jpeg",
+   "status": "not an opportunity: Tanit XR's own year-in-review slide in French, filed to done/"
+  },
+  {
+   "key": "world art dubai 2027 open call for artists june 10 13 dubai world trade centre dubai international art centre",
+   "date": "2027-01-01",
+   "source": "screenshot",
+   "raw": "shot-2.png (Instagram, @diacjumeirah)",
+   "status": "skipped: paid-stand art fair in Dubai, general art, self-funded far travel. No 2027 price or deadline published yet on worldartdubai.com; a 2025 listing gave stands from USD 437."
   }
  ],
  "slack_last_ts": "1798650706.000000",
