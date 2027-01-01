@@ -2649,6 +2649,11 @@ FR = {
     'Summer in Tunisia': 'L’été en Tunisie',
     'Our 2026, in 3D': 'Notre année 2026, en 3D',
     'Our 2026': 'Notre année 2026',
+
+    # ---- added 2027-01-01: pages that were still English ----
+    'Start the Year Strong, Together: a virtual vision board day':
+        'Bien commencer l’année, ensemble : une journée virtuelle de tableaux de visualisation',
+    'Wednesday, January 6, 6pm ET': 'Mercredi 6 janvier, 18 h (heure de l’Est)',
 }
 
 
@@ -5266,4 +5271,9 @@ AR = {
     'Summer in Tunisia': 'الصيف في تونس',
     'Our 2026, in 3D': 'عامنا 2026، بالأبعاد الثلاثية',
     'Our 2026': 'عامنا 2026',
+
+    # ---- added 2027-01-01: pages that were still English ----
+    'Start the Year Strong, Together: a virtual vision board day':
+        'لنبدأ العام بقوة، معًا: يوم افتراضي لصنع لوحات الأحلام',
+    'Wednesday, January 6, 6pm ET': 'الأربعاء 6 يناير، الساعة 6 مساءً بتوقيت شرق أمريكا',
 }
